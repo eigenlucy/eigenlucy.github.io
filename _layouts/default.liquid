@@ -2,7 +2,7 @@
 <html lang="{{ site.lang }}">
   <!-- Head -->
   <head>
-  <link rel="stylesheet" href="{{ '/assets/css/tagformat.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/tagformat.css' | relative_url }}">
     {% if page.redirect %}
       {% if page.redirect == true %}
         {% assign redirect = site.baseurl | append: '/' %}
@@ -16,7 +16,10 @@
     <!-- Google Fonts Import -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      rel="stylesheet"
+    >
     {% include head.liquid %}
     <!-- Settings: load early to prevent theme flicker -->
     <script src="{{ '/assets/js/settings.js' | relative_url }}"></script>
@@ -25,9 +28,13 @@
   </head>
 
   <!-- Body -->
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %} {% if page.permalink == '/viewer/' %}viewer-page{% endif %}"}>
-    <!-- Background Canvas --><!-- ADDED -->
-    <canvas id="pde-background-canvas"></canvas><!-- ADDED -->
+  <body
+    class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %} {% if page.permalink == '/viewer/' %}viewer-page{% endif %}"
+  >
+    <!-- Background Canvas -->
+    <!-- ADDED -->
+    <canvas id="pde-background-canvas"></canvas>
+    <!-- ADDED -->
 
     <!-- Header -->
     {% include header.liquid %}
@@ -85,9 +92,8 @@
     {% include scripts/jekyll_tabs.liquid %}
     {% include scripts/back_to_top.liquid %}
     {% include scripts/search.liquid %}
-    
+
     <!-- Tag filter script -->
     <script src="{{ '/assets/js/filter.js' | relative_url }}"></script>
-
   </body>
 </html>

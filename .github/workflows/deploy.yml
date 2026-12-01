@@ -81,7 +81,6 @@ jobs:
         env:
           HACKADAY_API_KEY: ${{ secrets.HACKADAY_API_KEY }}
         run: |
-          pip3 install --upgrade jupyter
           export JEKYLL_ENV=production
           bundle exec jekyll build
       - name: Purge unused CSS 🧹

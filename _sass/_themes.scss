@@ -57,22 +57,37 @@ html[data-theme="light"] {
   --global-divider-color: #e8e8e8;
   --global-card-bg-color: #ffffff;
 
-  .repo-img-light { display: block; }
-  .repo-img-dark { display: none; }
+  .repo-img-light {
+    display: block;
+  }
+  .repo-img-dark {
+    display: none;
+  }
 
-  .invert-light { filter: invert(1); }
+  .invert-light {
+    filter: invert(1);
+  }
 
-  a, table.table a {
+  a,
+  table.table a {
     color: #1a8a8a !important;
   }
-  a:hover, table.table a:hover {
+  a:hover,
+  table.table a:hover {
     color: #126565 !important;
   }
 
   // Ensure dark text on all common containers in light mode
-  .card, .list-group-item, table.table td, table.table th,
-  table.table-cv td, details td, details th,
-  .cv .card .list-group-item, .news td, .news th,
+  .card,
+  .list-group-item,
+  table.table td,
+  table.table th,
+  table.table-cv td,
+  details td,
+  details th,
+  .cv .card .list-group-item,
+  .news td,
+  .news th,
   h6.title {
     color: #{$black-color};
   }
@@ -84,11 +99,12 @@ html[data-theme="light"] {
 
 /* Readable fonts override */
 html.readable-fonts {
-  a, table.table a,
+  a,
+  table.table a,
   .navbar-brand,
   .post-title,
   .nav-link {
-    font-family: 'IBM Plex Serif', serif !important;
+    font-family: "IBM Plex Serif", serif !important;
   }
 }
 

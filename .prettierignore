@@ -6,3 +6,18 @@ assets/js/distillpub/template.v2.js
 assets/plotly/demo.html
 lighthouse_results/**
 _posts/2015-10-20-math.md
+
+# Site content (prose + inline HTML) — keep prettier to code only
+_posts/
+_drafts/
+_eigenlucy/
+_news/
+_pages/
+_projects/
+_data/
+assets/gamma-spec-article.md
+*.md
+_includes/social.liquid
+_layouts/bib.liquid
+assets/js/kicanvas.js
+assets/js/distillpub/transforms.v2.js

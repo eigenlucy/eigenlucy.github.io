@@ -219,8 +219,10 @@ ul.timeline li::before {
 .cv {
   .card {
     .list-group-item {
-      h6.title { // Target the h6 tag with class 'title'
-        a { // Target the link within that h6
+      h6.title {
+        // Target the h6 tag with class 'title'
+        a {
+          // Target the link within that h6
           font-family: $body-font-family; // Apply the standard body font ('Source Serif 4')
           // If the Jacquard font was also too bold or had other style issues,
           // you might want to reset other properties here, e.g.:

@@ -11,8 +11,8 @@ body {
   margin: 0; /* ADDED */
   padding-bottom: 0; /* CHANGED from 70px */
   color: var(--global-text-color);
-  background-color: transparent !important; 
-  position: relative; 
+  background-color: transparent !important;
+  position: relative;
 
   h1,
   h2,
@@ -62,8 +62,8 @@ body.sticky-bottom-footer {
 
 nav#navbar {
   background-color: var(--global-bg-color);
-  position: relative; 
-  z-index: 1030; 
+  position: relative;
+  z-index: 1030;
 }
 
 div[role="main"].container {
@@ -71,15 +71,15 @@ div[role="main"].container {
   background-color: transparent; // NEW: Make content area transparent for animation to show through
   padding: 20px;
   border-radius: 8px;
-  position: relative; 
-  z-index: 1; 
+  position: relative;
+  z-index: 1;
 }
 
 footer.fixed-bottom,
 footer.sticky-bottom {
   background-color: var(--global-footer-bg-color);
-  position: relative; 
-  z-index: 1020; 
+  position: relative;
+  z-index: 1020;
 }
 
 // News date color fix
@@ -96,4 +96,3 @@ img.centered {
 img.sixty {
   width: 60%;
 }
-

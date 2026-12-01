@@ -4,7 +4,7 @@ layout: default
 <div class="post">
   <header class="post-header">
     {% comment %} Find parent tag from hierarchy {% endcomment %}
-    {% assign parent_tag = nil %}
+    {% assign parent_tag = null %}
     {% for group in site.data.tag_hierarchy %}
       {% for child in group[1] %}
         {% if child == page.title %}
@@ -15,7 +15,9 @@ layout: default
 
     {% if parent_tag %}
       <p class="tag-breadcrumb">
-        <a href="{{ parent_tag | slugify | prepend: '/blog/tag/' | prepend: site.baseurl }}"><i class="fa-solid fa-hashtag fa-xs"></i> {{ parent_tag }}</a>
+        <a href="{{ parent_tag | slugify | prepend: '/blog/tag/' | prepend: site.baseurl }}"
+          ><i class="fa-solid fa-hashtag fa-xs"></i> {{ parent_tag -}}
+        </a>
         <i class="fa-solid fa-chevron-right fa-xs"></i>
       </p>
     {% endif %}
@@ -37,7 +39,7 @@ layout: default
     {% comment %} ===== PARENT TAG PAGE: group by subcategory ===== {% endcomment %}
 
     {% comment %} First show items tagged directly with the parent tag {% endcomment %}
-    {% assign direct_posts = "" | split: "" %}
+    {% assign direct_posts = '' | split: '' %}
     {% if page.posts.size > 0 %}
       {% for post in page.posts %}
         {% assign direct_posts = direct_posts | push: post %}
@@ -46,19 +48,21 @@ layout: default
     {% for post in site.posts %}
       {% if post.tags contains page.title %}
         {% assign already = false %}
-        {% for p in direct_posts %}{% if p.url == post.url %}{% assign already = true %}{% endif %}{% endfor %}
+        {% for p in direct_posts -%}
+          {%- if p.url == post.url %}{% assign already = true %}{% endif -%}
+        {%- endfor %}
         {% unless already %}{% assign direct_posts = direct_posts | push: post %}{% endunless %}
       {% endif %}
     {% endfor %}
 
-    {% assign direct_projects = "" | split: "" %}
+    {% assign direct_projects = '' | split: '' %}
     {% for project in site.projects %}
       {% if project.tags contains page.title %}
         {% assign direct_projects = direct_projects | push: project %}
       {% endif %}
     {% endfor %}
 
-    {% assign direct_gallery = "" | split: "" %}
+    {% assign direct_gallery = '' | split: '' %}
     {% for item in site.data.gallery %}
       {% if item.tags contains page.title %}
         {% assign direct_gallery = direct_gallery | push: item %}
@@ -70,26 +74,42 @@ layout: default
         <div class="tag-entry">
           {% if post.redirect == blank %}
             <a class="tag-entry-link" href="{{ post.url | relative_url }}">
-              <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                {{ post.title }}
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
             </a>
           {% elsif post.redirect contains '://' %}
             <a class="tag-entry-link" href="{{ post.redirect }}" target="_blank">
-              <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                {{ post.title }}
+                <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+              </h2>
             </a>
           {% else %}
             <a class="tag-entry-link" href="{{ post.redirect | relative_url }}">
-              <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                {{ post.title }}
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
             </a>
           {% endif %}
-          {% if post.description %}<p class="tag-entry-desc">{{ post.description }}</p>{% endif %}
+          {% if post.description %}
+            <p class="tag-entry-desc">{{ post.description }}</p>
+          {% endif %}
         </div>
       {% endfor %}
       {% for project in direct_projects %}
         <div class="tag-entry">
           <a class="tag-entry-link" href="{{ project.url | relative_url }}">
-            <h2 class="tag-entry-title">{{ project.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              {{ project.title }}
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          {% if project.description %}<p class="tag-entry-desc">{{ project.description }}</p>{% endif %}
+          {% if project.description %}
+            <p class="tag-entry-desc">{{ project.description }}</p>
+          {% endif %}
         </div>
       {% endfor %}
       {% if direct_gallery.size > 0 %}
@@ -103,21 +123,21 @@ layout: default
 
     {% comment %} Then show each subcategory with its content {% endcomment %}
     {% for child in children %}
-      {% assign child_posts = "" | split: "" %}
+      {% assign child_posts = '' | split: '' %}
       {% for post in site.posts %}
         {% if post.tags contains child %}
           {% assign child_posts = child_posts | push: post %}
         {% endif %}
       {% endfor %}
 
-      {% assign child_projects = "" | split: "" %}
+      {% assign child_projects = '' | split: '' %}
       {% for project in site.projects %}
         {% if project.tags contains child %}
           {% assign child_projects = child_projects | push: project %}
         {% endif %}
       {% endfor %}
 
-      {% assign child_gallery = "" | split: "" %}
+      {% assign child_gallery = '' | split: '' %}
       {% for item in site.data.gallery %}
         {% if item.tags contains child %}
           {% assign child_gallery = child_gallery | push: item %}
@@ -126,31 +146,49 @@ layout: default
 
       {% if child_posts.size > 0 or child_projects.size > 0 or child_gallery.size > 0 %}
         <div class="tag-subcategory">
-          <h3><a href="{{ child | slugify | prepend: '/blog/tag/' | prepend: site.baseurl }}"><i class="fa-solid fa-hashtag fa-xs"></i> {{ child }}</a></h3>
+          <h3>
+            <a href="{{ child | slugify | prepend: '/blog/tag/' | prepend: site.baseurl }}"><i class="fa-solid fa-hashtag fa-xs"></i> {{ child }}</a>
+          </h3>
           {% for post in child_posts %}
             <div class="tag-entry">
               {% if post.redirect == blank %}
                 <a class="tag-entry-link" href="{{ post.url | relative_url }}">
-                  <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                  <h2 class="tag-entry-title">
+                    {{ post.title }}
+                    <i class="fa-solid fa-arrow-right fa-xs"></i>
+                  </h2>
                 </a>
               {% elsif post.redirect contains '://' %}
                 <a class="tag-entry-link" href="{{ post.redirect }}" target="_blank">
-                  <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></h2>
+                  <h2 class="tag-entry-title">
+                    {{ post.title }}
+                    <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+                  </h2>
                 </a>
               {% else %}
                 <a class="tag-entry-link" href="{{ post.redirect | relative_url }}">
-                  <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                  <h2 class="tag-entry-title">
+                    {{ post.title }}
+                    <i class="fa-solid fa-arrow-right fa-xs"></i>
+                  </h2>
                 </a>
               {% endif %}
-              {% if post.description %}<p class="tag-entry-desc">{{ post.description }}</p>{% endif %}
+              {% if post.description %}
+                <p class="tag-entry-desc">{{ post.description }}</p>
+              {% endif %}
             </div>
           {% endfor %}
           {% for project in child_projects %}
             <div class="tag-entry">
               <a class="tag-entry-link" href="{{ project.url | relative_url }}">
-                <h2 class="tag-entry-title">{{ project.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  {{ project.title }}
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              {% if project.description %}<p class="tag-entry-desc">{{ project.description }}</p>{% endif %}
+              {% if project.description %}
+                <p class="tag-entry-desc">{{ project.description }}</p>
+              {% endif %}
             </div>
           {% endfor %}
           {% if child_gallery.size > 0 %}
@@ -169,29 +207,40 @@ layout: default
 
     {% comment %} Posts with this tag {% endcomment %}
     {% if page.posts.size > 0 %}
-    <h4>Posts</h4>
-    {% for post in page.posts %}
-      <div class="tag-entry">
-        {% if post.redirect == blank %}
-          <a class="tag-entry-link" href="{{ post.url | relative_url }}">
-            <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
-          </a>
-        {% elsif post.redirect contains '://' %}
-          <a class="tag-entry-link" href="{{ post.redirect }}" target="_blank">
-            <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></h2>
-          </a>
-        {% else %}
-          <a class="tag-entry-link" href="{{ post.redirect | relative_url }}">
-            <h2 class="tag-entry-title">{{ post.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
-          </a>
-        {% endif %}
-        {% if post.description %}<p class="tag-entry-desc">{{ post.description }}</p>{% endif %}
-      </div>
-    {% endfor %}
+      <h4>Posts</h4>
+      {% for post in page.posts %}
+        <div class="tag-entry">
+          {% if post.redirect == blank %}
+            <a class="tag-entry-link" href="{{ post.url | relative_url }}">
+              <h2 class="tag-entry-title">
+                {{ post.title }}
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
+            </a>
+          {% elsif post.redirect contains '://' %}
+            <a class="tag-entry-link" href="{{ post.redirect }}" target="_blank">
+              <h2 class="tag-entry-title">
+                {{ post.title }}
+                <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+              </h2>
+            </a>
+          {% else %}
+            <a class="tag-entry-link" href="{{ post.redirect | relative_url }}">
+              <h2 class="tag-entry-title">
+                {{ post.title }}
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
+            </a>
+          {% endif %}
+          {% if post.description %}
+            <p class="tag-entry-desc">{{ post.description }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
     {% endif %}
 
     {% comment %} Projects with this tag {% endcomment %}
-    {% assign tagged_projects = "" | split: "" %}
+    {% assign tagged_projects = '' | split: '' %}
     {% for project in site.projects %}
       {% if project.tags contains page.title or project.category == page.title %}
         {% assign tagged_projects = tagged_projects | push: project %}
@@ -199,19 +248,24 @@ layout: default
     {% endfor %}
 
     {% if tagged_projects.size > 0 %}
-    <h4>Projects</h4>
-    {% for project in tagged_projects %}
-      <div class="tag-entry">
-        <a class="tag-entry-link" href="{{ project.url | relative_url }}">
-          <h2 class="tag-entry-title">{{ project.title }} <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
-        </a>
-        {% if project.description %}<p class="tag-entry-desc">{{ project.description }}</p>{% endif %}
-      </div>
-    {% endfor %}
+      <h4>Projects</h4>
+      {% for project in tagged_projects %}
+        <div class="tag-entry">
+          <a class="tag-entry-link" href="{{ project.url | relative_url }}">
+            <h2 class="tag-entry-title">
+              {{ project.title }}
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
+          </a>
+          {% if project.description %}
+            <p class="tag-entry-desc">{{ project.description }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
     {% endif %}
 
     {% comment %} Gallery items with this tag {% endcomment %}
-    {% assign tagged_gallery = "" | split: "" %}
+    {% assign tagged_gallery = '' | split: '' %}
     {% for item in site.data.gallery %}
       {% if item.tags contains page.title %}
         {% assign tagged_gallery = tagged_gallery | push: item %}
@@ -219,15 +273,17 @@ layout: default
     {% endfor %}
 
     {% if tagged_gallery.size > 0 %}
-    <h4>Gallery</h4>
-    <div class="row g-3" style="margin-bottom: 1.5rem;">
-      {% for item in tagged_gallery limit: 12 %}
-        {% include gallery_card.liquid item=item loading="lazy" %}
-      {% endfor %}
-    </div>
-    {% if tagged_gallery.size > 12 %}
-      <p><a href="{{ '/gallery/' | relative_url }}">See all {{ tagged_gallery.size }} in gallery →</a></p>
-    {% endif %}
+      <h4>Gallery</h4>
+      <div class="row g-3" style="margin-bottom: 1.5rem;">
+        {% for item in tagged_gallery limit: 12 %}
+          {% include gallery_card.liquid item=item loading="lazy" %}
+        {% endfor %}
+      </div>
+      {% if tagged_gallery.size > 12 %}
+        <p>
+          <a href="{{ '/gallery/' | relative_url }}">See all {{ tagged_gallery.size }} in gallery →</a>
+        </p>
+      {% endif %}
     {% endif %}
 
     {% if page.posts.size == 0 and tagged_projects.size == 0 and tagged_gallery.size == 0 %}

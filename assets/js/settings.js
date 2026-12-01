@@ -78,8 +78,8 @@
       panel.classList.toggle("open");
       if (panel.classList.contains("open")) {
         var rect = toggle.getBoundingClientRect();
-        panel.style.top = (rect.bottom + 4) + "px";
-        panel.style.right = (window.innerWidth - rect.right) + "px";
+        panel.style.top = rect.bottom + 4 + "px";
+        panel.style.right = window.innerWidth - rect.right + "px";
       }
     });
 
@@ -144,21 +144,35 @@
       var img = galleryQueue.shift();
       if (img.getAttribute("data-gallery-src")) {
         galleryLoadingCount++;
-        img.addEventListener("load", function onLoad() {
-          img.removeEventListener("load", onLoad);
-          galleryLoadingCount--;
-          galleryLoadNext();
-        }, { once: true });
-        img.addEventListener("error", function onError() {
-          img.removeEventListener("error", onError);
-          galleryLoadingCount--;
-          galleryLoadNext();
-        }, { once: true });
+        img.addEventListener(
+          "load",
+          function onLoad() {
+            img.removeEventListener("load", onLoad);
+            galleryLoadingCount--;
+            galleryLoadNext();
+          },
+          { once: true }
+        );
+        img.addEventListener(
+          "error",
+          function onError() {
+            img.removeEventListener("error", onError);
+            galleryLoadingCount--;
+            galleryLoadNext();
+          },
+          { once: true }
+        );
         // Restore real src/srcset
         var realSrc = img.getAttribute("data-gallery-src");
-        if (realSrc) { img.src = realSrc; img.removeAttribute("data-gallery-src"); }
+        if (realSrc) {
+          img.src = realSrc;
+          img.removeAttribute("data-gallery-src");
+        }
         var realSrcset = img.getAttribute("data-gallery-srcset");
-        if (realSrcset) { img.srcset = realSrcset; img.removeAttribute("data-gallery-srcset"); }
+        if (realSrcset) {
+          img.srcset = realSrcset;
+          img.removeAttribute("data-gallery-srcset");
+        }
         var picture = img.closest("picture");
         if (picture) {
           picture.querySelectorAll("source[data-gallery-srcset]").forEach(function (source) {
@@ -217,10 +231,7 @@
     var giscusFrame = document.querySelector("iframe.giscus-frame");
     if (giscusFrame && giscusFrame.contentWindow) {
       try {
-        giscusFrame.contentWindow.postMessage(
-          { giscus: { setConfig: { theme: theme } } },
-          "https://giscus.app"
-        );
+        giscusFrame.contentWindow.postMessage({ giscus: { setConfig: { theme: theme } } }, "https://giscus.app");
       } catch (e) {}
     }
 
@@ -269,16 +280,24 @@
       // Only restore if it still has stashed src (not already restored)
       if (img.getAttribute("data-lowdata-src")) {
         lowDataLoadingCount++;
-        img.addEventListener("load", function onLoad() {
-          img.removeEventListener("load", onLoad);
-          lowDataLoadingCount--;
-          lowDataLoadNext();
-        }, { once: true });
-        img.addEventListener("error", function onError() {
-          img.removeEventListener("error", onError);
-          lowDataLoadingCount--;
-          lowDataLoadNext();
-        }, { once: true });
+        img.addEventListener(
+          "load",
+          function onLoad() {
+            img.removeEventListener("load", onLoad);
+            lowDataLoadingCount--;
+            lowDataLoadNext();
+          },
+          { once: true }
+        );
+        img.addEventListener(
+          "error",
+          function onError() {
+            img.removeEventListener("error", onError);
+            lowDataLoadingCount--;
+            lowDataLoadNext();
+          },
+          { once: true }
+        );
         lowDataRestoreImage(img);
       }
     }
@@ -360,16 +379,19 @@
       lowDataQueue = [];
       lowDataLoadingCount = 0;
       if (lowDataObserver) lowDataObserver.disconnect();
-      lowDataObserver = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            var img = entry.target;
-            lowDataObserver.unobserve(img);
-            lowDataQueue.push(img);
-            lowDataLoadNext();
-          }
-        });
-      }, { rootMargin: "200% 0px" });
+      lowDataObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var img = entry.target;
+              lowDataObserver.unobserve(img);
+              lowDataQueue.push(img);
+              lowDataLoadNext();
+            }
+          });
+        },
+        { rootMargin: "200% 0px" }
+      );
 
       document.querySelectorAll("img[data-lowdata-src]").forEach(function (img) {
         lowDataObserver.observe(img);

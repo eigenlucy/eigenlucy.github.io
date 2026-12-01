@@ -53,7 +53,8 @@
       loading="eager"
     />
 
-  {% else %} {% comment %} This part is for iframes like YouTube {% endcomment %}
+  {% else %}
+    {% comment %} This part is for iframes like YouTube {% endcomment %}
     <iframe
       src="{{ include.path }}"
       {% if include.class %}
@@ -90,10 +91,10 @@
       {% if include.title %}
         title="{{ include.title }}"
       {% endif %}
-      {% if include.loading %} 
-         loading="{{ include.loading }}"
+      {% if include.loading %}
+        loading="{{ include.loading }}"
       {% elsif site.lazy_loading_images %}
-         loading="lazy"
+        loading="lazy"
       {% endif %}
     />
   {% endif %}
@@ -104,18 +105,18 @@
 
 {% comment %} Original script for custom play button - kept for consistency {% endcomment %}
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });

@@ -1,13 +1,13 @@
 {%- assign spotify_url = include.url | strip -%}
-{%- assign spotify_path = spotify_url | remove: "https://open.spotify.com/" -%}
-{%- assign spotify_parts = spotify_path | split: "/" -%}
+{%- assign spotify_path = spotify_url | remove: 'https://open.spotify.com/' -%}
+{%- assign spotify_parts = spotify_path | split: '/' -%}
 {%- assign spotify_type = spotify_parts[0] -%}
 {%- assign spotify_id = spotify_parts[1] -%}
 
-{%- if spotify_type == "track" or spotify_type == "episode" -%}
-  {%- assign default_height = "152" -%}
+{%- if spotify_type == 'track' or spotify_type == 'episode' -%}
+  {%- assign default_height = '152' -%}
 {%- else -%}
-  {%- assign default_height = "352" -%}
+  {%- assign default_height = '352' -%}
 {%- endif -%}
 
 <figure class="spotify-embed">

@@ -109,7 +109,6 @@ zotero_username: # your zotero username
 
 contact_note: >
 
-
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
 # -----------------------------------------------------------------------------
@@ -167,7 +166,6 @@ external_sources:
 external_sources_exclude:
   - "Origin is the Goal"
   - "The Trans Continental Exodus"
-
 
 # -----------------------------------------------------------------------------
 # Collections
@@ -301,7 +299,6 @@ display_categories: ["essay", "blog"] # these categories will be displayed on th
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
 # -----------------------------------------------------------------------------
-
 
 # Jekyll Link Attributes
 # -----------------------------------------------------------------------------

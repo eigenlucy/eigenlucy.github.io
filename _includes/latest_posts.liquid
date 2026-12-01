@@ -1,6 +1,6 @@
 <div class="news">
   {% if site.latest_posts != blank %}
-    {% assign blog_posts = site.posts | where_exp: "p", "p.url contains '/blog/'" %}
+    {% assign blog_posts = site.posts | where_exp: 'p', "p.url contains '/blog/'" %}
     {% assign latest_posts_size = blog_posts | size %}
     <div
       class="table-responsive"

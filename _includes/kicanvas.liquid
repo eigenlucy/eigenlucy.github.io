@@ -1,11 +1,11 @@
 {%- assign kc_src = include.src -%}
-{%- assign kc_controls = include.controls | default: "full" -%}
+{%- assign kc_controls = include.controls | default: 'full' -%}
 
 <div class="kicanvas-wrapper">
-  {%- if kc_src contains "://" -%}
-  <kicanvas-embed src="{{ kc_src }}" controls="{{ kc_controls }}"></kicanvas-embed>
+  {%- if kc_src contains '://' -%}
+    <kicanvas-embed src="{{ kc_src }}" controls="{{ kc_controls }}"></kicanvas-embed>
   {%- else -%}
-  <kicanvas-embed src="{{ kc_src | relative_url }}" controls="{{ kc_controls }}"></kicanvas-embed>
+    <kicanvas-embed src="{{ kc_src | relative_url }}" controls="{{ kc_controls }}"></kicanvas-embed>
   {%- endif -%}
 </div>
 <script type="module" src="{{ '/assets/js/kicanvas.js' | relative_url }}"></script>

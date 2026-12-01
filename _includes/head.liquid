@@ -1,11 +1,12 @@
 <script>
   // Define critical theme functions globally and early to prevent ReferenceErrors
-  window.determineComputedTheme = function() {
+  window.determineComputedTheme = function () {
     // console.log('Early global determineComputedTheme: returning dark');
     return 'dark'; // Hardcode to dark as site is dark-only
   };
 
-  window.initThemeGlobal = function() { // Renamed to avoid potential naming conflicts
+  window.initThemeGlobal = function () {
+    // Renamed to avoid potential naming conflicts
     // console.log('Early global initThemeGlobal: setting dark theme attributes');
     if (document.documentElement) {
       document.documentElement.setAttribute('data-theme-setting', 'dark');
@@ -25,9 +26,9 @@
   if (localStorage) {
     localStorage.setItem('theme', 'dark');
   }
-  // Call the global initializer once, early. 
+  // Call the global initializer once, early.
   // Other scripts like theme.js will also run their initialization (e.g., on DOMContentLoaded)
-  window.initThemeGlobal(); 
+  window.initThemeGlobal();
 </script>
 <!-- Metadata, OpenGraph and Schema.org -->
 {% include metadata.liquid %}
@@ -64,7 +65,10 @@
 <!-- Site-specific Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
+  rel="stylesheet"
+>
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link

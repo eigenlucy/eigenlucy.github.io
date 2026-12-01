@@ -52,19 +52,19 @@ $(document).ready(function () {
 
   $(".jupyter-notebook-iframe-container iframe").each(function () {
     var iframe = this;
-    var applyJupyterStyles = function() {
-        if (iframe.contentWindow && iframe.contentWindow.document && iframe.contentWindow.document.head) {
-            // Check if CSS link already exists
-            if (!$(iframe.contentWindow.document.head).find('link[href="' + cssLink.href + '"]').length) {
-                 $(iframe.contentWindow.document.head).append(cssLink.cloneNode(true));
-            }
+    var applyJupyterStyles = function () {
+      if (iframe.contentWindow && iframe.contentWindow.document && iframe.contentWindow.document.head) {
+        // Check if CSS link already exists
+        if (!$(iframe.contentWindow.document.head).find('link[href="' + cssLink.href + '"]').length) {
+          $(iframe.contentWindow.document.head).append(cssLink.cloneNode(true));
         }
-        if (iframe.contentWindow && iframe.contentWindow.document && iframe.contentWindow.document.body) {
-            $(iframe.contentWindow.document.body).attr({
-              "data-jp-theme-light": "false",
-              "data-jp-theme-name": "JupyterLab Dark",
-            });
-        }
+      }
+      if (iframe.contentWindow && iframe.contentWindow.document && iframe.contentWindow.document.body) {
+        $(iframe.contentWindow.document.body).attr({
+          "data-jp-theme-light": "false",
+          "data-jp-theme-name": "JupyterLab Dark",
+        });
+      }
     };
 
     if (iframe.contentWindow && iframe.contentWindow.document && iframe.contentWindow.document.readyState === "complete") {
