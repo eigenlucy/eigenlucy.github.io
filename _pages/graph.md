@@ -2,7 +2,7 @@
 layout: page
 title: knowledge graph
 permalink: /graph/
-description: how everything on this site connects. generated from the site itself on every build.
+description: Garden, knowledge graph
 nav: false
 ---
 
