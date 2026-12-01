@@ -11,7 +11,7 @@
       {% if site.last_updated %}
         Last updated: {{ 'now' | date: '%B %d, %Y' }}.
       {% endif %}
-      <a href="https://garden.sophia-labs.com/public/eigenlucy?public_token=0d04bb51-4a2a-4895-b67e-6b03090d2846">knowledge graph</a>
+      <a href="{{ '/graph/' | relative_url }}">knowledge graph</a>
     </div>
   </footer>
 {% else %}
@@ -27,7 +27,7 @@
       {% if site.last_updated %}
         Last updated: {{ 'now' | date: '%B %d, %Y' }}.
       {% endif %}
-      <a href="https://garden.sophia-labs.com/public/eigenlucy?public_token=0d04bb51-4a2a-4895-b67e-6b03090d2846">knowledge graph</a>
+      <a href="{{ '/graph/' | relative_url }}">knowledge graph</a>
     </div>
   </footer>
 {% endif %}
