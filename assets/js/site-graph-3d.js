@@ -92,25 +92,6 @@ function webglAvailable() {
   }
 }
 
-const core = window.SiteGraph;
-if (core && webglAvailable()) {
-  core.addLayout("3d", {
-    label: "3D",
-    order: 0,
-    palette: "garden",
-    hint: HINT_3D,
-    info: "Collections are rings, pages are cards and tags are crystals. Vines show what belongs to what; coloured wires with flowing particles show links, tags and categories.",
-    view: makeView(buildGarden),
-  });
-  core.addLayout("force3d", {
-    label: "3D force",
-    order: 1,
-    hint: HINT_3D,
-    info: "3D force-directed: every page, tag and category is a sphere sized by how connected it is; linked nodes pull together in space.",
-    view: makeView(buildForce),
-  });
-}
-
 /** A core view backed by its own canvas inside the shared stage. */
 function makeView(build) {
   const view = {};
@@ -789,4 +770,25 @@ function addDust(scene, radius, center) {
   scene.add(
     new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.1, vertexColors: true, transparent: true, opacity: 0.6, sizeAttenuation: true }))
   );
+}
+
+// Register last, so every class and function above is initialised before a view can start.
+const core = window.SiteGraph;
+if (core && !webglAvailable()) core.fallback();
+if (core && webglAvailable()) {
+  core.addLayout("3d", {
+    label: "3D",
+    order: 0,
+    palette: "garden",
+    hint: HINT_3D,
+    info: "Collections are rings, pages are cards and tags are crystals. Vines show what belongs to what; coloured wires with flowing particles show links, tags and categories.",
+    view: makeView(buildGarden),
+  });
+  core.addLayout("force3d", {
+    label: "3D force",
+    order: 1,
+    hint: HINT_3D,
+    info: "3D force-directed: every page, tag and category is a sphere sized by how connected it is; linked nodes pull together in space.",
+    view: makeView(buildForce),
+  });
 }

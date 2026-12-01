@@ -48,7 +48,13 @@
       core.layouts[id] = spec;
       core.views.add(spec.view);
       renderLayoutPicker();
-      if (core.ready && !core.layout && id === core.requested) core.setLayout(id);
+      // The requested layout may arrive after a fallback was shown; switch to it unless the user picked one.
+      if (core.ready && id === core.requested && !core.userChose && core.layout !== id) core.setLayout(id);
+    },
+    // Called when 3D can't run (no WebGL, or three.js failed to load).
+    fallback() {
+      core.requested = "force2d";
+      if (core.ready && !core.layout) core.setLayout("force2d");
     },
     isVisible: (n) => !core.hidden.has(n.type),
     edgeVisible: (e) =>
@@ -114,7 +120,10 @@
   }
 
   // ── Controls ──
-  layoutSelect.addEventListener("change", () => core.setLayout(layoutSelect.value));
+  layoutSelect.addEventListener("change", () => {
+    core.userChose = true;
+    core.setLayout(layoutSelect.value);
+  });
   infoBtn.addEventListener("click", () => {
     info.hidden = !info.hidden;
     infoBtn.setAttribute("aria-expanded", String(!info.hidden));
@@ -193,11 +202,12 @@
 
     core.ready = true;
     if (core.layouts[core.requested]) core.setLayout(core.requested);
-    // 3D layouts come from an ES module that may still be loading; fall back to 2D if it never arrives.
+    // 3D layouts come from an ES module that may still be loading (three.js is fetched from a CDN).
+    // Show 2D meanwhile if it is slow; the 3D view takes over as soon as it registers.
     else
       setTimeout(() => {
         if (!core.layout) core.setLayout("force2d");
-      }, 5000);
+      }, 8000);
 
     window.addEventListener("hashchange", () => {
       const id = decodeURIComponent(window.location.hash.slice(1));

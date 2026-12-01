@@ -53,7 +53,7 @@ nav: false
   { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
 </script>
 <script defer src="{{ '/assets/js/site-graph.js' | relative_url | bust_file_cache }}"></script>
-<script type="module" src="{{ '/assets/js/site-graph-3d.js' | relative_url | bust_file_cache }}"></script>
+<script type="module" src="{{ '/assets/js/site-graph-3d.js' | relative_url | bust_file_cache }}" onerror="window.SiteGraph && window.SiteGraph.fallback()"></script>
 
 <style>
   #site-graph { --sg-post: #e4572e; --sg-eigenlucy: #b5179e; --sg-project: #2a9d8f; --sg-news: #e9c46a; --sg-page: #6c8ebf; --sg-tag: #8d99ae; --sg-category: #7b2cbf; }
