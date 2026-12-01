@@ -12,7 +12,7 @@ giscus_comments: true
 
 A business card that detects alpha particles. An LED flashes and a piezo ticks on every hit, and a phone, Pi or microcontroller can read pulse heights over I²C to build an energy spectrum. It runs off a strip of solar cells charging a supercap, so there's no battery to go flat in a drawer. Made as Mithras Industrial business cards.
 
-Status: schematic done, board in layout. Not fabbed yet.
+Status: ordered 11/30/26
 
 <div class="row justify-content-center">
     <div class="col-sm-6 mt-2 mt-md-0">
