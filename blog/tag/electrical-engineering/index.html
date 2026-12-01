@@ -2,20 +2,24 @@
 <html lang="en">
   <!-- Head -->
   <head>
-  <link rel="stylesheet" href="/assets/css/tagformat.css">
+    <link rel="stylesheet" href="/assets/css/tagformat.css">
     
     <!-- Google Fonts Import -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      rel="stylesheet"
+    >
     <script>
   // Define critical theme functions globally and early to prevent ReferenceErrors
-  window.determineComputedTheme = function() {
+  window.determineComputedTheme = function () {
     // console.log('Early global determineComputedTheme: returning dark');
     return 'dark'; // Hardcode to dark as site is dark-only
   };
 
-  window.initThemeGlobal = function() { // Renamed to avoid potential naming conflicts
+  window.initThemeGlobal = function () {
+    // Renamed to avoid potential naming conflicts
     // console.log('Early global initThemeGlobal: setting dark theme attributes');
     if (document.documentElement) {
       document.documentElement.setAttribute('data-theme-setting', 'dark');
@@ -35,9 +39,9 @@
   if (localStorage) {
     localStorage.setItem('theme', 'dark');
   }
-  // Call the global initializer once, early. 
+  // Call the global initializer once, early.
   // Other scripts like theme.js will also run their initialization (e.g., on DOMContentLoaded)
-  window.initThemeGlobal(); 
+  window.initThemeGlobal();
 </script>
 <!-- Metadata, OpenGraph and Schema.org -->
 
@@ -95,7 +99,10 @@
 <!-- Site-specific Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
+  rel="stylesheet"
+>
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link
@@ -119,7 +126,7 @@
 <link rel="canonical" href="https://eigenlucy.com/blog/tag/electrical-engineering/">
 
 <!-- Theme JavaScript (applies dark theme to components) -->
-<script src="/assets/js/theme.js?45790141e6a4db5674e5ba3a77260f39"></script>
+<script src="/assets/js/theme.js?2020b593bee683371f8f54f2842a9d42"></script>
 
 <!-- GeoJSON support via Leaflet -->
 
@@ -138,9 +145,13 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav  "}>
-    <!-- Background Canvas --><!-- ADDED -->
-    <canvas id="pde-background-canvas"></canvas><!-- ADDED -->
+  <body
+    class="fixed-top-nav  "
+  >
+    <!-- Background Canvas -->
+    <!-- ADDED -->
+    <canvas id="pde-background-canvas"></canvas>
+    <!-- ADDED -->
 
     <!-- Header -->
     <header>
@@ -181,6 +192,8 @@
 
           <!-- Other pages -->
           
+          
+            
           
             
           
@@ -389,18 +402,10 @@
               <i class="fa-solid fa-gear"></i>
             </button>
             <div class="settings-panel" id="settings-panel">
-              <label class="settings-option">
-                <input type="checkbox" id="setting-light-mode"> Light mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-readable-fonts"> Readable fonts
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-low-data"> Low data mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-high-entropy"> High entropy
-              </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-light-mode"> Light mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-readable-fonts"> Readable fonts </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-low-data"> Low data mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-high-entropy"> High entropy </label>
             </div>
           </li>
         </ul>
@@ -470,226 +475,376 @@
         <div class="tag-entry">
           
             <a class="tag-entry-link" href="/blog/2026/gamma-spec-zine/">
-              <h2 class="tag-entry-title">An Introduction to Gamma Spectroscopy <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                An Introduction to Gamma Spectroscopy
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
             </a>
           
-          <p class="tag-entry-desc">Gamma Spec Theory, Modeling, and PCB Design. Article for Hardware Thrashers of X</p>
+          
+            <p class="tag-entry-desc">Gamma Spec Theory, Modeling, and PCB Design. Article for Hardware Thrashers of X</p>
+          
         </div>
       
         <div class="tag-entry">
           
             <a class="tag-entry-link" href="https://hackaday.io/project/202611-openflashlight" target="_blank">
-              <h2 class="tag-entry-title">OpenFlashlight <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                OpenFlashlight
+                <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+              </h2>
             </a>
           
-          <p class="tag-entry-desc">Open source flashlight/handheld laser kit with ATTiny816 CC driver + battery charger PCB</p>
+          
+            <p class="tag-entry-desc">Open source flashlight/handheld laser kit with ATTiny816 CC driver + battery charger PCB</p>
+          
         </div>
       
         <div class="tag-entry">
           
             <a class="tag-entry-link" href="https://hackaday.io/project/202604-femtofox-pro-tx-power-power-consumption-testing" target="_blank">
-              <h2 class="tag-entry-title">Femtofox Pro TX Power + Power Consumption Testing <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                Femtofox Pro TX Power + Power Consumption Testing
+                <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+              </h2>
             </a>
           
-          <p class="tag-entry-desc">E22-900M-30S boosted LoRa gateway TX power testing + Femtofox Pro Linux Meshtastic Node power usage testing</p>
+          
+            <p class="tag-entry-desc">E22-900M-30S boosted LoRa gateway TX power testing + Femtofox Pro Linux Meshtastic Node power usage testing</p>
+          
         </div>
       
         <div class="tag-entry">
           
             <a class="tag-entry-link" href="/blog/2025/post4/">
-              <h2 class="tag-entry-title">WASP, Wearable AI Synthesis Platform <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                WASP, Wearable AI Synthesis Platform
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
             </a>
           
-          <p class="tag-entry-desc">An open source AI weable project</p>
+          
+            <p class="tag-entry-desc">An open source AI weable project</p>
+          
         </div>
       
         <div class="tag-entry">
           
             <a class="tag-entry-link" href="/blog/2025/spacebridgeHABPCB/">
-              <h2 class="tag-entry-title">Spacebridge HAB PCB Development <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                Spacebridge HAB PCB Development
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
             </a>
           
-          <p class="tag-entry-desc">Meshtastic DIY High Altitude Ballooning at Noisebridge Hackerspace</p>
+          
+            <p class="tag-entry-desc">Meshtastic DIY High Altitude Ballooning at Noisebridge Hackerspace</p>
+          
         </div>
       
         <div class="tag-entry">
           
             <a class="tag-entry-link" href="/blog/2025/SF/">
-              <h2 class="tag-entry-title">Hello, San Francisco <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                Hello, San Francisco
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
             </a>
           
-          <p class="tag-entry-desc">A Variety of Fun Updates and Adventures</p>
+          
+            <p class="tag-entry-desc">A Variety of Fun Updates and Adventures</p>
+          
         </div>
       
         <div class="tag-entry">
           
             <a class="tag-entry-link" href="/blog/2024/SF/">
-              <h2 class="tag-entry-title">OpenSauce 2024 <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+              <h2 class="tag-entry-title">
+                OpenSauce 2024
+                <i class="fa-solid fa-arrow-right fa-xs"></i>
+              </h2>
             </a>
           
-          <p class="tag-entry-desc">Exhibiting at OpenSauce 2023 and Related SF Adventures</p>
+          
+            <p class="tag-entry-desc">Exhibiting at OpenSauce 2023 and Related SF Adventures</p>
+          
         </div>
       
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/10kwmagnetron/">
-            <h2 class="tag-entry-title">Microwave Furnace <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Microwave Furnace
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">10kW of 2.4GHz RF :3</p>
+          
+            <p class="tag-entry-desc">10kW of 2.4GHz RF :3</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/BQ2425X_MicroMPPT/">
-            <h2 class="tag-entry-title">ESP32S2 MicroMPPT <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              ESP32S2 MicroMPPT
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">BQ2425X Dynamic Power Management as Low cost Solar MPPT/BMS</p>
+          
+            <p class="tag-entry-desc">BQ2425X Dynamic Power Management as Low cost Solar MPPT/BMS</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/FM%20Transmitter/">
-            <h2 class="tag-entry-title">Bluetooth/FM Transmitter <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Bluetooth/FM Transmitter
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">DIY SI4712/ESP32 Base Bluetooth->FM Transmitter</p>
+          
+            <p class="tag-entry-desc">DIY SI4712/ESP32 Base Bluetooth->FM Transmitter</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/NFC_Implant/">
-            <h2 class="tag-entry-title">NFC/LED Chip Implant <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              NFC/LED Chip Implant
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Notes on-Implanting an xSiiD NFC/LED Chip</p>
+          
+            <p class="tag-entry-desc">Notes on-Implanting an xSiiD NFC/LED Chip</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/ST25_xSIID_PKE_CarAccess/">
-            <h2 class="tag-entry-title">Solar Powered NFC Transponder <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Solar Powered NFC Transponder
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Solar powered NFC transponer for PSK car access/ignition via xSIID NFC implant.</p>
+          
+            <p class="tag-entry-desc">Solar powered NFC transponer for PSK car access/ignition via xSIID NFC implant.</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/atopile_guide/">
-            <h2 class="tag-entry-title">Intro to Atopile <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Intro to Atopile
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Installation, usage, and best-practices</p>
+          
+            <p class="tag-entry-desc">Installation, usage, and best-practices</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/diyairtag/">
-            <h2 class="tag-entry-title">DIY Airtag <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              DIY Airtag
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Low cost open-source Find My Network geolocator</p>
+          
+            <p class="tag-entry-desc">Low cost open-source Find My Network geolocator</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/drsstc/">
-            <h2 class="tag-entry-title">DRSSTC1 <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              DRSSTC1
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Tiny Dual Resonant Solid State Telsa Coil</p>
+          
+            <p class="tag-entry-desc">Tiny Dual Resonant Solid State Telsa Coil</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/electroplating/">
-            <h2 class="tag-entry-title">Copper electroplating printed parts <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Copper electroplating printed parts
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">CuSO4 electroplating on mSLA/FDM 3D printed parts</p>
+          
+            <p class="tag-entry-desc">CuSO4 electroplating on mSLA/FDM 3D printed parts</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/femtofox-mppt/">
-            <h2 class="tag-entry-title">Femtofox MPPT <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Femtofox MPPT
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">MPPT for the Femtofox Linux Meshtastic Client</p>
+          
+            <p class="tag-entry-desc">MPPT for the Femtofox Linux Meshtastic Client</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/femtofox/">
-            <h2 class="tag-entry-title">Femtofox Project <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Femtofox Project
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Configuration guidelines, power usage testing, RF transmit power testing</p>
+          
+            <p class="tag-entry-desc">Configuration guidelines, power usage testing, RF transmit power testing</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/gammaspectroscopy/">
-            <h2 class="tag-entry-title">Gamma Spectroscopy <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Gamma Spectroscopy
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Modeling and buidling scintillator + SiPM gamma spectroscopes for radioisotope identification</p>
+          
+            <p class="tag-entry-desc">Modeling and buidling scintillator + SiPM gamma spectroscopes for radioisotope identification</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/izzymonitor/">
-            <h2 class="tag-entry-title">Izzymonitor HAOS Control Panel <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Izzymonitor HAOS Control Panel
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">ESP32-S3 based ESPHome HAOS Panel</p>
+          
+            <p class="tag-entry-desc">ESP32-S3 based ESPHome HAOS Panel</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/mea_arrays/">
-            <h2 class="tag-entry-title">Microelectrode Arrays <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Microelectrode Arrays
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Constructing microelectrode arrays for cultured neurons for Frontier Tower's Neurotech floor</p>
+          
+            <p class="tag-entry-desc">Constructing microelectrode arrays for cultured neurons for Frontier Tower's Neurotech floor</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/micromppt/">
-            <h2 class="tag-entry-title">Micromppt <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Micromppt
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">800mV-5.5Vin MPPT Boost Charger with Autonomous Perturb-and-Observe Setpoint Adjustment</p>
+          
+            <p class="tag-entry-desc">800mV-5.5Vin MPPT Boost Charger with Autonomous Perturb-and-Observe Setpoint Adjustment</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/nixonbot/">
-            <h2 class="tag-entry-title">Head In A Jar (Opensauce 2025) <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Head In A Jar (Opensauce 2025)
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Nixon Tulpa, Robot Head with Silicone Skin, Interactive LLM with Knowledge Graph Integration</p>
+          
+            <p class="tag-entry-desc">Nixon Tulpa, Robot Head with Silicone Skin, Interactive LLM with Knowledge Graph Integration</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/nonhumanscent/">
-            <h2 class="tag-entry-title">Non Human Scent <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Non Human Scent
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Edge ML gas composition sensing with MOX arrays and ESP32-S3</p>
+          
+            <p class="tag-entry-desc">Edge ML gas composition sensing with MOX arrays and ESP32-S3</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/openflashlight/">
-            <h2 class="tag-entry-title">Open Flashlight <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Open Flashlight
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">Open Source Flashlight with Atopile</p>
+          
+            <p class="tag-entry-desc">Open Source Flashlight with Atopile</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/pumpkin/">
-            <h2 class="tag-entry-title">3D Printed Neopixel LED Pumpkin <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              3D Printed Neopixel LED Pumpkin
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">3D Printed Neopixel Halloween Pumpkin with ATTiny85</p>
+          
+            <p class="tag-entry-desc">3D Printed Neopixel Halloween Pumpkin with ATTiny85</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/spacebridgehabpcb/">
-            <h2 class="tag-entry-title">Spacebridge HAB PCB <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Spacebridge HAB PCB
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">High altitude balloon payload PCB with LoRa, GPS, heating, enviromental sensing, and a cutoff mechanism</p>
+          
+            <p class="tag-entry-desc">High altitude balloon payload PCB with LoRa, GPS, heating, enviromental sensing, and a cutoff mechanism</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/veramonitor/">
-            <h2 class="tag-entry-title">Veramonitor HAOS Control Panel <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Veramonitor HAOS Control Panel
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">ESP32-S3 based ESPHome HAOS Panel</p>
+          
+            <p class="tag-entry-desc">ESP32-S3 based ESPHome HAOS Panel</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/voron24/">
-            <h2 class="tag-entry-title">Voron 2.4 Build <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              Voron 2.4 Build
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">350mm Self Sourced Voron V2.4r2</p>
+          
+            <p class="tag-entry-desc">350mm Self Sourced Voron V2.4r2</p>
+          
         </div>
       
         <div class="tag-entry">
           <a class="tag-entry-link" href="/projects/wasp/">
-            <h2 class="tag-entry-title">WASP, Wearable AI Synthesis Platform <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+            <h2 class="tag-entry-title">
+              WASP, Wearable AI Synthesis Platform
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
           </a>
-          <p class="tag-entry-desc">BLE 5.2 module for wearable conversation transcription and analysis</p>
+          
+            <p class="tag-entry-desc">BLE 5.2 module for wearable conversation transcription and analysis</p>
+          
         </div>
       
       
@@ -733,18 +888,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -752,8 +907,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">MASSIVE spark gap tesla coil at LOD labs</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -796,18 +950,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -815,8 +969,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">Wirelessly powered capacitively coupled wireless bike at LOD labs</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -830,7 +983,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/nonhumanscent.png-480.webp 480w,assets/img/Gallery/nonhumanscent.png-800.webp 800w,assets/img/Gallery/nonhumanscent.png-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -838,7 +993,9 @@
         src="/assets/img/Gallery/nonhumanscent.png"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/nonhumanscent.png';"
         
@@ -847,8 +1004,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://github.com/eigenlucy/nonhumanscent">nonhumanscent</a>, ML-assisted gas composition sensing with BME688 and ESP32S3</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -862,7 +1018,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/micrompptv3.png-480.webp 480w,assets/img/Gallery/micrompptv3.png-800.webp 800w,assets/img/Gallery/micrompptv3.png-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -870,7 +1028,9 @@
         src="/assets/img/Gallery/micrompptv3.png"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/micrompptv3.png';"
         
@@ -879,8 +1039,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://github.com/eigenlucy/micromppt">Micromppt V3</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -894,7 +1053,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/txpowertest.jpg-480.webp 480w,assets/img/Gallery/txpowertest.jpg-800.webp 800w,assets/img/Gallery/txpowertest.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -902,7 +1063,9 @@
         src="/assets/img/Gallery/txpowertest.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/txpowertest.jpg';"
         
@@ -911,8 +1074,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://hackaday.io/project/202604-femtofox-pro-tx-power-power-consumption-testing">Femtofox/E22-900M30S TX Power Testing</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -926,7 +1088,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/blacksands_balloon.jpg-480.webp 480w,assets/img/Gallery/blacksands_balloon.jpg-800.webp 800w,assets/img/Gallery/blacksands_balloon.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -934,7 +1098,9 @@
         src="/assets/img/Gallery/blacksands_balloon.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/blacksands_balloon.jpg';"
         
@@ -943,8 +1109,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">Marin County Gamma/EM survey</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -958,7 +1123,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/HABLaunch.jpg-480.webp 480w,assets/img/Gallery/HABLaunch.jpg-800.webp 800w,assets/img/Gallery/HABLaunch.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -966,7 +1133,9 @@
         src="/assets/img/Gallery/HABLaunch.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/HABLaunch.jpg';"
         
@@ -975,8 +1144,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://www.noisebridge.net/wiki/Spacebridge">Spacebridge HAB Launch</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -990,7 +1158,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/femtofoxgroundstation.jpg-480.webp 480w,assets/img/Gallery/femtofoxgroundstation.jpg-800.webp 800w,assets/img/Gallery/femtofoxgroundstation.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -998,7 +1168,9 @@
         src="/assets/img/Gallery/femtofoxgroundstation.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/femtofoxgroundstation.jpg';"
         
@@ -1007,8 +1179,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://github.com/femtofox/femtofox">Femtofox Based Ground Station</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1030,30 +1201,47 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/pcb-design"><i class="fa-solid fa-hashtag fa-xs"></i> pcb-design</a></h3>
+          <h3>
+            <a href="/blog/tag/pcb-design"><i class="fa-solid fa-hashtag fa-xs"></i> pcb-design</a>
+          </h3>
           
             <div class="tag-entry">
               
                 <a class="tag-entry-link" href="/blog/2025/spacebridgeHABPCB/">
-                  <h2 class="tag-entry-title">Spacebridge HAB PCB Development <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                  <h2 class="tag-entry-title">
+                    Spacebridge HAB PCB Development
+                    <i class="fa-solid fa-arrow-right fa-xs"></i>
+                  </h2>
                 </a>
               
-              <p class="tag-entry-desc">Meshtastic DIY High Altitude Ballooning at Noisebridge Hackerspace</p>
+              
+                <p class="tag-entry-desc">Meshtastic DIY High Altitude Ballooning at Noisebridge Hackerspace</p>
+              
             </div>
           
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/atopile_guide/">
-                <h2 class="tag-entry-title">Intro to Atopile <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Intro to Atopile
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Installation, usage, and best-practices</p>
+              
+                <p class="tag-entry-desc">Installation, usage, and best-practices</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/spacebridgehabpcb/">
-                <h2 class="tag-entry-title">Spacebridge HAB PCB <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Spacebridge HAB PCB
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">High altitude balloon payload PCB with LoRa, GPS, heating, enviromental sensing, and a cutoff mechanism</p>
+              
+                <p class="tag-entry-desc">High altitude balloon payload PCB with LoRa, GPS, heating, enviromental sensing, and a cutoff mechanism</p>
+              
             </div>
           
           
@@ -1071,44 +1259,71 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/rf"><i class="fa-solid fa-hashtag fa-xs"></i> rf</a></h3>
+          <h3>
+            <a href="/blog/tag/rf"><i class="fa-solid fa-hashtag fa-xs"></i> rf</a>
+          </h3>
           
             <div class="tag-entry">
               
                 <a class="tag-entry-link" href="https://hackaday.io/project/202604-femtofox-pro-tx-power-power-consumption-testing" target="_blank">
-                  <h2 class="tag-entry-title">Femtofox Pro TX Power + Power Consumption Testing <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></h2>
+                  <h2 class="tag-entry-title">
+                    Femtofox Pro TX Power + Power Consumption Testing
+                    <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+                  </h2>
                 </a>
               
-              <p class="tag-entry-desc">E22-900M-30S boosted LoRa gateway TX power testing + Femtofox Pro Linux Meshtastic Node power usage testing</p>
+              
+                <p class="tag-entry-desc">E22-900M-30S boosted LoRa gateway TX power testing + Femtofox Pro Linux Meshtastic Node power usage testing</p>
+              
             </div>
           
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/10kwmagnetron/">
-                <h2 class="tag-entry-title">Microwave Furnace <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Microwave Furnace
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">10kW of 2.4GHz RF :3</p>
+              
+                <p class="tag-entry-desc">10kW of 2.4GHz RF :3</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/FM%20Transmitter/">
-                <h2 class="tag-entry-title">Bluetooth/FM Transmitter <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Bluetooth/FM Transmitter
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">DIY SI4712/ESP32 Base Bluetooth->FM Transmitter</p>
+              
+                <p class="tag-entry-desc">DIY SI4712/ESP32 Base Bluetooth->FM Transmitter</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/diyairtag/">
-                <h2 class="tag-entry-title">DIY Airtag <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  DIY Airtag
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Low cost open-source Find My Network geolocator</p>
+              
+                <p class="tag-entry-desc">Low cost open-source Find My Network geolocator</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/femtofox/">
-                <h2 class="tag-entry-title">Femtofox Project <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Femtofox Project
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Configuration guidelines, power usage testing, RF transmit power testing</p>
+              
+                <p class="tag-entry-desc">Configuration guidelines, power usage testing, RF transmit power testing</p>
+              
             </div>
           
           
@@ -1126,21 +1341,33 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/high-voltage"><i class="fa-solid fa-hashtag fa-xs"></i> high-voltage</a></h3>
+          <h3>
+            <a href="/blog/tag/high-voltage"><i class="fa-solid fa-hashtag fa-xs"></i> high-voltage</a>
+          </h3>
           
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/10kwmagnetron/">
-                <h2 class="tag-entry-title">Microwave Furnace <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Microwave Furnace
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">10kW of 2.4GHz RF :3</p>
+              
+                <p class="tag-entry-desc">10kW of 2.4GHz RF :3</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/drsstc/">
-                <h2 class="tag-entry-title">DRSSTC1 <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  DRSSTC1
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Tiny Dual Resonant Solid State Telsa Coil</p>
+              
+                <p class="tag-entry-desc">Tiny Dual Resonant Solid State Telsa Coil</p>
+              
             </div>
           
           
@@ -1158,35 +1385,57 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/solar"><i class="fa-solid fa-hashtag fa-xs"></i> solar</a></h3>
+          <h3>
+            <a href="/blog/tag/solar"><i class="fa-solid fa-hashtag fa-xs"></i> solar</a>
+          </h3>
           
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/BQ2425X_MicroMPPT/">
-                <h2 class="tag-entry-title">ESP32S2 MicroMPPT <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  ESP32S2 MicroMPPT
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">BQ2425X Dynamic Power Management as Low cost Solar MPPT/BMS</p>
+              
+                <p class="tag-entry-desc">BQ2425X Dynamic Power Management as Low cost Solar MPPT/BMS</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/ST25_xSIID_PKE_CarAccess/">
-                <h2 class="tag-entry-title">Solar Powered NFC Transponder <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Solar Powered NFC Transponder
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Solar powered NFC transponer for PSK car access/ignition via xSIID NFC implant.</p>
+              
+                <p class="tag-entry-desc">Solar powered NFC transponer for PSK car access/ignition via xSIID NFC implant.</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/femtofox-mppt/">
-                <h2 class="tag-entry-title">Femtofox MPPT <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Femtofox MPPT
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">MPPT for the Femtofox Linux Meshtastic Client</p>
+              
+                <p class="tag-entry-desc">MPPT for the Femtofox Linux Meshtastic Client</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/micromppt/">
-                <h2 class="tag-entry-title">Micromppt <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Micromppt
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">800mV-5.5Vin MPPT Boost Charger with Autonomous Perturb-and-Observe Setpoint Adjustment</p>
+              
+                <p class="tag-entry-desc">800mV-5.5Vin MPPT Boost Charger with Autonomous Perturb-and-Observe Setpoint Adjustment</p>
+              
             </div>
           
           
@@ -1204,46 +1453,73 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/meshtastic"><i class="fa-solid fa-hashtag fa-xs"></i> meshtastic</a></h3>
+          <h3>
+            <a href="/blog/tag/meshtastic"><i class="fa-solid fa-hashtag fa-xs"></i> meshtastic</a>
+          </h3>
           
             <div class="tag-entry">
               
                 <a class="tag-entry-link" href="https://hackaday.io/project/202604-femtofox-pro-tx-power-power-consumption-testing" target="_blank">
-                  <h2 class="tag-entry-title">Femtofox Pro TX Power + Power Consumption Testing <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></h2>
+                  <h2 class="tag-entry-title">
+                    Femtofox Pro TX Power + Power Consumption Testing
+                    <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+                  </h2>
                 </a>
               
-              <p class="tag-entry-desc">E22-900M-30S boosted LoRa gateway TX power testing + Femtofox Pro Linux Meshtastic Node power usage testing</p>
+              
+                <p class="tag-entry-desc">E22-900M-30S boosted LoRa gateway TX power testing + Femtofox Pro Linux Meshtastic Node power usage testing</p>
+              
             </div>
           
             <div class="tag-entry">
               
                 <a class="tag-entry-link" href="/blog/2025/spacebridgeHABPCB/">
-                  <h2 class="tag-entry-title">Spacebridge HAB PCB Development <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                  <h2 class="tag-entry-title">
+                    Spacebridge HAB PCB Development
+                    <i class="fa-solid fa-arrow-right fa-xs"></i>
+                  </h2>
                 </a>
               
-              <p class="tag-entry-desc">Meshtastic DIY High Altitude Ballooning at Noisebridge Hackerspace</p>
+              
+                <p class="tag-entry-desc">Meshtastic DIY High Altitude Ballooning at Noisebridge Hackerspace</p>
+              
             </div>
           
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/femtofox-mppt/">
-                <h2 class="tag-entry-title">Femtofox MPPT <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Femtofox MPPT
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">MPPT for the Femtofox Linux Meshtastic Client</p>
+              
+                <p class="tag-entry-desc">MPPT for the Femtofox Linux Meshtastic Client</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/femtofox/">
-                <h2 class="tag-entry-title">Femtofox Project <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Femtofox Project
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Configuration guidelines, power usage testing, RF transmit power testing</p>
+              
+                <p class="tag-entry-desc">Configuration guidelines, power usage testing, RF transmit power testing</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/spacebridgehabpcb/">
-                <h2 class="tag-entry-title">Spacebridge HAB PCB <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Spacebridge HAB PCB
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">High altitude balloon payload PCB with LoRa, GPS, heating, enviromental sensing, and a cutoff mechanism</p>
+              
+                <p class="tag-entry-desc">High altitude balloon payload PCB with LoRa, GPS, heating, enviromental sensing, and a cutoff mechanism</p>
+              
             </div>
           
           
@@ -1261,7 +1537,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/supercaps"><i class="fa-solid fa-hashtag fa-xs"></i> supercaps</a></h3>
+          <h3>
+            <a href="/blog/tag/supercaps"><i class="fa-solid fa-hashtag fa-xs"></i> supercaps</a>
+          </h3>
           
           
           
@@ -1276,7 +1554,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg-480.webp 480w,assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg-800.webp 800w,assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1284,7 +1564,9 @@
         src="/assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg';"
         
@@ -1293,8 +1575,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">rendering of the LTC3350 supercap bidirectional converter PCB</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1308,7 +1589,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg-480.webp 480w,assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg-800.webp 800w,assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1316,7 +1599,9 @@
         src="/assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg';"
         
@@ -1325,8 +1610,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">holding the first bidirectional converter prototype I assembled :)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1340,7 +1624,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/SupercapBackupPrizmacapTop.jpg-480.webp 480w,assets/img/Gallery/SupercapBackupPrizmacapTop.jpg-800.webp 800w,assets/img/Gallery/SupercapBackupPrizmacapTop.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1348,7 +1634,9 @@
         src="/assets/img/Gallery/SupercapBackupPrizmacapTop.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/SupercapBackupPrizmacapTop.jpg';"
         
@@ -1357,8 +1645,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">LTC3110 based bidirectional converter with attiny1627 uC. produced in the process of testing kyocera-AVX prismatic caps for a variety of applications</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1372,7 +1659,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/SupercapBackupPrizmacapBottom.jpg-480.webp 480w,assets/img/Gallery/SupercapBackupPrizmacapBottom.jpg-800.webp 800w,assets/img/Gallery/SupercapBackupPrizmacapBottom.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1380,7 +1669,9 @@
         src="/assets/img/Gallery/SupercapBackupPrizmacapBottom.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/SupercapBackupPrizmacapBottom.jpg';"
         
@@ -1389,8 +1680,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">underside of the LTC3110 PCB. off-the-shelf RF cans secure two prismatic caps securing and provide some protection. produced a version with a lower profile solid aluminum can in the same style</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1411,7 +1701,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/samd21"><i class="fa-solid fa-hashtag fa-xs"></i> samd21</a></h3>
+          <h3>
+            <a href="/blog/tag/samd21"><i class="fa-solid fa-hashtag fa-xs"></i> samd21</a>
+          </h3>
           
           
           
@@ -1455,18 +1747,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -1474,8 +1766,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">IGBT singing ignition coil playing a nokia ring tone</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1489,7 +1780,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/MusicalIgnitionCoil.jpg-480.webp 480w,assets/img/Gallery/MusicalIgnitionCoil.jpg-800.webp 800w,assets/img/Gallery/MusicalIgnitionCoil.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1497,7 +1790,9 @@
         src="/assets/img/Gallery/MusicalIgnitionCoil.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/MusicalIgnitionCoil.jpg';"
         
@@ -1506,8 +1801,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">this is an ignition coil driven by an IGBT half bridge by an arduino designed to play music on a jacob's ladder. here it is producing a heart around 20khz</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1528,7 +1822,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/attiny"><i class="fa-solid fa-hashtag fa-xs"></i> attiny</a></h3>
+          <h3>
+            <a href="/blog/tag/attiny"><i class="fa-solid fa-hashtag fa-xs"></i> attiny</a>
+          </h3>
           
           
           
@@ -1543,7 +1839,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/OpenFlashLightRender.jpg-480.webp 480w,assets/img/Gallery/OpenFlashLightRender.jpg-800.webp 800w,assets/img/Gallery/OpenFlashLightRender.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1551,7 +1849,9 @@
         src="/assets/img/Gallery/OpenFlashLightRender.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/OpenFlashLightRender.jpg';"
         
@@ -1560,8 +1860,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://github.com/eigenlucy/uv-lamp">Open Flashlight</a> PCB Rendering</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1575,7 +1874,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/izzymonitor.jpg-480.webp 480w,assets/img/Gallery/izzymonitor.jpg-800.webp 800w,assets/img/Gallery/izzymonitor.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1583,7 +1884,9 @@
         src="/assets/img/Gallery/izzymonitor.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/izzymonitor.jpg';"
         
@@ -1592,8 +1895,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://eigenlucy.com/projects/izzymonitor">Izzymonitor</a> HAOS panel</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1607,7 +1909,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg-480.webp 480w,assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg-800.webp 800w,assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1615,7 +1919,9 @@
         src="/assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/SupercapBackup2ngGenRENDER.jpg';"
         
@@ -1624,8 +1930,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">rendering of the LTC3350 supercap bidirectional converter PCB</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1639,7 +1944,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg-480.webp 480w,assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg-800.webp 800w,assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1647,7 +1954,9 @@
         src="/assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/SupercapBackup2ngGenAssebled.jpg';"
         
@@ -1656,8 +1965,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">holding the first bidirectional converter prototype I assembled :)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1678,7 +1986,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/nfc"><i class="fa-solid fa-hashtag fa-xs"></i> nfc</a></h3>
+          <h3>
+            <a href="/blog/tag/nfc"><i class="fa-solid fa-hashtag fa-xs"></i> nfc</a>
+          </h3>
           
           
           
@@ -1722,18 +2032,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -1741,8 +2051,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">xSIID self implant procedure</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1756,7 +2065,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/NFCimplant.png-480.webp 480w,assets/img/Gallery/NFCimplant.png-800.webp 800w,assets/img/Gallery/NFCimplant.png-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1764,7 +2075,9 @@
         src="/assets/img/Gallery/NFCimplant.png"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/NFCimplant.png';"
         
@@ -1773,8 +2086,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">LED visible in daylight after some healing</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1856,7 +2168,7 @@
 
     
 
-     
+    
 
     
 
@@ -1876,7 +2188,7 @@
 
 <!-- Load Common JS -->
 <script src="/assets/js/no_defer.js?53d1cf2543c306b3e8fa079d639f8afb"></script>
-<script defer src="/assets/js/common.js?216398229e1165c26f17a333de18369d"></script>
+<script defer src="/assets/js/common.js?00ee4d10404a1403131bbf9f843eaa5e"></script>
 <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
@@ -1906,6 +2218,7 @@
 
 
     
+
     
 
 
@@ -1921,10 +2234,11 @@
 <script>
   
 </script>
+
     
-    
+
+
     <!-- Tag filter script -->
     <script src="/assets/js/filter.js"></script>
-
   </body>
 </html>

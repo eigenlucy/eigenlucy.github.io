@@ -1,6 +1,5 @@
 const pdfjsLib = await import("https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.min.mjs");
-pdfjsLib.GlobalWorkerOptions.workerSrc =
-  "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.worker.min.mjs";
+pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.worker.min.mjs";
 
 const params = new URLSearchParams(window.location.search);
 const filePath = params.get("file");
@@ -8,8 +7,7 @@ const startPage = parseInt(params.get("page"), 10) || 1;
 const highlightParam = params.get("highlight") || "";
 
 if (!filePath) {
-  document.getElementById("pdf-container").innerHTML =
-    "<p>No file specified. Use <code>?file=/path/to/doc.pdf</code></p>";
+  document.getElementById("pdf-container").innerHTML = "<p>No file specified. Use <code>?file=/path/to/doc.pdf</code></p>";
   throw new Error("No file param");
 }
 
@@ -67,10 +65,7 @@ async function renderPage(num) {
 
   textItems.forEach((item) => {
     const span = document.createElement("span");
-    const tx = pdfjsLib.Util.transform(
-      scaledViewport.transform,
-      item.transform
-    );
+    const tx = pdfjsLib.Util.transform(scaledViewport.transform, item.transform);
     span.textContent = item.str;
     span.style.position = "absolute";
     span.style.left = tx[4] + "px";
@@ -183,8 +178,7 @@ function updateMatchCounter() {
   }
   if (lowDataSearch && searchQuery) {
     const suffix = matches.length === 0 ? "0 on this page" : `${matches.length} on this page`;
-    matchCountSpan.innerHTML = suffix +
-      ' · <a href="#" id="pdf-search-all" style="font-size:0.75rem">search all</a>';
+    matchCountSpan.innerHTML = suffix + ' · <a href="#" id="pdf-search-all" style="font-size:0.75rem">search all</a>';
     const searchAllLink = document.getElementById("pdf-search-all");
     if (searchAllLink) {
       searchAllLink.addEventListener("click", (e) => {

@@ -2,20 +2,24 @@
 <html lang="en">
   <!-- Head -->
   <head>
-  <link rel="stylesheet" href="/assets/css/tagformat.css">
+    <link rel="stylesheet" href="/assets/css/tagformat.css">
     
     <!-- Google Fonts Import -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      rel="stylesheet"
+    >
     <script>
   // Define critical theme functions globally and early to prevent ReferenceErrors
-  window.determineComputedTheme = function() {
+  window.determineComputedTheme = function () {
     // console.log('Early global determineComputedTheme: returning dark');
     return 'dark'; // Hardcode to dark as site is dark-only
   };
 
-  window.initThemeGlobal = function() { // Renamed to avoid potential naming conflicts
+  window.initThemeGlobal = function () {
+    // Renamed to avoid potential naming conflicts
     // console.log('Early global initThemeGlobal: setting dark theme attributes');
     if (document.documentElement) {
       document.documentElement.setAttribute('data-theme-setting', 'dark');
@@ -35,9 +39,9 @@
   if (localStorage) {
     localStorage.setItem('theme', 'dark');
   }
-  // Call the global initializer once, early. 
+  // Call the global initializer once, early.
   // Other scripts like theme.js will also run their initialization (e.g., on DOMContentLoaded)
-  window.initThemeGlobal(); 
+  window.initThemeGlobal();
 </script>
 <!-- Metadata, OpenGraph and Schema.org -->
 
@@ -95,7 +99,10 @@
 <!-- Site-specific Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
+  rel="stylesheet"
+>
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link
@@ -119,7 +126,7 @@
 <link rel="canonical" href="https://eigenlucy.com/blog/tag/cybernetics/">
 
 <!-- Theme JavaScript (applies dark theme to components) -->
-<script src="/assets/js/theme.js?45790141e6a4db5674e5ba3a77260f39"></script>
+<script src="/assets/js/theme.js?2020b593bee683371f8f54f2842a9d42"></script>
 
 <!-- GeoJSON support via Leaflet -->
 
@@ -138,9 +145,13 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav  "}>
-    <!-- Background Canvas --><!-- ADDED -->
-    <canvas id="pde-background-canvas"></canvas><!-- ADDED -->
+  <body
+    class="fixed-top-nav  "
+  >
+    <!-- Background Canvas -->
+    <!-- ADDED -->
+    <canvas id="pde-background-canvas"></canvas>
+    <!-- ADDED -->
 
     <!-- Header -->
     <header>
@@ -181,6 +192,8 @@
 
           <!-- Other pages -->
           
+          
+            
           
             
           
@@ -389,18 +402,10 @@
               <i class="fa-solid fa-gear"></i>
             </button>
             <div class="settings-panel" id="settings-panel">
-              <label class="settings-option">
-                <input type="checkbox" id="setting-light-mode"> Light mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-readable-fonts"> Readable fonts
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-low-data"> Low data mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-high-entropy"> High entropy
-              </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-light-mode"> Light mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-readable-fonts"> Readable fonts </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-low-data"> Low data mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-high-entropy"> High entropy </label>
             </div>
           </li>
         </ul>
@@ -466,37 +471,59 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/ai"><i class="fa-solid fa-hashtag fa-xs"></i> ai</a></h3>
+          <h3>
+            <a href="/blog/tag/ai"><i class="fa-solid fa-hashtag fa-xs"></i> ai</a>
+          </h3>
           
             <div class="tag-entry">
               
                 <a class="tag-entry-link" href="/blog/2025/post4/">
-                  <h2 class="tag-entry-title">WASP, Wearable AI Synthesis Platform <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                  <h2 class="tag-entry-title">
+                    WASP, Wearable AI Synthesis Platform
+                    <i class="fa-solid fa-arrow-right fa-xs"></i>
+                  </h2>
                 </a>
               
-              <p class="tag-entry-desc">An open source AI weable project</p>
+              
+                <p class="tag-entry-desc">An open source AI weable project</p>
+              
             </div>
           
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/nixonbot/">
-                <h2 class="tag-entry-title">Head In A Jar (Opensauce 2025) <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Head In A Jar (Opensauce 2025)
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Nixon Tulpa, Robot Head with Silicone Skin, Interactive LLM with Knowledge Graph Integration</p>
+              
+                <p class="tag-entry-desc">Nixon Tulpa, Robot Head with Silicone Skin, Interactive LLM with Knowledge Graph Integration</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/nonhumanscent/">
-                <h2 class="tag-entry-title">Non Human Scent <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Non Human Scent
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Edge ML gas composition sensing with MOX arrays and ESP32-S3</p>
+              
+                <p class="tag-entry-desc">Edge ML gas composition sensing with MOX arrays and ESP32-S3</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/wasp/">
-                <h2 class="tag-entry-title">WASP, Wearable AI Synthesis Platform <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  WASP, Wearable AI Synthesis Platform
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">BLE 5.2 module for wearable conversation transcription and analysis</p>
+              
+                <p class="tag-entry-desc">BLE 5.2 module for wearable conversation transcription and analysis</p>
+              
             </div>
           
           
@@ -514,21 +541,33 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/neuroscience"><i class="fa-solid fa-hashtag fa-xs"></i> neuroscience</a></h3>
+          <h3>
+            <a href="/blog/tag/neuroscience"><i class="fa-solid fa-hashtag fa-xs"></i> neuroscience</a>
+          </h3>
           
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/MindInVitro/">
-                <h2 class="tag-entry-title">Mind In Vitro <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Mind In Vitro
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Open source cultured neuron headstage</p>
+              
+                <p class="tag-entry-desc">Open source cultured neuron headstage</p>
+              
             </div>
           
             <div class="tag-entry">
               <a class="tag-entry-link" href="/projects/mea_arrays/">
-                <h2 class="tag-entry-title">Microelectrode Arrays <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
+                <h2 class="tag-entry-title">
+                  Microelectrode Arrays
+                  <i class="fa-solid fa-arrow-right fa-xs"></i>
+                </h2>
               </a>
-              <p class="tag-entry-desc">Constructing microelectrode arrays for cultured neurons for Frontier Tower's Neurotech floor</p>
+              
+                <p class="tag-entry-desc">Constructing microelectrode arrays for cultured neurons for Frontier Tower's Neurotech floor</p>
+              
             </div>
           
           
@@ -607,7 +646,7 @@
 
     
 
-     
+    
 
     
 
@@ -627,7 +666,7 @@
 
 <!-- Load Common JS -->
 <script src="/assets/js/no_defer.js?53d1cf2543c306b3e8fa079d639f8afb"></script>
-<script defer src="/assets/js/common.js?216398229e1165c26f17a333de18369d"></script>
+<script defer src="/assets/js/common.js?00ee4d10404a1403131bbf9f843eaa5e"></script>
 <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
@@ -657,6 +696,7 @@
 
 
     
+
     
 
 
@@ -672,10 +712,11 @@
 <script>
   
 </script>
+
     
-    
+
+
     <!-- Tag filter script -->
     <script src="/assets/js/filter.js"></script>
-
   </body>
 </html>

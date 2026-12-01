@@ -2,20 +2,24 @@
 <html lang="en">
   <!-- Head -->
   <head>
-  <link rel="stylesheet" href="/assets/css/tagformat.css">
+    <link rel="stylesheet" href="/assets/css/tagformat.css">
     
     <!-- Google Fonts Import -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      rel="stylesheet"
+    >
     <script>
   // Define critical theme functions globally and early to prevent ReferenceErrors
-  window.determineComputedTheme = function() {
+  window.determineComputedTheme = function () {
     // console.log('Early global determineComputedTheme: returning dark');
     return 'dark'; // Hardcode to dark as site is dark-only
   };
 
-  window.initThemeGlobal = function() { // Renamed to avoid potential naming conflicts
+  window.initThemeGlobal = function () {
+    // Renamed to avoid potential naming conflicts
     // console.log('Early global initThemeGlobal: setting dark theme attributes');
     if (document.documentElement) {
       document.documentElement.setAttribute('data-theme-setting', 'dark');
@@ -35,9 +39,9 @@
   if (localStorage) {
     localStorage.setItem('theme', 'dark');
   }
-  // Call the global initializer once, early. 
+  // Call the global initializer once, early.
   // Other scripts like theme.js will also run their initialization (e.g., on DOMContentLoaded)
-  window.initThemeGlobal(); 
+  window.initThemeGlobal();
 </script>
 <!-- Metadata, OpenGraph and Schema.org -->
 
@@ -95,7 +99,10 @@
 <!-- Site-specific Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
+  rel="stylesheet"
+>
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link
@@ -119,7 +126,7 @@
 <link rel="canonical" href="https://eigenlucy.com/blog/tag/mycology/">
 
 <!-- Theme JavaScript (applies dark theme to components) -->
-<script src="/assets/js/theme.js?45790141e6a4db5674e5ba3a77260f39"></script>
+<script src="/assets/js/theme.js?2020b593bee683371f8f54f2842a9d42"></script>
 
 <!-- GeoJSON support via Leaflet -->
 
@@ -138,9 +145,13 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav  "}>
-    <!-- Background Canvas --><!-- ADDED -->
-    <canvas id="pde-background-canvas"></canvas><!-- ADDED -->
+  <body
+    class="fixed-top-nav  "
+  >
+    <!-- Background Canvas -->
+    <!-- ADDED -->
+    <canvas id="pde-background-canvas"></canvas>
+    <!-- ADDED -->
 
     <!-- Header -->
     <header>
@@ -181,6 +192,8 @@
 
           <!-- Other pages -->
           
+          
+            
           
             
           
@@ -389,18 +402,10 @@
               <i class="fa-solid fa-gear"></i>
             </button>
             <div class="settings-panel" id="settings-panel">
-              <label class="settings-option">
-                <input type="checkbox" id="setting-light-mode"> Light mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-readable-fonts"> Readable fonts
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-low-data"> Low data mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-high-entropy"> High entropy
-              </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-light-mode"> Light mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-readable-fonts"> Readable fonts </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-low-data"> Low data mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-high-entropy"> High entropy </label>
             </div>
           </li>
         </ul>
@@ -422,7 +427,8 @@
 
     
       <p class="tag-breadcrumb">
-        <a href="/blog/tag/biology"><i class="fa-solid fa-hashtag fa-xs"></i> biology</a>
+        <a href="/blog/tag/biology"
+          ><i class="fa-solid fa-hashtag fa-xs"></i> biology</a>
         <i class="fa-solid fa-chevron-right fa-xs"></i>
       </p>
     
@@ -445,40 +451,55 @@
     
 
     
-    <h4>Projects</h4>
-    
-      <div class="tag-entry">
-        <a class="tag-entry-link" href="/projects/ediblemushrooms/">
-          <h2 class="tag-entry-title">Edible Mushroom Cultivation <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
-        </a>
-        <p class="tag-entry-desc">Grain spawn/spawn bag inoculation and collecting edible fruits</p>
-      </div>
-    
-      <div class="tag-entry">
-        <a class="tag-entry-link" href="/projects/mushroom_cultivation/">
-          <h2 class="tag-entry-title">Spore Plates on Agar/LME <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
-        </a>
-        <p class="tag-entry-desc">A wide array of spores on LME/Agar spore plates. Budget friendly materials.</p>
-      </div>
-    
-      <div class="tag-entry">
-        <a class="tag-entry-link" href="/projects/panellus_stipticus/">
-          <h2 class="tag-entry-title">Panellus Stipticus <i class="fa-solid fa-arrow-right fa-xs"></i></h2>
-        </a>
-        <p class="tag-entry-desc">Panellus Stipticus Bioluminescent Mushroom Cultures. pictures, notes, cultivation guide</p>
-      </div>
-    
-    
-
-    
-    
-    
-
-    
-    <h4>Gallery</h4>
-    <div class="row g-3" style="margin-bottom: 1.5rem;">
+      <h4>Projects</h4>
       
-        <div class="col-md-3 card-item" data-tags="mycology, oyster mushrooms, biology, image">
+        <div class="tag-entry">
+          <a class="tag-entry-link" href="/projects/ediblemushrooms/">
+            <h2 class="tag-entry-title">
+              Edible Mushroom Cultivation
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
+          </a>
+          
+            <p class="tag-entry-desc">Grain spawn/spawn bag inoculation and collecting edible fruits</p>
+          
+        </div>
+      
+        <div class="tag-entry">
+          <a class="tag-entry-link" href="/projects/mushroom_cultivation/">
+            <h2 class="tag-entry-title">
+              Spore Plates on Agar/LME
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
+          </a>
+          
+            <p class="tag-entry-desc">A wide array of spores on LME/Agar spore plates. Budget friendly materials.</p>
+          
+        </div>
+      
+        <div class="tag-entry">
+          <a class="tag-entry-link" href="/projects/panellus_stipticus/">
+            <h2 class="tag-entry-title">
+              Panellus Stipticus
+              <i class="fa-solid fa-arrow-right fa-xs"></i>
+            </h2>
+          </a>
+          
+            <p class="tag-entry-desc">Panellus Stipticus Bioluminescent Mushroom Cultures. pictures, notes, cultivation guide</p>
+          
+        </div>
+      
+    
+
+    
+    
+    
+
+    
+      <h4>Gallery</h4>
+      <div class="row g-3" style="margin-bottom: 1.5rem;">
+        
+          <div class="col-md-3 card-item" data-tags="mycology, oyster mushrooms, biology, image">
   <div class="card mb-4 shadow-sm"><figure
     
   >
@@ -487,7 +508,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/PinkOysterJar.jpg-480.webp 480w,assets/img/Gallery/PinkOysterJar.jpg-800.webp 800w,assets/img/Gallery/PinkOysterJar.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -495,7 +518,9 @@
         src="/assets/img/Gallery/PinkOysterJar.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/PinkOysterJar.jpg';"
         
@@ -504,13 +529,12 @@
     
   </figure><div class="card-body">
         <p class="card-text">Brain jar🧠 (pink oyster rye berry grain spawn jar)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
-      
-        <div class="col-md-3 card-item" data-tags="mycology, biology, grain spawn, image">
+        
+          <div class="col-md-3 card-item" data-tags="mycology, biology, grain spawn, image">
   <div class="card mb-4 shadow-sm"><figure
     
   >
@@ -519,7 +543,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/LionsMane.jpg-480.webp 480w,assets/img/Gallery/LionsMane.jpg-800.webp 800w,assets/img/Gallery/LionsMane.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -527,7 +553,9 @@
         src="/assets/img/Gallery/LionsMane.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/LionsMane.jpg';"
         
@@ -536,13 +564,12 @@
     
   </figure><div class="card-body">
         <p class="card-text">this is a lion's mane that has begun to fruit in the grain spawn jar</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
-      
-        <div class="col-md-3 card-item" data-tags="mycology, biology, agar plates, liquid culture, image">
+        
+          <div class="col-md-3 card-item" data-tags="mycology, biology, agar plates, liquid culture, image">
   <div class="card mb-4 shadow-sm"><figure
     
   >
@@ -551,7 +578,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/PS_LC.JPEG-480.webp 480w,assets/img/Gallery/PS_LC.JPEG-800.webp 800w,assets/img/Gallery/PS_LC.JPEG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -559,7 +588,9 @@
         src="/assets/img/Gallery/PS_LC.JPEG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/PS_LC.JPEG';"
         
@@ -568,13 +599,12 @@
     
   </figure><div class="card-body">
         <p class="card-text">panellus stipticus liquid culture</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
-      
-        <div class="col-md-3 card-item" data-tags="mycology, biology, spawn bag, oyster mushrooms, image">
+        
+          <div class="col-md-3 card-item" data-tags="mycology, biology, spawn bag, oyster mushrooms, image">
   <div class="card mb-4 shadow-sm"><figure
     
   >
@@ -583,7 +613,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/ShroomTank.jpg-480.webp 480w,assets/img/Gallery/ShroomTank.jpg-800.webp 800w,assets/img/Gallery/ShroomTank.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -591,7 +623,9 @@
         src="/assets/img/Gallery/ShroomTank.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/ShroomTank.jpg';"
         
@@ -600,13 +634,12 @@
     
   </figure><div class="card-body">
         <p class="card-text">golden oyster mushrooms taking over a tank of mulch</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
-      
-        <div class="col-md-3 card-item" data-tags="mycology, biology, grain spawn, image">
+        
+          <div class="col-md-3 card-item" data-tags="mycology, biology, grain spawn, image">
   <div class="card mb-4 shadow-sm"><figure
     
   >
@@ -615,7 +648,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/PressureCooking.jpg-480.webp 480w,assets/img/Gallery/PressureCooking.jpg-800.webp 800w,assets/img/Gallery/PressureCooking.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -623,7 +658,9 @@
         src="/assets/img/Gallery/PressureCooking.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/PressureCooking.jpg';"
         
@@ -632,13 +669,12 @@
     
   </figure><div class="card-body">
         <p class="card-text">loading up a pressure cooker with grain spawn jars to sterilize them for inoculation</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
-      
-        <div class="col-md-3 card-item" data-tags="mycology, biology, grain spawn, image">
+        
+          <div class="col-md-3 card-item" data-tags="mycology, biology, grain spawn, image">
   <div class="card mb-4 shadow-sm"><figure
     
   >
@@ -647,7 +683,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/PressureCooking2.jpg-480.webp 480w,assets/img/Gallery/PressureCooking2.jpg-800.webp 800w,assets/img/Gallery/PressureCooking2.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -655,7 +693,9 @@
         src="/assets/img/Gallery/PressureCooking2.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/PressureCooking2.jpg';"
         
@@ -664,13 +704,12 @@
     
   </figure><div class="card-body">
         <p class="card-text">using a pressure cooker as an autoclave for spawn bag sterilization</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
-      
-        <div class="col-md-3 card-item" data-tags="mycology, agar plates, biology, image">
+        
+          <div class="col-md-3 card-item" data-tags="mycology, agar plates, biology, image">
   <div class="card mb-4 shadow-sm"><figure
     
   >
@@ -679,7 +718,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/AgarPlates.jpg-480.webp 480w,assets/img/Gallery/AgarPlates.jpg-800.webp 800w,assets/img/Gallery/AgarPlates.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -687,7 +728,9 @@
         src="/assets/img/Gallery/AgarPlates.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/AgarPlates.jpg';"
         
@@ -696,14 +739,13 @@
     
   </figure><div class="card-body">
         <p class="card-text">Agar/LME spore plates</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
+        
+      </div>
       
-    </div>
-    
     
 
     
@@ -778,7 +820,7 @@
 
     
 
-     
+    
 
     
 
@@ -798,7 +840,7 @@
 
 <!-- Load Common JS -->
 <script src="/assets/js/no_defer.js?53d1cf2543c306b3e8fa079d639f8afb"></script>
-<script defer src="/assets/js/common.js?216398229e1165c26f17a333de18369d"></script>
+<script defer src="/assets/js/common.js?00ee4d10404a1403131bbf9f843eaa5e"></script>
 <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
@@ -828,6 +870,7 @@
 
 
     
+
     
 
 
@@ -843,10 +886,11 @@
 <script>
   
 </script>
+
     
-    
+
+
     <!-- Tag filter script -->
     <script src="/assets/js/filter.js"></script>
-
   </body>
 </html>

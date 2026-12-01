@@ -2,20 +2,24 @@
 <html lang="en">
   <!-- Head -->
   <head>
-  <link rel="stylesheet" href="/assets/css/tagformat.css">
+    <link rel="stylesheet" href="/assets/css/tagformat.css">
     
     <!-- Google Fonts Import -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      rel="stylesheet"
+    >
     <script>
   // Define critical theme functions globally and early to prevent ReferenceErrors
-  window.determineComputedTheme = function() {
+  window.determineComputedTheme = function () {
     // console.log('Early global determineComputedTheme: returning dark');
     return 'dark'; // Hardcode to dark as site is dark-only
   };
 
-  window.initThemeGlobal = function() { // Renamed to avoid potential naming conflicts
+  window.initThemeGlobal = function () {
+    // Renamed to avoid potential naming conflicts
     // console.log('Early global initThemeGlobal: setting dark theme attributes');
     if (document.documentElement) {
       document.documentElement.setAttribute('data-theme-setting', 'dark');
@@ -35,9 +39,9 @@
   if (localStorage) {
     localStorage.setItem('theme', 'dark');
   }
-  // Call the global initializer once, early. 
+  // Call the global initializer once, early.
   // Other scripts like theme.js will also run their initialization (e.g., on DOMContentLoaded)
-  window.initThemeGlobal(); 
+  window.initThemeGlobal();
 </script>
 <!-- Metadata, OpenGraph and Schema.org -->
 
@@ -95,7 +99,10 @@
 <!-- Site-specific Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
+  rel="stylesheet"
+>
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link
@@ -119,7 +126,7 @@
 <link rel="canonical" href="https://eigenlucy.com/blog/tag/chemistry/">
 
 <!-- Theme JavaScript (applies dark theme to components) -->
-<script src="/assets/js/theme.js?45790141e6a4db5674e5ba3a77260f39"></script>
+<script src="/assets/js/theme.js?2020b593bee683371f8f54f2842a9d42"></script>
 
 <!-- GeoJSON support via Leaflet -->
 
@@ -138,9 +145,13 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav  "}>
-    <!-- Background Canvas --><!-- ADDED -->
-    <canvas id="pde-background-canvas"></canvas><!-- ADDED -->
+  <body
+    class="fixed-top-nav  "
+  >
+    <!-- Background Canvas -->
+    <!-- ADDED -->
+    <canvas id="pde-background-canvas"></canvas>
+    <!-- ADDED -->
 
     <!-- Header -->
     <header>
@@ -181,6 +192,8 @@
 
           <!-- Other pages -->
           
+          
+            
           
             
           
@@ -389,18 +402,10 @@
               <i class="fa-solid fa-gear"></i>
             </button>
             <div class="settings-panel" id="settings-panel">
-              <label class="settings-option">
-                <input type="checkbox" id="setting-light-mode"> Light mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-readable-fonts"> Readable fonts
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-low-data"> Low data mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-high-entropy"> High entropy
-              </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-light-mode"> Light mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-readable-fonts"> Readable fonts </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-low-data"> Low data mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-high-entropy"> High entropy </label>
             </div>
           </li>
         </ul>
@@ -466,7 +471,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG-480.webp 480w,assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG-800.webp 800w,assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -474,7 +481,9 @@
         src="/assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG';"
         
@@ -483,8 +492,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">short path distillation setup</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -527,18 +535,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -546,8 +554,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">fractional distillation + condensor column</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -561,7 +568,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/distillationthermalcam.JPG-480.webp 480w,assets/img/Gallery/distillationthermalcam.JPG-800.webp 800w,assets/img/Gallery/distillationthermalcam.JPG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -569,7 +578,9 @@
         src="/assets/img/Gallery/distillationthermalcam.JPG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/distillationthermalcam.JPG';"
         
@@ -578,8 +589,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">fractional distillation setup (thermal camera)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -593,7 +603,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/DiethylEther.JPEG-480.webp 480w,assets/img/Gallery/DiethylEther.JPEG-800.webp 800w,assets/img/Gallery/DiethylEther.JPEG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -601,7 +613,9 @@
         src="/assets/img/Gallery/DiethylEther.JPEG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/DiethylEther.JPEG';"
         
@@ -610,8 +624,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">diethyl ether extracted from starting fluid</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -625,7 +638,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/nietzscheplating.jpg-480.webp 480w,assets/img/Gallery/nietzscheplating.jpg-800.webp 800w,assets/img/Gallery/nietzscheplating.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -633,7 +648,9 @@
         src="/assets/img/Gallery/nietzscheplating.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/nietzscheplating.jpg';"
         
@@ -642,8 +659,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">coating an mSLA printed part in a polyurethane/copper nanoparticle based conductive coating to prep for electroplating</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -657,7 +673,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/electroplatingbath.JPG-480.webp 480w,assets/img/Gallery/electroplatingbath.JPG-800.webp 800w,assets/img/Gallery/electroplatingbath.JPG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -665,7 +683,9 @@
         src="/assets/img/Gallery/electroplatingbath.JPG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/electroplatingbath.JPG';"
         
@@ -674,8 +694,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">electroplating setup where copper (CuSO4 + sulfuric acid + brightener solution) is deposited on the printed piece</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -689,7 +708,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/platednietzsche.jpg-480.webp 480w,assets/img/Gallery/platednietzsche.jpg-800.webp 800w,assets/img/Gallery/platednietzsche.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -697,7 +718,9 @@
         src="/assets/img/Gallery/platednietzsche.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/platednietzsche.jpg';"
         
@@ -706,8 +729,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">mSLA resin printed part after an electroplating procedure</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -750,18 +772,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -769,8 +791,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">Addition of concentrated sulfuric acid to CuSO4 based electroplating solution</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -792,7 +813,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/distillation"><i class="fa-solid fa-hashtag fa-xs"></i> distillation</a></h3>
+          <h3>
+            <a href="/blog/tag/distillation"><i class="fa-solid fa-hashtag fa-xs"></i> distillation</a>
+          </h3>
           
           
           
@@ -807,7 +830,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG-480.webp 480w,assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG-800.webp 800w,assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -815,7 +840,9 @@
         src="/assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/DiethylEtherHeptaneExtraction.JPEG';"
         
@@ -824,8 +851,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">short path distillation setup</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -868,18 +894,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -887,8 +913,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">fractional distillation + condensor column</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -902,7 +927,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/distillationthermalcam.JPG-480.webp 480w,assets/img/Gallery/distillationthermalcam.JPG-800.webp 800w,assets/img/Gallery/distillationthermalcam.JPG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -910,7 +937,9 @@
         src="/assets/img/Gallery/distillationthermalcam.JPG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/distillationthermalcam.JPG';"
         
@@ -919,8 +948,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">fractional distillation setup (thermal camera)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -934,7 +962,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/DiethylEther.JPEG-480.webp 480w,assets/img/Gallery/DiethylEther.JPEG-800.webp 800w,assets/img/Gallery/DiethylEther.JPEG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -942,7 +972,9 @@
         src="/assets/img/Gallery/DiethylEther.JPEG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/DiethylEther.JPEG';"
         
@@ -951,8 +983,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">diethyl ether extracted from starting fluid</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -973,7 +1004,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/electroplating"><i class="fa-solid fa-hashtag fa-xs"></i> electroplating</a></h3>
+          <h3>
+            <a href="/blog/tag/electroplating"><i class="fa-solid fa-hashtag fa-xs"></i> electroplating</a>
+          </h3>
           
           
           
@@ -988,7 +1021,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/nietzscheplating.jpg-480.webp 480w,assets/img/Gallery/nietzscheplating.jpg-800.webp 800w,assets/img/Gallery/nietzscheplating.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -996,7 +1031,9 @@
         src="/assets/img/Gallery/nietzscheplating.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/nietzscheplating.jpg';"
         
@@ -1005,8 +1042,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">coating an mSLA printed part in a polyurethane/copper nanoparticle based conductive coating to prep for electroplating</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1020,7 +1056,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/electroplatingbath.JPG-480.webp 480w,assets/img/Gallery/electroplatingbath.JPG-800.webp 800w,assets/img/Gallery/electroplatingbath.JPG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1028,7 +1066,9 @@
         src="/assets/img/Gallery/electroplatingbath.JPG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/electroplatingbath.JPG';"
         
@@ -1037,8 +1077,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">electroplating setup where copper (CuSO4 + sulfuric acid + brightener solution) is deposited on the printed piece</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1052,7 +1091,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/platednietzsche.jpg-480.webp 480w,assets/img/Gallery/platednietzsche.jpg-800.webp 800w,assets/img/Gallery/platednietzsche.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -1060,7 +1101,9 @@
         src="/assets/img/Gallery/platednietzsche.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/platednietzsche.jpg';"
         
@@ -1069,8 +1112,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">mSLA resin printed part after an electroplating procedure</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1113,18 +1155,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -1132,8 +1174,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">Addition of concentrated sulfuric acid to CuSO4 based electroplating solution</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1215,7 +1256,7 @@
 
     
 
-     
+    
 
     
 
@@ -1235,7 +1276,7 @@
 
 <!-- Load Common JS -->
 <script src="/assets/js/no_defer.js?53d1cf2543c306b3e8fa079d639f8afb"></script>
-<script defer src="/assets/js/common.js?216398229e1165c26f17a333de18369d"></script>
+<script defer src="/assets/js/common.js?00ee4d10404a1403131bbf9f843eaa5e"></script>
 <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
@@ -1265,6 +1306,7 @@
 
 
     
+
     
 
 
@@ -1280,10 +1322,11 @@
 <script>
   
 </script>
+
     
-    
+
+
     <!-- Tag filter script -->
     <script src="/assets/js/filter.js"></script>
-
   </body>
 </html>

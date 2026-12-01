@@ -1,50 +1,52 @@
 //assets/filter.js
-document.addEventListener('DOMContentLoaded', function() {
-  const tagButtons = document.querySelectorAll('.tag-filter');
-  const cardsContainer = document.querySelector('.cards-container');
+document.addEventListener("DOMContentLoaded", function () {
+  const tagButtons = document.querySelectorAll(".tag-filter");
+  const cardsContainer = document.querySelector(".cards-container");
   // Updated selector to match col-md-3, which is what gallery.md should be using for cards
-  const cards = Array.from(document.querySelectorAll('.col-md-3.card-item')); 
+  const cards = Array.from(document.querySelectorAll(".col-md-3.card-item"));
 
   // References to showMoreBtn and extraTags removed as the button doesn't exist
 
-  if (cardsContainer && cards.length > 0) { // Only proceed if cards and container exist
-    tagButtons.forEach(button => {
-      button.addEventListener('click', function() {
-        const tag = button.getAttribute('data-tag');
+  if (cardsContainer && cards.length > 0) {
+    // Only proceed if cards and container exist
+    tagButtons.forEach((button) => {
+      button.addEventListener("click", function () {
+        const tag = button.getAttribute("data-tag");
 
-        tagButtons.forEach(btn => btn.classList.remove('active'));
-        button.classList.add('active');
+        tagButtons.forEach((btn) => btn.classList.remove("active"));
+        button.classList.add("active");
 
         const matchedCards = [];
         const unmatchedCards = [];
 
-        cards.forEach(card => {
-          const cardTagsString = card.getAttribute('data-tags');
-          if (cardTagsString) { // Check if data-tags attribute exists
-            const cardTags = cardTagsString.split(', ');
-            if (tag === 'all' || cardTags.includes(tag)) {
+        cards.forEach((card) => {
+          const cardTagsString = card.getAttribute("data-tags");
+          if (cardTagsString) {
+            // Check if data-tags attribute exists
+            const cardTags = cardTagsString.split(", ");
+            if (tag === "all" || cardTags.includes(tag)) {
               matchedCards.push(card);
             } else {
               unmatchedCards.push(card);
             }
           } else {
             // If a card has no tags, it won't match any specific tag other than 'all'
-            if (tag === 'all') {
-                matchedCards.push(card);
+            if (tag === "all") {
+              matchedCards.push(card);
             } else {
-                unmatchedCards.push(card);
+              unmatchedCards.push(card);
             }
           }
         });
 
-        cardsContainer.innerHTML = ''; // Clear existing cards
-        matchedCards.forEach(card => cardsContainer.appendChild(card));
-        unmatchedCards.forEach(card => cardsContainer.appendChild(card));
-        
+        cardsContainer.innerHTML = ""; // Clear existing cards
+        matchedCards.forEach((card) => cardsContainer.appendChild(card));
+        unmatchedCards.forEach((card) => cardsContainer.appendChild(card));
+
         // Trigger masonry relayout after filtering
-        if (window.jQuery && jQuery('.grid').data('masonry')) {
-          setTimeout(function() {
-            jQuery('.grid').masonry('layout');
+        if (window.jQuery && jQuery(".grid").data("masonry")) {
+          setTimeout(function () {
+            jQuery(".grid").masonry("layout");
           }, 100);
         }
       });

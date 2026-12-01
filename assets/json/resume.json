@@ -197,13 +197,7 @@
     {
       "name": "Research Engineering",
       "level": "advanced",
-      "keywords": [
-        "Teardowns",
-        "Technical Report Composition",
-        "Market Research",
-        "Reverse Engineering",
-        "Prototype Evaluation"
-      ]
+      "keywords": ["Teardowns", "Technical Report Composition", "Market Research", "Reverse Engineering", "Prototype Evaluation"]
     }
   ],
   "languages": [
@@ -275,11 +269,7 @@
     {
       "name": "Cultured Neurons / Microelectrode Arrays",
       "description": "Developing techniques for Frontier Tower's neurotech floor to read and stimulate cultured neurons, including maskless MEA fabrication, biocompatible fluid exchange systems, and custom signal acquisition boards.",
-      "keywords": [
-        "Neurotech",
-        "DIYBIO",
-        "Signal acquisition"
-      ],
+      "keywords": ["Neurotech", "DIYBIO", "Signal acquisition"],
       "startDate": "2025-01-15",
       "url": "/projects/mea_arrays/",
       "type": "application"
@@ -287,11 +277,7 @@
     {
       "name": "Micromppt",
       "description": "Low-cost 5W autonomous solar charger with embedded perturb-and-observe setpoint adjustment. Designed for Meshtastic and other low power embedded devices. Now sold and distributed by a number of Meshtastic community hardware developers.",
-      "keywords": [
-        "Power converters",
-        "Open source hardware",
-        "Solar"
-      ],
+      "keywords": ["Power converters", "Open source hardware", "Solar"],
       "startDate": "2024-11-05",
       "endDate": "2025-04-05",
       "url": "/projects/micromppt/",
@@ -300,11 +286,7 @@
     {
       "name": "Femtofox",
       "description": "Tiny, inexpensive Linux-based Meshtastic client. Configuration, power usage testing, RF transmit power characterization, and custom MPPT solar charger design.",
-      "keywords": [
-        "Meshtastic",
-        "Embedded Linux",
-        "RF"
-      ],
+      "keywords": ["Meshtastic", "Embedded Linux", "RF"],
       "startDate": "2025-02-01",
       "url": "/projects/femtofox/",
       "type": "application"
@@ -312,11 +294,7 @@
     {
       "name": "NonHumanScent, Artificial Olfaction",
       "description": "Designed electronic olfaction gas composition sensors and developed open-source edge ML electronic olfaction dev kits with MOX sensor arrays and ESP32-S3.",
-      "keywords": [
-        "Edge ML",
-        "Sensor design",
-        "Open source hardware"
-      ],
+      "keywords": ["Edge ML", "Sensor design", "Open source hardware"],
       "startDate": "2024-10-05",
       "url": "/projects/nonhumanscent/",
       "type": "application"
@@ -324,11 +302,7 @@
     {
       "name": "Gamma Spectroscopy",
       "description": "Modeling and building scintillator + SiPM gamma spectroscopes for radioisotope identification. Custom signal conditioning and pulse height analysis.",
-      "keywords": [
-        "Nuclear instrumentation",
-        "Signal processing",
-        "Sensor design"
-      ],
+      "keywords": ["Nuclear instrumentation", "Signal processing", "Sensor design"],
       "startDate": "2025-06-01",
       "url": "/projects/gammaspectroscopy/",
       "type": "application"
@@ -336,11 +310,7 @@
     {
       "name": "Spacebridge High Altitude Balloon PCB",
       "description": "High altitude balloon payload PCB with LoRa, GPS, heating, environmental sensing, and a cutoff mechanism. Built with Noisebridge's Spacebridge group.",
-      "keywords": [
-        "LoRa",
-        "PCB design",
-        "Embedded systems"
-      ],
+      "keywords": ["LoRa", "PCB design", "Embedded systems"],
       "startDate": "2025-01-05",
       "url": "/projects/spacebridgehabpcb/",
       "type": "application"
@@ -348,11 +318,7 @@
     {
       "name": "DRSSTC Tesla Coil",
       "description": "Dual resonant solid state Tesla coil. Gate driver, interrupter, and full-bridge inverter design and construction.",
-      "keywords": [
-        "High voltage",
-        "Power electronics",
-        "Resonant converters"
-      ],
+      "keywords": ["High voltage", "Power electronics", "Resonant converters"],
       "startDate": "2023-06-01",
       "url": "/projects/drsstc/",
       "type": "application"
@@ -360,11 +326,7 @@
     {
       "name": "Head In A Jar (OpenSauce 2025)",
       "description": "Interactive animatronic robot head with silicone skin, fine-tuned LLM with knowledge graph integration, and custom voice model. Exhibited at OpenSauce 2025.",
-      "keywords": [
-        "LLM",
-        "Robotics",
-        "Animatronics"
-      ],
+      "keywords": ["LLM", "Robotics", "Animatronics"],
       "startDate": "2024-04-12",
       "endDate": "2025-06-14",
       "url": "/projects/nixonbot/",
@@ -373,11 +335,7 @@
     {
       "name": "10kW Microwave Furnace",
       "description": "10kW 2.4GHz RF microwave furnace using repurposed magnetrons. High power waveguide design, interlock systems, and thermal management.",
-      "keywords": [
-        "High power RF",
-        "Waveguide design",
-        "High voltage"
-      ],
+      "keywords": ["High power RF", "Waveguide design", "High voltage"],
       "startDate": "2024-01-01",
       "url": "/projects/10kwmagnetron/",
       "type": "application"
@@ -385,11 +343,7 @@
     {
       "name": "Voron 2.4 Build",
       "description": "350mm self-sourced Voron V2.4r2 CoreXY 3D printer. Full mechanical and electrical assembly, Klipper firmware configuration.",
-      "keywords": [
-        "3D printing",
-        "CNC",
-        "Mechanical design"
-      ],
+      "keywords": ["3D printing", "CNC", "Mechanical design"],
       "startDate": "2023-09-01",
       "url": "/projects/voron24/",
       "type": "application"

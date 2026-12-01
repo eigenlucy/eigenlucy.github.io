@@ -1,7 +1,7 @@
 // Theme script: Defaults to dark, respects settings.js localStorage overrides.
 
 // Globally available function, defined immediately
-window.determineComputedTheme = function() {
+window.determineComputedTheme = function () {
   var stored = localStorage.getItem("setting-light-mode");
   if (stored !== null) return stored === "true" ? "light" : "dark";
   // No explicit preference — follow OS preference
@@ -10,13 +10,13 @@ window.determineComputedTheme = function() {
 };
 
 // Main function to apply theme settings to various components
-window.applyDarkThemeToComponents = function() {
+window.applyDarkThemeToComponents = function () {
   const theme = window.determineComputedTheme();
   // console.log("THEME.JS: applyDarkThemeToComponents() running for theme: " + theme);
 
   // Set main data attributes on <html> - this is crucial for CSS variable scoping
-  document.documentElement.setAttribute('data-theme-setting', theme);
-  document.documentElement.setAttribute('data-theme', theme);
+  document.documentElement.setAttribute("data-theme-setting", theme);
+  document.documentElement.setAttribute("data-theme", theme);
 
   // Highlight.js syntax highlighting themes
   const lightThemeElement = document.getElementById("highlight_theme_light");
@@ -32,16 +32,21 @@ window.applyDarkThemeToComponents = function() {
   const giscusFrame = document.querySelector("iframe.giscus-frame");
   if (giscusFrame && giscusFrame.contentWindow) {
     try {
-        giscusFrame.contentWindow.postMessage({ giscus: { setConfig: { theme: theme } } }, "https://giscus.app");
+      giscusFrame.contentWindow.postMessage({ giscus: { setConfig: { theme: theme } } }, "https://giscus.app");
     } catch (e) {
-        console.warn("THEME.JS: Giscus postMessage failed:", e);
+      console.warn("THEME.JS: Giscus postMessage failed:", e);
     }
   }
 
   // Mermaid diagrams theme
   if (typeof mermaid !== "undefined") {
     document.querySelectorAll(".mermaid").forEach((elem) => {
-      if (elem.previousSibling && elem.previousSibling.childNodes && elem.previousSibling.childNodes.length > 0 && typeof elem.previousSibling.childNodes[0].innerHTML === 'string') {
+      if (
+        elem.previousSibling &&
+        elem.previousSibling.childNodes &&
+        elem.previousSibling.childNodes.length > 0 &&
+        typeof elem.previousSibling.childNodes[0].innerHTML === "string"
+      ) {
         let svgCode = elem.previousSibling.childNodes[0].innerHTML;
         elem.removeAttribute("data-processed");
         elem.innerHTML = svgCode;
@@ -80,7 +85,7 @@ window.applyDarkThemeToComponents = function() {
   if (typeof medium_zoom !== "undefined") {
     let bgColor = getComputedStyle(document.documentElement).getPropertyValue("--global-bg-color");
     if (!bgColor || bgColor === "transparent" || bgColor.trim() === "") {
-        bgColor = "#1c1c1d"; // Fallback: your dark theme bg from _sass/_themes.scss
+      bgColor = "#1c1c1d"; // Fallback: your dark theme bg from _sass/_themes.scss
     }
     medium_zoom.update({
       background: bgColor + "ee", // Add alpha for transparency
@@ -90,7 +95,12 @@ window.applyDarkThemeToComponents = function() {
   // Diff2Html theme
   if (typeof Diff2HtmlUI !== "undefined") {
     document.querySelectorAll(".diff2html").forEach((elem) => {
-      if (elem.previousSibling && elem.previousSibling.childNodes && elem.previousSibling.childNodes.length > 0 && typeof elem.previousSibling.childNodes[0].innerHTML === 'string') {
+      if (
+        elem.previousSibling &&
+        elem.previousSibling.childNodes &&
+        elem.previousSibling.childNodes.length > 0 &&
+        typeof elem.previousSibling.childNodes[0].innerHTML === "string"
+      ) {
         let textData = elem.previousSibling.childNodes[0].innerHTML;
         elem.innerHTML = "";
         const configuration = { colorScheme: "dark", drawFileList: true, highlight: true, matching: "lines" };
@@ -99,18 +109,23 @@ window.applyDarkThemeToComponents = function() {
       }
     });
   }
-  
+
   // Echarts theme
   if (typeof echarts !== "undefined") {
     document.querySelectorAll(".echarts").forEach((elem) => {
-      if (elem.previousSibling && elem.previousSibling.childNodes && elem.previousSibling.childNodes.length > 0 && typeof elem.previousSibling.childNodes[0].innerHTML === 'string') {
+      if (
+        elem.previousSibling &&
+        elem.previousSibling.childNodes &&
+        elem.previousSibling.childNodes.length > 0 &&
+        typeof elem.previousSibling.childNodes[0].innerHTML === "string"
+      ) {
         let jsonData = elem.previousSibling.childNodes[0].innerHTML;
         echarts.dispose(elem); // Dispose existing instance before re-init
-        var chart = echarts.init(elem, "dark-fresh-cut"); 
+        var chart = echarts.init(elem, "dark-fresh-cut");
         try {
-            chart.setOption(JSON.parse(jsonData));
+          chart.setOption(JSON.parse(jsonData));
         } catch (e) {
-            console.warn("THEME.JS: ECharts JSON.parse or setOption error:", e);
+          console.warn("THEME.JS: ECharts JSON.parse or setOption error:", e);
         }
       }
     });
@@ -119,22 +134,27 @@ window.applyDarkThemeToComponents = function() {
   // Vega-Lite theme
   if (typeof vegaEmbed !== "undefined") {
     document.querySelectorAll(".vega-lite").forEach((elem) => {
-      if (elem.previousSibling && elem.previousSibling.childNodes && elem.previousSibling.childNodes.length > 0 && typeof elem.previousSibling.childNodes[0].innerHTML === 'string') {
+      if (
+        elem.previousSibling &&
+        elem.previousSibling.childNodes &&
+        elem.previousSibling.childNodes.length > 0 &&
+        typeof elem.previousSibling.childNodes[0].innerHTML === "string"
+      ) {
         let jsonData = elem.previousSibling.childNodes[0].innerHTML;
         elem.innerHTML = ""; // Clear previous render
         try {
-            vegaEmbed(elem, JSON.parse(jsonData), { theme: "dark" });
+          vegaEmbed(elem, JSON.parse(jsonData), { theme: "dark" });
         } catch (e) {
-            console.warn("THEME.JS: Vega-Lite JSON.parse or embed error:", e);
+          console.warn("THEME.JS: Vega-Lite JSON.parse or embed error:", e);
         }
       }
     });
   }
   // console.log("THEME.JS: Dark theme components updated by applyDarkThemeToComponents.");
-}
+};
 
 // Globally available function
-window.setThemeSetting = function(themeSetting) {
+window.setThemeSetting = function (themeSetting) {
   const theme = window.determineComputedTheme();
   localStorage.setItem("theme", theme);
   document.documentElement.setAttribute("data-theme-setting", theme);
@@ -142,7 +162,7 @@ window.setThemeSetting = function(themeSetting) {
 };
 
 // Globally available function, called from head.liquid and end of this script
-window.initTheme = function() {
+window.initTheme = function () {
   // console.log("Global initTheme() called.");
   window.setThemeSetting("dark"); // Ensure it calls the global setThemeSetting
 };
@@ -150,13 +170,14 @@ window.initTheme = function() {
 // Initial setup when this script itself is parsed and executed.
 // Respect settings.js localStorage values.
 const _initTheme = window.determineComputedTheme();
-localStorage.setItem('theme', _initTheme);
-document.documentElement.setAttribute('data-theme-setting', _initTheme);
-document.documentElement.setAttribute('data-theme', _initTheme);
+localStorage.setItem("theme", _initTheme);
+document.documentElement.setAttribute("data-theme-setting", _initTheme);
+document.documentElement.setAttribute("data-theme", _initTheme);
 
 // Call initTheme when the DOM is fully loaded to ensure all elements are available for styling.
-if (document.readyState === 'loading') {  // Or use 'interactive' or 'complete' if issues persist
-  document.addEventListener('DOMContentLoaded', function() {
+if (document.readyState === "loading") {
+  // Or use 'interactive' or 'complete' if issues persist
+  document.addEventListener("DOMContentLoaded", function () {
     // console.log("THEME.JS (DOMContentLoaded): Calling window.initTheme().");
     window.initTheme();
   });

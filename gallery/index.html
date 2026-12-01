@@ -2,20 +2,24 @@
 <html lang="en">
   <!-- Head -->
   <head>
-  <link rel="stylesheet" href="/assets/css/tagformat.css">
+    <link rel="stylesheet" href="/assets/css/tagformat.css">
     
     <!-- Google Fonts Import -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      rel="stylesheet"
+    >
     <script>
   // Define critical theme functions globally and early to prevent ReferenceErrors
-  window.determineComputedTheme = function() {
+  window.determineComputedTheme = function () {
     // console.log('Early global determineComputedTheme: returning dark');
     return 'dark'; // Hardcode to dark as site is dark-only
   };
 
-  window.initThemeGlobal = function() { // Renamed to avoid potential naming conflicts
+  window.initThemeGlobal = function () {
+    // Renamed to avoid potential naming conflicts
     // console.log('Early global initThemeGlobal: setting dark theme attributes');
     if (document.documentElement) {
       document.documentElement.setAttribute('data-theme-setting', 'dark');
@@ -35,9 +39,9 @@
   if (localStorage) {
     localStorage.setItem('theme', 'dark');
   }
-  // Call the global initializer once, early. 
+  // Call the global initializer once, early.
   // Other scripts like theme.js will also run their initialization (e.g., on DOMContentLoaded)
-  window.initThemeGlobal(); 
+  window.initThemeGlobal();
 </script>
 <!-- Metadata, OpenGraph and Schema.org -->
 
@@ -94,7 +98,10 @@
 <!-- Site-specific Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
+  rel="stylesheet"
+>
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link
@@ -118,7 +125,7 @@
 <link rel="canonical" href="https://eigenlucy.com/gallery/">
 
 <!-- Theme JavaScript (applies dark theme to components) -->
-<script src="/assets/js/theme.js?45790141e6a4db5674e5ba3a77260f39"></script>
+<script src="/assets/js/theme.js?2020b593bee683371f8f54f2842a9d42"></script>
 
 <!-- GeoJSON support via Leaflet -->
 
@@ -137,9 +144,13 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav  "}>
-    <!-- Background Canvas --><!-- ADDED -->
-    <canvas id="pde-background-canvas"></canvas><!-- ADDED -->
+  <body
+    class="fixed-top-nav  "
+  >
+    <!-- Background Canvas -->
+    <!-- ADDED -->
+    <canvas id="pde-background-canvas"></canvas>
+    <!-- ADDED -->
 
     <!-- Header -->
     <header>
@@ -180,6 +191,8 @@
 
           <!-- Other pages -->
           
+          
+            
           
             
           
@@ -386,18 +399,10 @@
               <i class="fa-solid fa-gear"></i>
             </button>
             <div class="settings-panel" id="settings-panel">
-              <label class="settings-option">
-                <input type="checkbox" id="setting-light-mode"> Light mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-readable-fonts"> Readable fonts
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-low-data"> Low data mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-high-entropy"> High entropy
-              </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-light-mode"> Light mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-readable-fonts"> Readable fonts </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-low-data"> Low data mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-high-entropy"> High entropy </label>
             </div>
           </li>
         </ul>
@@ -470,18 +475,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -489,8 +494,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">MASSIVE spark gap tesla coil at LOD labs</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -510,18 +514,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -529,8 +533,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">Wirelessly powered capacitively coupled wireless bike at LOD labs</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -548,8 +551,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://github.com/eigenlucy/nonhumanscent">nonhumanscent</a>, ML-assisted gas composition sensing with BME688 and ESP32S3</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -567,8 +569,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://github.com/eigenlucy/micromppt">Micromppt V3</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -586,8 +587,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://hackaday.io/project/202604-femtofox-pro-tx-power-power-consumption-testing">Femtofox/E22-900M30S TX Power Testing</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -605,8 +605,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">Marin County Gamma/EM survey</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -624,8 +623,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://www.noisebridge.net/wiki/Spacebridge">Spacebridge HAB Launch</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -643,8 +641,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://github.com/femtofox/femtofox">Femtofox Based Ground Station</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -662,8 +659,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://hackaday.io/project/202611-openflashlight">OpenFlashlight</a></p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -681,8 +677,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">Dinoflagelletes cell</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -702,18 +697,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -721,8 +716,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">Gallium aluminum garnet scintilator crystals</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -742,18 +736,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -761,8 +755,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">200W UV laser diode lighting a log on fire without a lens</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -780,8 +773,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">short path distillation setup</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -801,18 +793,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -820,8 +812,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">fractional distillation + condensor column</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -839,8 +830,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">fractional distillation setup (thermal camera)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -858,8 +848,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://github.com/eigenlucy/uv-lamp">Open Flashlight</a> PCB Rendering</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -877,8 +866,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://eigenlucy.com/projects/izzymonitor">Izzymonitor</a> HAOS panel</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -896,8 +884,7 @@
     
   </figure><div class="card-body">
         <p class="card-text"><a href="https://eigenlucy.com/projects/micromppt/">MicroMPPT</a> test board</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -915,8 +902,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">diethyl ether extracted from starting fluid</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -934,8 +920,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">Brain jar🧠 (pink oyster rye berry grain spawn jar)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -953,8 +938,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">rendering of the LTC3350 supercap bidirectional converter PCB</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -972,8 +956,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">holding the first bidirectional converter prototype I assembled :)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -993,18 +976,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -1012,8 +995,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">microwave oven transformer (MOT) arc</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1033,18 +1015,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -1052,8 +1034,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">IGBT singing ignition coil playing a nokia ring tone</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1071,8 +1052,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">this is an ignition coil driven by an IGBT half bridge by an arduino designed to play music on a jacob's ladder. here it is producing a heart around 20khz</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1090,8 +1070,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">this is a lion's mane that has begun to fruit in the grain spawn jar</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1109,8 +1088,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">attiny1627 (2-Series) based power usage tracker made to observe a power spike associated with a randomly triggered GSM module activation on a hydrogen gas meter. milled on an LPFK protomat.</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1128,8 +1106,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">LTC3110 based bidirectional converter with attiny1627 uC. produced in the process of testing kyocera-AVX prismatic caps for a variety of applications</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1147,8 +1124,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">underside of the LTC3110 PCB. off-the-shelf RF cans secure two prismatic caps securing and provide some protection. produced a version with a lower profile solid aluminum can in the same style</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1168,18 +1144,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -1187,8 +1163,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">voltage multiplier with ~100kV output</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1206,8 +1181,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">NEMA23 stepper motor converter to a crank generator supercap charger</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1225,8 +1199,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">printing an egg as a basking spot for one of my snakes with an MSLA resin 3D printer. she LOVES it</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1244,8 +1217,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">this is marcelle the red tail boa basking on her egg :) she's quite the hermeticist</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1263,8 +1235,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">this is a POV globe made from an addressable LED strip and random brushless motor. the wood frame was a poor choice</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1282,8 +1253,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">coating an mSLA printed part in a polyurethane/copper nanoparticle based conductive coating to prep for electroplating</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1301,8 +1271,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">electroplating setup where copper (CuSO4 + sulfuric acid + brightener solution) is deposited on the printed piece</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1320,8 +1289,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">mSLA resin printed part after an electroplating procedure</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1339,8 +1307,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">individuation of the technical object ;)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1358,8 +1325,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">ROZ Wild Robot Back Silkscreen</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1377,8 +1343,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">panellus stipticus liquid culture</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1396,8 +1361,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">testing a DRSSTC driver</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1415,8 +1379,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">guitar pedal PCB with a FLCL graphic</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1434,8 +1397,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">The Owls Are Not What They Seem</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1453,8 +1415,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">golden oyster mushrooms taking over a tank of mulch</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1472,8 +1433,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">dead analog oscilloscope running with the hood off</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1491,8 +1451,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">loading up a pressure cooker with grain spawn jars to sterilize them for inoculation</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1510,8 +1469,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">Greenhouse at Counter Culture Labs</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1529,8 +1487,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">laser engraving a table my roommate and I built (image from Deleuze and Guattari's A Thousand Plateaus)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1548,8 +1505,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">Marcelle on a 3D printed recreation of William Burroughs' Dreamachine</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1569,18 +1525,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -1588,8 +1544,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">Addition of concentrated sulfuric acid to CuSO4 based electroplating solution</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1607,8 +1562,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">using a pressure cooker as an autoclave for spawn bag sterilization</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1626,8 +1580,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">DIY stirplate with a computer fan and printed parts</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1645,8 +1598,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">Agar/LME spore plates</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1664,8 +1616,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">sad PCB lost in the reflow conveyer belt :((</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1683,8 +1634,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">playing with digital art/laser engraving. the snakeskin pattern on the wood comes from the grain on the sycamore.</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1704,18 +1654,18 @@
 
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     var playButtons = document.querySelectorAll('.video-container .play-button');
-    playButtons.forEach(function(button) {
-      button.addEventListener('click', function() {
+    playButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
         var video = button.parentElement.querySelector('video');
-        if (video) { 
-            video.style.display = 'block';
-            video.play();
-            if (button.previousElementSibling) { 
-                button.previousElementSibling.style.display = 'none'; 
-            }
-            button.style.display = 'none'; 
+        if (video) {
+          video.style.display = 'block';
+          video.play();
+          if (button.previousElementSibling) {
+            button.previousElementSibling.style.display = 'none';
+          }
+          button.style.display = 'none';
         }
       });
     });
@@ -1723,8 +1673,7 @@
 </script>
 <div class="card-body">
         <p class="card-text">xSIID self implant procedure</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1742,8 +1691,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">LED visible in daylight after some healing</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1761,8 +1709,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">building a bioactive enclosure for my ball python Basil. made with gorilla glue, spray foam, DIY tropical ABG mix, and terrafirma</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1780,8 +1727,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">completed bioactive setup for Basil :)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1799,8 +1745,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">DIY magnet implant surgery. gave myself lidocaine injections in the base of my finger, cut a pocket, and inserted a parylene c coated neodymium magnet.</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1818,8 +1763,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">zebra isopod terrarium setup</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -1897,7 +1841,7 @@
 
     
 
-     
+    
 
     
 
@@ -1917,7 +1861,7 @@
 
 <!-- Load Common JS -->
 <script src="/assets/js/no_defer.js?53d1cf2543c306b3e8fa079d639f8afb"></script>
-<script defer src="/assets/js/common.js?216398229e1165c26f17a333de18369d"></script>
+<script defer src="/assets/js/common.js?00ee4d10404a1403131bbf9f843eaa5e"></script>
 <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
@@ -1947,6 +1891,7 @@
 
 
     
+
     
 
 
@@ -1962,10 +1907,11 @@
 <script>
   
 </script>
+
     
-    
+
+
     <!-- Tag filter script -->
     <script src="/assets/js/filter.js"></script>
-
   </body>
 </html>

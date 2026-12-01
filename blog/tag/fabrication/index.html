@@ -2,20 +2,24 @@
 <html lang="en">
   <!-- Head -->
   <head>
-  <link rel="stylesheet" href="/assets/css/tagformat.css">
+    <link rel="stylesheet" href="/assets/css/tagformat.css">
     
     <!-- Google Fonts Import -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      rel="stylesheet"
+    >
     <script>
   // Define critical theme functions globally and early to prevent ReferenceErrors
-  window.determineComputedTheme = function() {
+  window.determineComputedTheme = function () {
     // console.log('Early global determineComputedTheme: returning dark');
     return 'dark'; // Hardcode to dark as site is dark-only
   };
 
-  window.initThemeGlobal = function() { // Renamed to avoid potential naming conflicts
+  window.initThemeGlobal = function () {
+    // Renamed to avoid potential naming conflicts
     // console.log('Early global initThemeGlobal: setting dark theme attributes');
     if (document.documentElement) {
       document.documentElement.setAttribute('data-theme-setting', 'dark');
@@ -35,9 +39,9 @@
   if (localStorage) {
     localStorage.setItem('theme', 'dark');
   }
-  // Call the global initializer once, early. 
+  // Call the global initializer once, early.
   // Other scripts like theme.js will also run their initialization (e.g., on DOMContentLoaded)
-  window.initThemeGlobal(); 
+  window.initThemeGlobal();
 </script>
 <!-- Metadata, OpenGraph and Schema.org -->
 
@@ -95,7 +99,10 @@
 <!-- Site-specific Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap" rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
+  rel="stylesheet"
+>
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link
@@ -119,7 +126,7 @@
 <link rel="canonical" href="https://eigenlucy.com/blog/tag/fabrication/">
 
 <!-- Theme JavaScript (applies dark theme to components) -->
-<script src="/assets/js/theme.js?45790141e6a4db5674e5ba3a77260f39"></script>
+<script src="/assets/js/theme.js?2020b593bee683371f8f54f2842a9d42"></script>
 
 <!-- GeoJSON support via Leaflet -->
 
@@ -138,9 +145,13 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav  "}>
-    <!-- Background Canvas --><!-- ADDED -->
-    <canvas id="pde-background-canvas"></canvas><!-- ADDED -->
+  <body
+    class="fixed-top-nav  "
+  >
+    <!-- Background Canvas -->
+    <!-- ADDED -->
+    <canvas id="pde-background-canvas"></canvas>
+    <!-- ADDED -->
 
     <!-- Header -->
     <header>
@@ -181,6 +192,8 @@
 
           <!-- Other pages -->
           
+          
+            
           
             
           
@@ -389,18 +402,10 @@
               <i class="fa-solid fa-gear"></i>
             </button>
             <div class="settings-panel" id="settings-panel">
-              <label class="settings-option">
-                <input type="checkbox" id="setting-light-mode"> Light mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-readable-fonts"> Readable fonts
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-low-data"> Low data mode
-              </label>
-              <label class="settings-option">
-                <input type="checkbox" id="setting-high-entropy"> High entropy
-              </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-light-mode"> Light mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-readable-fonts"> Readable fonts </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-low-data"> Low data mode </label>
+              <label class="settings-option"> <input type="checkbox" id="setting-high-entropy"> High entropy </label>
             </div>
           </li>
         </ul>
@@ -470,7 +475,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/3d-printing"><i class="fa-solid fa-hashtag fa-xs"></i> 3d printing</a></h3>
+          <h3>
+            <a href="/blog/tag/3d-printing"><i class="fa-solid fa-hashtag fa-xs"></i> 3d printing</a>
+          </h3>
           
           
           
@@ -485,7 +492,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/EggPrinting.jpg-480.webp 480w,assets/img/Gallery/EggPrinting.jpg-800.webp 800w,assets/img/Gallery/EggPrinting.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -493,7 +502,9 @@
         src="/assets/img/Gallery/EggPrinting.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/EggPrinting.jpg';"
         
@@ -502,8 +513,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">printing an egg as a basking spot for one of my snakes with an MSLA resin 3D printer. she LOVES it</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -517,7 +527,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/MarcelleEgg.jpg-480.webp 480w,assets/img/Gallery/MarcelleEgg.jpg-800.webp 800w,assets/img/Gallery/MarcelleEgg.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -525,7 +537,9 @@
         src="/assets/img/Gallery/MarcelleEgg.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/MarcelleEgg.jpg';"
         
@@ -534,8 +548,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">this is marcelle the red tail boa basking on her egg :) she's quite the hermeticist</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -549,7 +562,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/nietzscheplating.jpg-480.webp 480w,assets/img/Gallery/nietzscheplating.jpg-800.webp 800w,assets/img/Gallery/nietzscheplating.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -557,7 +572,9 @@
         src="/assets/img/Gallery/nietzscheplating.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/nietzscheplating.jpg';"
         
@@ -566,8 +583,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">coating an mSLA printed part in a polyurethane/copper nanoparticle based conductive coating to prep for electroplating</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -581,7 +597,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/platednietzsche.jpg-480.webp 480w,assets/img/Gallery/platednietzsche.jpg-800.webp 800w,assets/img/Gallery/platednietzsche.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -589,7 +607,9 @@
         src="/assets/img/Gallery/platednietzsche.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/platednietzsche.jpg';"
         
@@ -598,8 +618,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">mSLA resin printed part after an electroplating procedure</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -620,7 +639,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/cnc"><i class="fa-solid fa-hashtag fa-xs"></i> cnc</a></h3>
+          <h3>
+            <a href="/blog/tag/cnc"><i class="fa-solid fa-hashtag fa-xs"></i> cnc</a>
+          </h3>
           
           
           
@@ -635,7 +656,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/PowerUsageTrackerATtiny.jpg-480.webp 480w,assets/img/Gallery/PowerUsageTrackerATtiny.jpg-800.webp 800w,assets/img/Gallery/PowerUsageTrackerATtiny.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -643,7 +666,9 @@
         src="/assets/img/Gallery/PowerUsageTrackerATtiny.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/PowerUsageTrackerATtiny.jpg';"
         
@@ -652,8 +677,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">attiny1627 (2-Series) based power usage tracker made to observe a power spike associated with a randomly triggered GSM module activation on a hydrogen gas meter. milled on an LPFK protomat.</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -667,7 +691,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/TableEngraving.JPG-480.webp 480w,assets/img/Gallery/TableEngraving.JPG-800.webp 800w,assets/img/Gallery/TableEngraving.JPG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -675,7 +701,9 @@
         src="/assets/img/Gallery/TableEngraving.JPG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/TableEngraving.JPG';"
         
@@ -684,8 +712,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">laser engraving a table my roommate and I built (image from Deleuze and Guattari's A Thousand Plateaus)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -699,7 +726,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/Engraving.jpg-480.webp 480w,assets/img/Gallery/Engraving.jpg-800.webp 800w,assets/img/Gallery/Engraving.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -707,7 +736,9 @@
         src="/assets/img/Gallery/Engraving.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/Engraving.jpg';"
         
@@ -716,8 +747,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">playing with digital art/laser engraving. the snakeskin pattern on the wood comes from the grain on the sycamore.</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -738,7 +768,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/laser"><i class="fa-solid fa-hashtag fa-xs"></i> laser</a></h3>
+          <h3>
+            <a href="/blog/tag/laser"><i class="fa-solid fa-hashtag fa-xs"></i> laser</a>
+          </h3>
           
           
           
@@ -753,7 +785,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/TableEngraving.JPG-480.webp 480w,assets/img/Gallery/TableEngraving.JPG-800.webp 800w,assets/img/Gallery/TableEngraving.JPG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -761,7 +795,9 @@
         src="/assets/img/Gallery/TableEngraving.JPG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/TableEngraving.JPG';"
         
@@ -770,8 +806,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">laser engraving a table my roommate and I built (image from Deleuze and Guattari's A Thousand Plateaus)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -785,7 +820,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/Engraving.jpg-480.webp 480w,assets/img/Gallery/Engraving.jpg-800.webp 800w,assets/img/Gallery/Engraving.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -793,7 +830,9 @@
         src="/assets/img/Gallery/Engraving.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/Engraving.jpg';"
         
@@ -802,8 +841,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">playing with digital art/laser engraving. the snakeskin pattern on the wood comes from the grain on the sycamore.</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -824,7 +862,9 @@
 
       
         <div class="tag-subcategory">
-          <h3><a href="/blog/tag/woodworking"><i class="fa-solid fa-hashtag fa-xs"></i> woodworking</a></h3>
+          <h3>
+            <a href="/blog/tag/woodworking"><i class="fa-solid fa-hashtag fa-xs"></i> woodworking</a>
+          </h3>
           
           
           
@@ -839,7 +879,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/TableEngraving.JPG-480.webp 480w,assets/img/Gallery/TableEngraving.JPG-800.webp 800w,assets/img/Gallery/TableEngraving.JPG-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -847,7 +889,9 @@
         src="/assets/img/Gallery/TableEngraving.JPG"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/TableEngraving.JPG';"
         
@@ -856,8 +900,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">laser engraving a table my roommate and I built (image from Deleuze and Guattari's A Thousand Plateaus)</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -871,7 +914,9 @@
         <source
           class="responsive-img-srcset"
           srcset="assets/img/Gallery/Engraving.jpg-480.webp 480w,assets/img/Gallery/Engraving.jpg-800.webp 800w,assets/img/Gallery/Engraving.jpg-1400.webp 1400w"
-          sizes="95vw"
+          
+            sizes="95vw"
+          
           type="image/webp"
         >
       
@@ -879,7 +924,9 @@
         src="/assets/img/Gallery/Engraving.jpg"
         alt="Gallery Image"
         style="width: 100%; height: auto;"
-        class="img-fluid rounded z-depth-1"
+        
+          class="img-fluid rounded z-depth-1"
+        
         loading="lazy"
         onerror="this.onerror=null; if (this.previousElementSibling && this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/Engraving.jpg';"
         
@@ -888,8 +935,7 @@
     
   </figure><div class="card-body">
         <p class="card-text">playing with digital art/laser engraving. the snakeskin pattern on the wood comes from the grain on the sycamore.</p>
-        <div class="d-flex justify-content-between align-items-center">
-        </div>
+        <div class="d-flex justify-content-between align-items-center"></div>
       </div></div>
 </div>
 
@@ -971,7 +1017,7 @@
 
     
 
-     
+    
 
     
 
@@ -991,7 +1037,7 @@
 
 <!-- Load Common JS -->
 <script src="/assets/js/no_defer.js?53d1cf2543c306b3e8fa079d639f8afb"></script>
-<script defer src="/assets/js/common.js?216398229e1165c26f17a333de18369d"></script>
+<script defer src="/assets/js/common.js?00ee4d10404a1403131bbf9f843eaa5e"></script>
 <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
@@ -1021,6 +1067,7 @@
 
 
     
+
     
 
 
@@ -1036,10 +1083,11 @@
 <script>
   
 </script>
+
     
-    
+
+
     <!-- Tag filter script -->
     <script src="/assets/js/filter.js"></script>
-
   </body>
 </html>
