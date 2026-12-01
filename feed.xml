@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://eigenlucy.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://eigenlucy.com/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-01T01:57:21+00:00</updated><id>https://eigenlucy.com/feed.xml</id><title type="html">Eigenlucy</title><subtitle>Eigenlucy // Lucy Moglia
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://eigenlucy.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://eigenlucy.com/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-01T02:02:14+00:00</updated><id>https://eigenlucy.com/feed.xml</id><title type="html">Eigenlucy</title><subtitle>Eigenlucy // Lucy Moglia
 </subtitle><entry><title type="html">Hello, CDMX</title><link href="https://eigenlucy.com/blog/2026/CDMX/" rel="alternate" type="text/html" title="Hello, CDMX" /><published>2026-02-20T13:00:00+00:00</published><updated>2026-02-20T13:00:00+00:00</updated><id>https://eigenlucy.com/blog/2026/CDMX</id><content type="html" xml:base="https://eigenlucy.com/blog/2026/CDMX/"><![CDATA[<p>After a few months of bouncing between friends and family all over the world, going back adn forth to Mexico and Uruguay to work out visa situations, and signing a lease, my wife and I have now officially begun settling into Mexico City :)</p>
 
 <p>It’s been a brutal process up to this point, but the city is sooo beautiful and I am so happy to finally be settling in. I am still in the process of learning Spanish, so it’s a little bit lonely. My wife does her best to translate for me, and plenty of people speak English, but it’s not really the same. So I’ve been spending a lot of time just exploring, going to various churches and museums. Here are some of the pictures I’ve taken so fars:</p>
@@ -8,7 +8,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/angelCDMX.jpg-480.webp 480w,assets/img/Gallery/angelCDMX.jpg-800.webp 800w,assets/img/Gallery/angelCDMX.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/angelCDMX.jpg-480.webp 480w,/assets/img/Gallery/angelCDMX.jpg-800.webp 800w,/assets/img/Gallery/angelCDMX.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/angelCDMX.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/angelCDMX.jpg';" />
     </picture>
@@ -17,7 +17,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/high_chapel.jpg-480.webp 480w,assets/img/Gallery/high_chapel.jpg-800.webp 800w,assets/img/Gallery/high_chapel.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/high_chapel.jpg-480.webp 480w,/assets/img/Gallery/high_chapel.jpg-800.webp 800w,/assets/img/Gallery/high_chapel.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/high_chapel.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/high_chapel.jpg';" />
     </picture>
@@ -26,7 +26,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/CDMX_sky.jpg-480.webp 480w,assets/img/Gallery/CDMX_sky.jpg-800.webp 800w,assets/img/Gallery/CDMX_sky.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/CDMX_sky.jpg-480.webp 480w,/assets/img/Gallery/CDMX_sky.jpg-800.webp 800w,/assets/img/Gallery/CDMX_sky.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/CDMX_sky.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/CDMX_sky.jpg';" />
     </picture>
@@ -35,7 +35,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/fountainCDMX.jpg-480.webp 480w,assets/img/Gallery/fountainCDMX.jpg-800.webp 800w,assets/img/Gallery/fountainCDMX.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/fountainCDMX.jpg-480.webp 480w,/assets/img/Gallery/fountainCDMX.jpg-800.webp 800w,/assets/img/Gallery/fountainCDMX.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/fountainCDMX.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/fountainCDMX.jpg';" />
     </picture>
@@ -44,7 +44,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/shroud.jpg-480.webp 480w,assets/img/Gallery/shroud.jpg-800.webp 800w,assets/img/Gallery/shroud.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/shroud.jpg-480.webp 480w,/assets/img/Gallery/shroud.jpg-800.webp 800w,/assets/img/Gallery/shroud.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/shroud.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/shroud.jpg';" />
     </picture>
@@ -53,7 +53,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/clocks.jpg-480.webp 480w,assets/img/Gallery/clocks.jpg-800.webp 800w,assets/img/Gallery/clocks.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/clocks.jpg-480.webp 480w,/assets/img/Gallery/clocks.jpg-800.webp 800w,/assets/img/Gallery/clocks.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/clocks.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/clocks.jpg';" />
     </picture>
@@ -62,7 +62,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/old_chapel.jpg-480.webp 480w,assets/img/Gallery/old_chapel.jpg-800.webp 800w,assets/img/Gallery/old_chapel.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/old_chapel.jpg-480.webp 480w,/assets/img/Gallery/old_chapel.jpg-800.webp 800w,/assets/img/Gallery/old_chapel.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/old_chapel.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/old_chapel.jpg';" />
     </picture>
@@ -71,7 +71,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/wifely_sky.jpg-480.webp 480w,assets/img/Gallery/wifely_sky.jpg-800.webp 800w,assets/img/Gallery/wifely_sky.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/wifely_sky.jpg-480.webp 480w,/assets/img/Gallery/wifely_sky.jpg-800.webp 800w,/assets/img/Gallery/wifely_sky.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/wifely_sky.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/wifely_sky.jpg';" />
     </picture>
@@ -84,7 +84,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/MainFloor.png-480.webp 480w,assets/img/Gallery/MainFloor.png-800.webp 800w,assets/img/Gallery/MainFloor.png-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/MainFloor.png-480.webp 480w,/assets/img/Gallery/MainFloor.png-800.webp 800w,/assets/img/Gallery/MainFloor.png-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/MainFloor.png" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/MainFloor.png';" />
     </picture>
@@ -93,7 +93,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/LevelView.jpeg-480.webp 480w,assets/img/Gallery/LevelView.jpeg-800.webp 800w,assets/img/Gallery/LevelView.jpeg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/LevelView.jpeg-480.webp 480w,/assets/img/Gallery/LevelView.jpeg-800.webp 800w,/assets/img/Gallery/LevelView.jpeg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/LevelView.jpeg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/LevelView.jpeg';" />
     </picture>
@@ -102,7 +102,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/Cubes.png-480.webp 480w,assets/img/Gallery/Cubes.png-800.webp 800w,assets/img/Gallery/Cubes.png-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/Cubes.png-480.webp 480w,/assets/img/Gallery/Cubes.png-800.webp 800w,/assets/img/Gallery/Cubes.png-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/Cubes.png" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/Cubes.png';" />
     </picture>
@@ -111,7 +111,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/OutsideBiblioteca.jpeg-480.webp 480w,assets/img/Gallery/OutsideBiblioteca.jpeg-800.webp 800w,assets/img/Gallery/OutsideBiblioteca.jpeg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/OutsideBiblioteca.jpeg-480.webp 480w,/assets/img/Gallery/OutsideBiblioteca.jpeg-800.webp 800w,/assets/img/Gallery/OutsideBiblioteca.jpeg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/OutsideBiblioteca.jpeg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/OutsideBiblioteca.jpeg';" />
     </picture>
@@ -120,7 +120,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/Garden.jpeg-480.webp 480w,assets/img/Gallery/Garden.jpeg-800.webp 800w,assets/img/Gallery/Garden.jpeg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/Garden.jpeg-480.webp 480w,/assets/img/Gallery/Garden.jpeg-800.webp 800w,/assets/img/Gallery/Garden.jpeg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/Garden.jpeg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/Garden.jpeg';" />
     </picture>
@@ -129,7 +129,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/Planter.jpeg-480.webp 480w,assets/img/Gallery/Planter.jpeg-800.webp 800w,assets/img/Gallery/Planter.jpeg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/Planter.jpeg-480.webp 480w,/assets/img/Gallery/Planter.jpeg-800.webp 800w,/assets/img/Gallery/Planter.jpeg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/Planter.jpeg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/Planter.jpeg';" />
     </picture>
@@ -149,7 +149,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/1000006941.webp-480.webp 480w,assets/img/WarCommunism/1000006941.webp-800.webp 800w,assets/img/WarCommunism/1000006941.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/1000006941.webp-480.webp 480w,/assets/img/WarCommunism/1000006941.webp-800.webp 800w,/assets/img/WarCommunism/1000006941.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/1000006941.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/1000006941.webp';" />
     </picture>
@@ -158,7 +158,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/ShedChem.webp-480.webp 480w,assets/img/WarCommunism/ShedChem.webp-800.webp 800w,assets/img/WarCommunism/ShedChem.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/ShedChem.webp-480.webp 480w,/assets/img/WarCommunism/ShedChem.webp-800.webp 800w,/assets/img/WarCommunism/ShedChem.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/ShedChem.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/ShedChem.webp';" />
     </picture>
@@ -167,7 +167,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/Agar.webp-480.webp 480w,assets/img/WarCommunism/Agar.webp-800.webp 800w,assets/img/WarCommunism/Agar.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/Agar.webp-480.webp 480w,/assets/img/WarCommunism/Agar.webp-800.webp 800w,/assets/img/WarCommunism/Agar.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/Agar.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/Agar.webp';" />
     </picture>
@@ -176,7 +176,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/ArtStation.webp-480.webp 480w,assets/img/WarCommunism/ArtStation.webp-800.webp 800w,assets/img/WarCommunism/ArtStation.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/ArtStation.webp-480.webp 480w,/assets/img/WarCommunism/ArtStation.webp-800.webp 800w,/assets/img/WarCommunism/ArtStation.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/ArtStation.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/ArtStation.webp';" />
     </picture>
@@ -185,7 +185,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/BasilParty.webp-480.webp 480w,assets/img/WarCommunism/BasilParty.webp-800.webp 800w,assets/img/WarCommunism/BasilParty.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/BasilParty.webp-480.webp 480w,/assets/img/WarCommunism/BasilParty.webp-800.webp 800w,/assets/img/WarCommunism/BasilParty.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/BasilParty.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/BasilParty.webp';" />
     </picture>
@@ -194,7 +194,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/Bench2.webp-480.webp 480w,assets/img/WarCommunism/Bench2.webp-800.webp 800w,assets/img/WarCommunism/Bench2.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/Bench2.webp-480.webp 480w,/assets/img/WarCommunism/Bench2.webp-800.webp 800w,/assets/img/WarCommunism/Bench2.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/Bench2.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/Bench2.webp';" />
     </picture>
@@ -203,7 +203,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/CleoInterior.webp-480.webp 480w,assets/img/WarCommunism/CleoInterior.webp-800.webp 800w,assets/img/WarCommunism/CleoInterior.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/CleoInterior.webp-480.webp 480w,/assets/img/WarCommunism/CleoInterior.webp-800.webp 800w,/assets/img/WarCommunism/CleoInterior.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/CleoInterior.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/CleoInterior.webp';" />
     </picture>
@@ -212,7 +212,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/DogonEgg.webp-480.webp 480w,assets/img/WarCommunism/DogonEgg.webp-800.webp 800w,assets/img/WarCommunism/DogonEgg.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/DogonEgg.webp-480.webp 480w,/assets/img/WarCommunism/DogonEgg.webp-800.webp 800w,/assets/img/WarCommunism/DogonEgg.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/DogonEgg.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/DogonEgg.webp';" />
     </picture>
@@ -221,7 +221,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/Gourds.webp-480.webp 480w,assets/img/WarCommunism/Gourds.webp-800.webp 800w,assets/img/WarCommunism/Gourds.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/Gourds.webp-480.webp 480w,/assets/img/WarCommunism/Gourds.webp-800.webp 800w,/assets/img/WarCommunism/Gourds.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/Gourds.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/Gourds.webp';" />
     </picture>
@@ -230,7 +230,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/JessCleo.webp-480.webp 480w,assets/img/WarCommunism/JessCleo.webp-800.webp 800w,assets/img/WarCommunism/JessCleo.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/JessCleo.webp-480.webp 480w,/assets/img/WarCommunism/JessCleo.webp-800.webp 800w,/assets/img/WarCommunism/JessCleo.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/JessCleo.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/JessCleo.webp';" />
     </picture>
@@ -239,7 +239,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/Mushrooms.webp-480.webp 480w,assets/img/WarCommunism/Mushrooms.webp-800.webp 800w,assets/img/WarCommunism/Mushrooms.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/Mushrooms.webp-480.webp 480w,/assets/img/WarCommunism/Mushrooms.webp-800.webp 800w,/assets/img/WarCommunism/Mushrooms.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/Mushrooms.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/Mushrooms.webp';" />
     </picture>
@@ -248,7 +248,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/Planters.webp-480.webp 480w,assets/img/WarCommunism/Planters.webp-800.webp 800w,assets/img/WarCommunism/Planters.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/Planters.webp-480.webp 480w,/assets/img/WarCommunism/Planters.webp-800.webp 800w,/assets/img/WarCommunism/Planters.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/Planters.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/Planters.webp';" />
     </picture>
@@ -257,7 +257,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/ProjectTruck.webp-480.webp 480w,assets/img/WarCommunism/ProjectTruck.webp-800.webp 800w,assets/img/WarCommunism/ProjectTruck.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/ProjectTruck.webp-480.webp 480w,/assets/img/WarCommunism/ProjectTruck.webp-800.webp 800w,/assets/img/WarCommunism/ProjectTruck.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/ProjectTruck.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/ProjectTruck.webp';" />
     </picture>
@@ -266,7 +266,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/ResinNietzsche.webp-480.webp 480w,assets/img/WarCommunism/ResinNietzsche.webp-800.webp 800w,assets/img/WarCommunism/ResinNietzsche.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/ResinNietzsche.webp-480.webp 480w,/assets/img/WarCommunism/ResinNietzsche.webp-800.webp 800w,/assets/img/WarCommunism/ResinNietzsche.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/ResinNietzsche.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/ResinNietzsche.webp';" />
     </picture>
@@ -275,7 +275,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/Shrine.webp-480.webp 480w,assets/img/WarCommunism/Shrine.webp-800.webp 800w,assets/img/WarCommunism/Shrine.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/Shrine.webp-480.webp 480w,/assets/img/WarCommunism/Shrine.webp-800.webp 800w,/assets/img/WarCommunism/Shrine.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/Shrine.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/Shrine.webp';" />
     </picture>
@@ -284,7 +284,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/SpawnJars.webp-480.webp 480w,assets/img/WarCommunism/SpawnJars.webp-800.webp 800w,assets/img/WarCommunism/SpawnJars.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/SpawnJars.webp-480.webp 480w,/assets/img/WarCommunism/SpawnJars.webp-800.webp 800w,/assets/img/WarCommunism/SpawnJars.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/SpawnJars.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/SpawnJars.webp';" />
     </picture>
@@ -293,7 +293,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/ThereYouAre.webp-480.webp 480w,assets/img/WarCommunism/ThereYouAre.webp-800.webp 800w,assets/img/WarCommunism/ThereYouAre.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/ThereYouAre.webp-480.webp 480w,/assets/img/WarCommunism/ThereYouAre.webp-800.webp 800w,/assets/img/WarCommunism/ThereYouAre.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/ThereYouAre.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/ThereYouAre.webp';" />
     </picture>
@@ -302,7 +302,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/Truck.webp-480.webp 480w,assets/img/WarCommunism/Truck.webp-800.webp 800w,assets/img/WarCommunism/Truck.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/Truck.webp-480.webp 480w,/assets/img/WarCommunism/Truck.webp-800.webp 800w,/assets/img/WarCommunism/Truck.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/Truck.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/Truck.webp';" />
     </picture>
@@ -311,7 +311,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/bus.webp-480.webp 480w,assets/img/WarCommunism/bus.webp-800.webp 800w,assets/img/WarCommunism/bus.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/bus.webp-480.webp 480w,/assets/img/WarCommunism/bus.webp-800.webp 800w,/assets/img/WarCommunism/bus.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/bus.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/bus.webp';" />
     </picture>
@@ -320,7 +320,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/chem.webp-480.webp 480w,assets/img/WarCommunism/chem.webp-800.webp 800w,assets/img/WarCommunism/chem.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/chem.webp-480.webp 480w,/assets/img/WarCommunism/chem.webp-800.webp 800w,/assets/img/WarCommunism/chem.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/chem.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/chem.webp';" />
     </picture>
@@ -329,7 +329,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/chem2.webp-480.webp 480w,assets/img/WarCommunism/chem2.webp-800.webp 800w,assets/img/WarCommunism/chem2.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/chem2.webp-480.webp 480w,/assets/img/WarCommunism/chem2.webp-800.webp 800w,/assets/img/WarCommunism/chem2.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/chem2.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/chem2.webp';" />
     </picture>
@@ -338,7 +338,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/commune.webp-480.webp 480w,assets/img/WarCommunism/commune.webp-800.webp 800w,assets/img/WarCommunism/commune.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/commune.webp-480.webp 480w,/assets/img/WarCommunism/commune.webp-800.webp 800w,/assets/img/WarCommunism/commune.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/commune.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/commune.webp';" />
     </picture>
@@ -347,7 +347,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/heart.webp-480.webp 480w,assets/img/WarCommunism/heart.webp-800.webp 800w,assets/img/WarCommunism/heart.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/heart.webp-480.webp 480w,/assets/img/WarCommunism/heart.webp-800.webp 800w,/assets/img/WarCommunism/heart.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/heart.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/heart.webp';" />
     </picture>
@@ -356,7 +356,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/jessa.webp-480.webp 480w,assets/img/WarCommunism/jessa.webp-800.webp 800w,assets/img/WarCommunism/jessa.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/jessa.webp-480.webp 480w,/assets/img/WarCommunism/jessa.webp-800.webp 800w,/assets/img/WarCommunism/jessa.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/jessa.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/jessa.webp';" />
     </picture>
@@ -365,7 +365,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/welding.webp-480.webp 480w,assets/img/WarCommunism/welding.webp-800.webp 800w,assets/img/WarCommunism/welding.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/welding.webp-480.webp 480w,/assets/img/WarCommunism/welding.webp-800.webp 800w,/assets/img/WarCommunism/welding.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/welding.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/welding.webp';" />
     </picture>
@@ -374,7 +374,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/woodfire.webp-480.webp 480w,assets/img/WarCommunism/woodfire.webp-800.webp 800w,assets/img/WarCommunism/woodfire.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/woodfire.webp-480.webp 480w,/assets/img/WarCommunism/woodfire.webp-800.webp 800w,/assets/img/WarCommunism/woodfire.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/woodfire.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/woodfire.webp';" />
     </picture>
@@ -383,7 +383,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/Surgery.webp-480.webp 480w,assets/img/WarCommunism/Surgery.webp-800.webp 800w,assets/img/WarCommunism/Surgery.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/Surgery.webp-480.webp 480w,/assets/img/WarCommunism/Surgery.webp-800.webp 800w,/assets/img/WarCommunism/Surgery.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/Surgery.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/Surgery.webp';" />
     </picture>
@@ -392,7 +392,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/basilegg.webp-480.webp 480w,assets/img/WarCommunism/basilegg.webp-800.webp 800w,assets/img/WarCommunism/basilegg.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/basilegg.webp-480.webp 480w,/assets/img/WarCommunism/basilegg.webp-800.webp 800w,/assets/img/WarCommunism/basilegg.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/basilegg.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/basilegg.webp';" />
     </picture>
@@ -401,7 +401,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/cleo.webp-480.webp 480w,assets/img/WarCommunism/cleo.webp-800.webp 800w,assets/img/WarCommunism/cleo.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/cleo.webp-480.webp 480w,/assets/img/WarCommunism/cleo.webp-800.webp 800w,/assets/img/WarCommunism/cleo.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/cleo.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/cleo.webp';" />
     </picture>
@@ -410,7 +410,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/makingtheegg.webp-480.webp 480w,assets/img/WarCommunism/makingtheegg.webp-800.webp 800w,assets/img/WarCommunism/makingtheegg.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/makingtheegg.webp-480.webp 480w,/assets/img/WarCommunism/makingtheegg.webp-800.webp 800w,/assets/img/WarCommunism/makingtheegg.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/makingtheegg.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/makingtheegg.webp';" />
     </picture>
@@ -419,7 +419,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/shelving.webp-480.webp 480w,assets/img/WarCommunism/shelving.webp-800.webp 800w,assets/img/WarCommunism/shelving.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/shelving.webp-480.webp 480w,/assets/img/WarCommunism/shelving.webp-800.webp 800w,/assets/img/WarCommunism/shelving.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/shelving.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/shelving.webp';" />
     </picture>
@@ -428,7 +428,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/tv.webp-480.webp 480w,assets/img/WarCommunism/tv.webp-800.webp 800w,assets/img/WarCommunism/tv.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/tv.webp-480.webp 480w,/assets/img/WarCommunism/tv.webp-800.webp 800w,/assets/img/WarCommunism/tv.webp-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/tv.webp" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/tv.webp';" />
     </picture>
@@ -437,7 +437,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/MG.jpg-480.webp 480w,assets/img/WarCommunism/MG.jpg-800.webp 800w,assets/img/WarCommunism/MG.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/MG.jpg-480.webp 480w,/assets/img/WarCommunism/MG.jpg-800.webp 800w,/assets/img/WarCommunism/MG.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/MG.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/MG.jpg';" />
     </picture>
@@ -446,7 +446,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/gardenbeds.jpg-480.webp 480w,assets/img/WarCommunism/gardenbeds.jpg-800.webp 800w,assets/img/WarCommunism/gardenbeds.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/gardenbeds.jpg-480.webp 480w,/assets/img/WarCommunism/gardenbeds.jpg-800.webp 800w,/assets/img/WarCommunism/gardenbeds.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/gardenbeds.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/gardenbeds.jpg';" />
     </picture>
@@ -455,7 +455,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/cleooverhead.jpg-480.webp 480w,assets/img/WarCommunism/cleooverhead.jpg-800.webp 800w,assets/img/WarCommunism/cleooverhead.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/cleooverhead.jpg-480.webp 480w,/assets/img/WarCommunism/cleooverhead.jpg-800.webp 800w,/assets/img/WarCommunism/cleooverhead.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/cleooverhead.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/cleooverhead.jpg';" />
     </picture>
@@ -464,7 +464,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/workshop.jpg-480.webp 480w,assets/img/WarCommunism/workshop.jpg-800.webp 800w,assets/img/WarCommunism/workshop.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/workshop.jpg-480.webp 480w,/assets/img/WarCommunism/workshop.jpg-800.webp 800w,/assets/img/WarCommunism/workshop.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/workshop.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/workshop.jpg';" />
     </picture>
@@ -473,7 +473,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/gardenfields.jpg-480.webp 480w,assets/img/WarCommunism/gardenfields.jpg-800.webp 800w,assets/img/WarCommunism/gardenfields.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/gardenfields.jpg-480.webp 480w,/assets/img/WarCommunism/gardenfields.jpg-800.webp 800w,/assets/img/WarCommunism/gardenfields.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/gardenfields.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/gardenfields.jpg';" />
     </picture>
@@ -482,7 +482,7 @@
   <swiper-slide><figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/WarCommunism/biolumen.jpg-480.webp 480w,assets/img/WarCommunism/biolumen.jpg-800.webp 800w,assets/img/WarCommunism/biolumen.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/WarCommunism/biolumen.jpg-480.webp 480w,/assets/img/WarCommunism/biolumen.jpg-800.webp 800w,/assets/img/WarCommunism/biolumen.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/WarCommunism/biolumen.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/WarCommunism/biolumen.jpg';" />
     </picture>
@@ -778,7 +778,7 @@ and say, Amen.
         <figure>
     <picture>
       
-        <source class="responsive-img-srcset" srcset="assets/img/Gallery/angelCDMX.jpg-480.webp 480w,assets/img/Gallery/angelCDMX.jpg-800.webp 800w,assets/img/Gallery/angelCDMX.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
+        <source class="responsive-img-srcset" srcset="/assets/img/Gallery/angelCDMX.jpg-480.webp 480w,/assets/img/Gallery/angelCDMX.jpg-800.webp 800w,/assets/img/Gallery/angelCDMX.jpg-1400.webp 1400w" sizes="95vw" type="image/webp" />
       
       <img src="/assets/img/Gallery/angelCDMX.jpg" alt="Gallery Image" style="width: 100%; height: auto;" class="img-fluid rounded z-depth-1" loading="eager" onerror="this.onerror=null; if (this.previousElementSibling &amp;&amp; this.previousElementSibling.tagName === 'SOURCE') { this.previousElementSibling.remove(); } this.src='/assets/img/Gallery/angelCDMX.jpg';" />
     </picture>
