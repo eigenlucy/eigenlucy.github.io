@@ -48,4 +48,4 @@ Every footprint is rendered, including DNP parts. Drag to orbit, scroll to zoom.
 </script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
 
-Design files: <a href="/assets/kicad/alphacard/alpha-card.kicad_pcb">alpha-card.kicad_pcb</a>, <a href="/assets/kicad/alphacard/alpha-card.kicad_sch">alpha-card.kicad_sch</a>, <a href="/assets/kicad/alphacard/alpha-card.glb">alpha-card.glb</a>. Saved by a KiCad 10 nightly.
+Design files: <a href="/assets/kicad/alphacard/alpha-card.kicad_pcb">alpha-card.kicad_pcb</a>, <a href="/assets/kicad/alphacard/alpha-card.kicad_sch">alpha-card.kicad_sch</a>, <a href="/assets/kicad/alphacard/alpha-card.glb">alpha-card.glb</a>.
