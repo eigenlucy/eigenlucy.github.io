@@ -110,25 +110,56 @@ module Jekyll
       end
     end
 
+    # Tags and categories share one node per slug, so "electrical engineering" used as both a
+    # tag and a category (or spelled "electrical-engineering") is a single node. It is typed
+    # "category" only if the name is never used as a tag; otherwise it is a tag and points at
+    # the tag page (project-tag-pages.rb generates a tag page for every category too).
     def add_taxonomy(site, docs, nodes, edges)
-      tag_node = lambda do |name, type|
-        prefix = type == "category" ? "/blog/category/" : "/blog/tag/"
-        url = "#{prefix}#{Utils.slugify(name)}/"
-        nodes[url] ||= { id: url, title: name, type: type, url: url, description: "", date: nil, tags: [] }
-        url
+      names = {}  # slug -> display name (prefer the spaced spelling)
+      as_tag = Set.new
+      uses = []   # [doc_id, slug, kind]
+      remember = lambda do |name, kind|
+        name = name.to_s.strip
+        return nil if name.empty?
+        slug = Utils.slugify(name)
+        names[slug] = name if names[slug].nil? || (name.include?(" ") && !names[slug].include?(" "))
+        as_tag << slug if kind == "tag" || kind == "subtag"
+        slug
       end
 
       docs.each do |id, doc|
-        Array(doc.data["tags"]).each { |t| edges << [id, tag_node.call(t.to_s, "tag"), "tag"] }
-        cats = Array(doc.data["categories"]) + Array(doc.data["category"])
-        cats.uniq.each { |c| edges << [id, tag_node.call(c.to_s, "category"), "category"] unless c.to_s.empty? }
+        Array(doc.data["tags"]).each { |t| (slug = remember.(t, "tag")) && uses << [id, slug, "tag"] }
+        (Array(doc.data["categories"]) + Array(doc.data["category"])).each do |c|
+          (slug = remember.(c, "category")) && uses << [id, slug, "category"]
+        end
+      end
+      hierarchy = site.data["tag_hierarchy"].is_a?(Hash) ? site.data["tag_hierarchy"] : {}
+      hierarchy.each do |parent, children|
+        pslug = remember.(parent, "subtag")
+        Array(children).each { |child| (cslug = remember.(child, "subtag")) && uses << [pslug, cslug, "subtag"] }
       end
 
-      hierarchy = site.data["tag_hierarchy"]
-      return unless hierarchy.is_a?(Hash)
-      hierarchy.each do |parent, children|
-        next unless children.is_a?(Array)
-        children.each { |child| edges << [tag_node.call(parent.to_s, "tag"), tag_node.call(child.to_s, "tag"), "subtag"] }
+      # Category archives only exist for post categories; collection-only categories get a tag page instead.
+      category_pages = site.pages.map(&:url).grep(%r{^/blog/category/}).to_set
+      node_for = lambda do |slug|
+        type = as_tag.include?(slug) ? "tag" : "category"
+        url = "/blog/#{type}/#{slug}/"
+        url = "/blog/tag/#{slug}/" if type == "category" && !category_pages.include?(url)
+        nodes[url] ||= { id: url, title: names[slug], type: type, url: url, description: "", date: nil, tags: [] }
+        url
+      end
+
+      # One edge per (source, target): a doc that both tags and categorises the same name gets a "tag" edge.
+      seen = {}
+      uses.each do |src, slug, kind|
+        source = kind == "subtag" ? node_for.(src) : src
+        target = node_for.(slug)
+        next if source == target
+        key = [source, target]
+        next if seen[key] == "tag" || seen[key] == "subtag"
+        edges.delete([source, target, seen[key]]) if seen[key]
+        seen[key] = kind
+        edges << [source, target, kind]
       end
     end
   end
