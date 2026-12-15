@@ -10,20 +10,60 @@
 </div>
 <script type="module" src="{{ '/assets/js/kicanvas.js' | relative_url }}"></script>
 <script type="module">
-  requestAnimationFrame(() => {
-    const embed = document.querySelector('.kicanvas-wrapper:last-of-type kicanvas-embed');
-    if (!embed) return;
-    const poll = setInterval(() => {
-      const viewerEl = embed.shadowRoot?.querySelector('kc-board-viewer, kc-schematic-viewer');
-      if (viewerEl?.viewer?.loaded) {
-        clearInterval(poll);
-        if (viewerEl.viewer.zoom_to_board) {
-          viewerEl.viewer.zoom_to_board();
-        }
-        viewerEl.viewer.zone_opacity = 0.7;
-        viewerEl.viewer.via_opacity = 0.7;
+  // Once loaded, fit boards to their outline (Edge.Cuts) and schematics to their content rather than the paper;
+  // KiCanvas mis-measures some multi-line text, which would otherwise shrink the board to a speck.
+  // The viewer sits inside nested shadow roots, so search them recursively.
+  const findViewer = (root) => {
+    for (const el of root.querySelectorAll('*')) {
+      if (el.viewer) return el.viewer;
+      if (el.shadowRoot) {
+        const v = findViewer(el.shadowRoot);
+        if (v) return v;
       }
-    }, 200);
-    setTimeout(() => clearInterval(poll), 10000);
-  });
+    }
+    return null;
+  };
+  const tune = (embed) => {
+    if (embed.dataset.tuned) return;
+    // Schematics: KiCanvas fits the whole paper sheet; fit the drawn content instead.
+    const contentBBox = (v) => {
+      let box = null;
+      for (const layer of v.layers.in_order()) {
+        if (/^:(DrawingSheet|Grid|Overlay)/.test(layer.name)) continue;
+        const b = layer.bbox;
+        if (!b || !(b.w > 0) || !(b.h > 0) || !isFinite(b.x)) continue;
+        if (!box) box = { x0: b.x, y0: b.y, x1: b.x + b.w, y1: b.y + b.h, ctor: b.constructor };
+        else {
+          box.x0 = Math.min(box.x0, b.x);
+          box.y0 = Math.min(box.y0, b.y);
+          box.x1 = Math.max(box.x1, b.x + b.w);
+          box.y1 = Math.max(box.y1, b.y + b.h);
+        }
+      }
+      return box && new box.ctor(box.x0, box.y0, box.x1 - box.x0, box.y1 - box.y0);
+    };
+    const fit = (v) => {
+      const box = v.board ? v.layers?.by_name?.('Edge.Cuts')?.bbox : v.layers?.in_order && contentBBox(v);
+      if (box && box.w > 0) {
+        v.viewport.camera.bbox = box.grow(box.w * 0.04, box.h * 0.04);
+        v.draw();
+      }
+    };
+    const poll = setInterval(async () => {
+      const v = embed.shadowRoot && findViewer(embed.shadowRoot);
+      if (!v || !v.loaded) return;
+      clearInterval(poll);
+      embed.dataset.tuned = '1';
+      // `loaded` is a barrier object, not a boolean: wait for it before touching the camera.
+      if (typeof v.loaded.wait === 'function') await v.loaded.wait();
+      if (v.board) {
+        v.zone_opacity = 0.7;
+        v.via_opacity = 0.7;
+      }
+      // KiCanvas fits the view itself at the end of loading; apply ours after it.
+      [0, 300, 1000].forEach((ms) => setTimeout(() => fit(v), ms));
+    }, 250);
+    setTimeout(() => clearInterval(poll), 20000);
+  };
+  document.querySelectorAll('kicanvas-embed').forEach(tune);
 </script>
