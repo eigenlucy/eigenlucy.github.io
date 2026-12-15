@@ -13,7 +13,7 @@ giscus_comments: true
 
 Paper on <a href="https://www.ti.com/lit/an/slua687/slua687.pdf?ts=1724359587475&ref_url=https%253A%252F%252Fwww.google.com%252F">BQ2X DPM for low cost MPPT</a>.
 
-<a href="https://www.st.com/resource/en/technical_note/tn1216-st25-nfc-guide-stmicroelectronics.pdf&ved=2ahUKEwi1md6l6ZKIAxUGG9AFHbeZD7QQFnoECBYQAQ&usg=AOvVaw3mpew8Oulvc5DUwKTxgB9m">ST25 CR95HF transponder docs</a>.
+<a href="https://www.st.com/resource/en/technical_note/tn1216-st25-nfc-guide-stmicroelectronics.pdf">ST25 CR95HF transponder docs</a>.
 
 <div class="row">
     <div class="col-sm mt-2 mt-md-0">
