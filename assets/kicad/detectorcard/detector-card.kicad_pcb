@@ -4144,36 +4144,11 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
-			(at 0 0 180)
-			(layer "B.Fab")
-			hide
-			(uuid "a9efdf9e-b722-4223-8387-7009b989d3dc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			hide
-			(uuid "d23074e9-1c99-4c8f-ad82-bf1d3176a7a6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "B.Fab")
 			hide
-			(uuid "fa9cfbf4-43f5-46bd-887f-116db9f5bb13")
+			(uuid "688e618b-2eb8-4697-ab36-4f850096e395")
 			(effects
 				(font
 					(size 1 1)
@@ -4213,19 +4188,6 @@
 			(layer "B.Fab")
 			hide
 			(uuid "363aa40f-27f3-4598-aa03-8cf47157b552")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 0)
-			(layer "B.Fab")
-			hide
-			(uuid "688e618b-2eb8-4697-ab36-4f850096e395")
 			(effects
 				(font
 					(size 1 1)
@@ -7504,19 +7466,6 @@
 			(layer "B.Fab")
 			hide
 			(uuid "f884ad74-d809-4676-941a-9323ae55431b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC" "C3646938"
-			(at 0 0 180)
-			(layer "B.Fab")
-			hide
-			(uuid "48dbc117-359d-46a9-b86b-33dc92704922")
 			(effects
 				(font
 					(size 1 1)
@@ -23624,6 +23573,16 @@
 		(layer "B.SilkS")
 		(uuid "e486c069-4074-4f94-9323-b1c99a8631f6")
 	)
+	(gr_line
+		(start 111.05 137.42)
+		(end 113.95 137.42)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "2abce17e-443a-4d98-95af-b8ccad3ba298")
+	)
 	(gr_rect
 		(start 118.02 136)
 		(end 120.54 136.36)
@@ -27563,6 +27522,19 @@
 			(justify left top mirror)
 		)
 	)
+	(gr_text "CARD USBC \nWILL\nBREAK WITH\nREPEAT USE"
+		(at 112.5 134.75 0)
+		(layer "B.SilkS")
+		(uuid "ab820d85-e749-47b4-a52c-55fa0cb251f0")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0.9)
+				(thickness 0.15)
+			)
+			(justify top mirror)
+		)
+	)
 	(gr_text "USB CHARGE"
 		(at 112 120.6 0)
 		(layer "B.SilkS")
@@ -27577,7 +27549,7 @@
 		)
 	)
 	(gr_text "SOLAR CHARGER"
-		(at 113.9 135.1 0)
+		(at 125 124 0)
 		(layer "B.SilkS")
 		(uuid "6d45b448-e5fa-433f-88a0-f0fc5df8dac7")
 		(effects
@@ -27641,6 +27613,19 @@
 			(justify mirror)
 		)
 	)
+	(gr_text "CHARGE\nAMP"
+		(at 163.6 117.9 0)
+		(layer "B.SilkS")
+		(uuid "51fc5f14-1c95-423d-99bb-f6ee46209221")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0.9)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "2.5 V LDO"
 		(at 164.6 130.2 0)
 		(layer "B.SilkS")
@@ -27658,19 +27643,6 @@
 		(at 169.4 137.75 0)
 		(layer "B.SilkS")
 		(uuid "33cb270e-ec27-4ed0-92c2-d711de23860f")
-		(effects
-			(font
-				(size 1 1)
-				(line_spacing 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "CHARGE\nAMP"
-		(at 163.6 117.9 0)
-		(layer "B.SilkS")
-		(uuid "51fc5f14-1c95-423d-99bb-f6ee46209221")
 		(effects
 			(font
 				(size 1 1)
@@ -27726,6 +27698,19 @@
 				(thickness 0.15)
 			)
 			(justify mirror)
+		)
+	)
+	(gr_text "USB-C #2"
+		(at 102.5 145.5 270)
+		(layer "B.SilkS")
+		(uuid "5ce8a1b3-4391-428b-8135-81473b8bf851")
+		(effects
+			(font
+				(size 1 1)
+				(line_spacing 0.9)
+				(thickness 0.15)
+			)
+			(justify left top mirror)
 		)
 	)
 	(gr_text "Lucy Moglia, 2026. eigenlucy.com/projects/detectorcard/"
