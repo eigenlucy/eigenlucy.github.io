@@ -538,7 +538,7 @@ BLE 5.2 wearable with IMU, MEMS mic, and BQ24045 battery management. Imports the
     </div>
 </div>
 
-Modular constant-current LED/laser driver with ATtiny816 control. Multiple atopile submodules (`ccdriver.ato`, `uv-lamp.ato`, `attiny816.ato`). [Project page](/projects/openflashlight) &#124; [GitHub](https://github.com/eigenlucy/openflashlight)
+Modular constant-current LED/laser driver with ATtiny816 control. Multiple atopile submodules (`ccdriver.ato`, `uv-lamp.ato`, `attiny816.ato`). [Project page](/projects/openflashlight) &#124; [GitHub](/projects/openflashlight/)
 
 ### Izzy Monitor — Custom macro keyboard + sensor hub
 <div class="row">

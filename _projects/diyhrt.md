@@ -21,7 +21,7 @@ My areas of research are:
 # Basics
 
 * <a href="https://diyhrt.wiki">DIY.HRT</a> wiki for basic info on sourcing, dosage, and testing.
-* <a href="https://www.hrt.mom">HRT.MOM</a> for info on homebrewing vials. This is by far the best guide on aseptic technique and proper sterilization methods!
+* <a href="https://web.archive.org/web/20260910172121/https://hrt.mom/">HRT.MOM</a> for info on homebrewing vials. This is by far the best guide on aseptic technique and proper sterilization methods!
 * <a href="https://diyhrt.market/">diyhrt.market</a> has a great list of HRT sources. <a href="https://www.dragonordnance.com">Dragon Ordnance</a> is my preferred site for sourcing raws to the US.
 
 # Not medical advice but
@@ -56,7 +56,7 @@ As I understand it, there is some debate as to whether or not taking prog actual
 
 ### Transdermal Progesterone Gel:
 
-* This is becoming more and more widely available through DIY sources. There isn't a ton of research on its use, but it seems to work. It can be pretty expensive, but it's very easy to [brew at home](https://hrtcafe.net/Homebrew/transdermal-tutorial.html) from raw progesterone powder
+* This is becoming more and more widely available through DIY sources. There isn't a ton of research on its use, but it seems to work. It can be pretty expensive, but it's very easy to [brew at home](https://web.archive.org/web/20260213205729/https://hrtcafe.net/Homebrew/transdermal-tutorial.html) from raw progesterone powder
 
 ### Progesterone Injections:
 
