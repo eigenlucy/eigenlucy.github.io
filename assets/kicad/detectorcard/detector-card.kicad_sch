@@ -38488,7 +38488,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 166.37 119.38 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -38518,7 +38518,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MQ8NRNC"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 166.37 119.38 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -38528,7 +38528,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C59461"
+		(property "LCSC" "C45783"
 			(at 166.37 119.38 0)
 			(show_name no)
 			(do_not_autoplace yes)
