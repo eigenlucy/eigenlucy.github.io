@@ -514,7 +514,7 @@ Here are some of my projects designed with atopile — each one uses the package
     </div>
 </div>
 
-Tiny MPPT solar charge controller. V3 was the first version fully designed in atopile. Uses auto-picked passives and constraint assertions for the feedback divider and current sense resistors. [Project page](/projects/micromppt) &#124; [GitHub](https://github.com/eigenlucy/BQ2425X_MicroMPPT)
+Tiny MPPT solar charge controller. V3 was the first version fully designed in atopile. Uses auto-picked passives and constraint assertions for the feedback divider and current sense resistors. [Project page](/projects/micromppt) &#124; [GitHub](https://github.com/eigenlucy/micromppt)
 
 ### WASP — Wearable AI Synthesis Platform
 <div class="row">
