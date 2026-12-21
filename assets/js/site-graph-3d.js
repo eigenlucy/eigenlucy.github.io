@@ -123,10 +123,13 @@ class Stage {
     this.view = view;
     this.container = container;
     this.reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Light mode (phones, small screens): lower resolution, no idle motion, render on demand.
+    this.lite = !!core.lite;
+    this.still = this.reduceMotion || this.lite; // no floating nodes or breathing wires
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(45, this.width() / this.height(), 0.1, 2000);
-    this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    this.renderer = new THREE.WebGLRenderer({ antialias: !this.lite, alpha: true });
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, this.lite ? 1.25 : 2));
     this.renderer.setSize(this.width(), this.height(), false);
     this.renderer.domElement.className = "sg-3d-canvas";
     container.appendChild(this.renderer.domElement);
@@ -146,6 +149,8 @@ class Stage {
     this.controls.enableDamping = true;
     this.controls.dampingFactor = 0.05;
     this.controls.autoRotateSpeed = 0.08;
+    this.controls.addEventListener("change", () => this.schedule());
+    this.continuous = () => false; // layouts with idle animation override this
 
     this.meshes = new Map(); // id -> mesh (nodes only)
     this.titles = new Map(); // id -> label text
@@ -190,7 +195,9 @@ class Stage {
 
   /** Point the camera at a scene of the given centre and radius. */
   frameScene(center, radius, elevation = 0.55) {
-    this.home = { center: center.clone(), distance: radius / Math.sin(THREE.MathUtils.degToRad(22.5)) };
+    // 45° is the vertical FOV; on portrait screens the horizontal FOV is narrower, so back off to fit.
+    const aspect = this.width() / this.height();
+    this.home = { center: center.clone(), distance: radius / Math.sin(THREE.MathUtils.degToRad(22.5)) / Math.min(1, aspect) };
     const d = this.home.distance;
     this.controls.target.copy(center);
     this.camera.position.copy(center).add(new THREE.Vector3(0, Math.sin(elevation) * d, Math.cos(elevation) * d));
@@ -282,6 +289,7 @@ class Stage {
   restyle() {
     this.applyStyles();
     this.renderLabels();
+    this.schedule();
   }
 
   select(d, center) {
@@ -296,6 +304,7 @@ class Stage {
   focusOn(point, distance) {
     this.focusTarget = point.clone();
     this.focusDistance = distance;
+    this.schedule();
   }
 
   renderLabels() {
@@ -348,10 +357,11 @@ class Stage {
       }
       if (this.controls.target.distanceTo(this.focusTarget) < 0.01) this.focusTarget = null;
     }
-    this.controls.update();
+    const moved = this.controls.update(); // true while damping is still settling
     this.renderer.render(this.scene, this.camera);
     this.placeLabels();
-    this.schedule();
+    // Keep drawing only while something is moving; interaction, focus and restyles reschedule.
+    if (moved || this.controls.autoRotate || this.focusTarget || this.continuous()) this.schedule();
   }
   schedule() {
     if (!this.frame && this.onScreen && !this.container.hidden) this.frame = requestAnimationFrame(() => this.tick());
@@ -366,6 +376,7 @@ class Stage {
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
     this.renderer.setSize(w, h, false);
+    this.schedule();
   }
 
   /** Wire the stage into the core view interface and start rendering. */
@@ -605,8 +616,9 @@ function buildGarden(view, stage) {
     });
   };
 
+  stage.continuous = () => !stage.still || stage.options?.particles !== false;
   stage.onFrame = (elapsed) => {
-    if (!stage.reduceMotion)
+    if (!stage.still)
       stage.meshes.forEach((mesh, id) => {
         const f = floats.get(id);
         mesh.position.y = mesh.userData.baseY + Math.sin(elapsed * f.speed + f.phase) * f.amp;
@@ -614,7 +626,7 @@ function buildGarden(view, stage) {
     const particlesOn = stage.options?.particles !== false;
     wires.forEach((w) => {
       if (!w.mesh.visible) return;
-      w.mat.opacity = w.dim ? 0.06 : w.hot ? 0.9 : 0.45 + Math.sin(elapsed * 0.6 + w.phase) * 0.12;
+      w.mat.opacity = w.dim ? 0.06 : w.hot ? 0.9 : stage.still ? 0.45 : 0.45 + Math.sin(elapsed * 0.6 + w.phase) * 0.12;
       if (!particlesOn) return;
       const speed = PARTICLE_SPEED * w.style.speed;
       w.particles.forEach((p) => {

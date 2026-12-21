@@ -1,38 +1,33 @@
+// Reaction-diffusion (Gray-Scott) background.
 // Run immediately — `defer` on the script tag guarantees DOM is ready.
-// Using 'load' would delay until every image/font finishes downloading.
+//
+// Performance: the grid lives in flat Float32Arrays with precomputed neighbour indices, and each
+// frame is written into a SIM_COLS x SIM_ROWS ImageData that is scaled up with one drawImage
+// (nearest-neighbour, so cells stay crisp). Same simulation and colours as before, at a small
+// fraction of the main-thread cost; earlier versions allocated 30k objects per step and issued
+// 30k fillRect calls per frame, which blocked the main thread for seconds on phones.
 (function () {
   const canvas = document.getElementById("pde-background-canvas");
-  if (!canvas) {
-    console.error("RD Script: Canvas not found!");
-    return;
-  }
+  if (!canvas) return;
   const ctx = canvas.getContext("2d", { alpha: false });
-  if (!ctx) {
-    console.error("RD Script: Failed to get 2D context!");
-    return;
-  }
-
-  // Offscreen buffer to prevent partial-draw flicker
-  const offscreen = document.createElement("canvas");
-  const offCtx = offscreen.getContext("2d", { alpha: false });
-
-  console.log("RD Script: Initialized with DYNAMIC cell drawing v11");
+  if (!ctx) return;
 
   // === FIXED SIMULATION GRID SIZE (in cells) ===
-  const SIM_COLS = 200; // Example: 200 cells wide
-  const SIM_ROWS = 150; // Example: 150 cells high
-  // const cellSize = 10;  // REMOVED: Size of each cell in pixels
+  const SIM_COLS = 200;
+  const SIM_ROWS = 150;
+  const N = SIM_COLS * SIM_ROWS;
 
-  // Canvas dimensions will still track window size for the drawing surface
-  let canvasWidth = (canvas.width = window.innerWidth);
-  let canvasHeight = (canvas.height = window.innerHeight);
-  offscreen.width = canvasWidth;
-  offscreen.height = canvasHeight;
+  // Small canvas holding one pixel per cell; scaled up onto the visible canvas each frame.
+  const cells = document.createElement("canvas");
+  cells.width = SIM_COLS;
+  cells.height = SIM_ROWS;
+  const cellsCtx = cells.getContext("2d", { alpha: false });
+  const image = cellsCtx.createImageData(SIM_COLS, SIM_ROWS);
+  const pixels = image.data;
+  for (let i = 3; i < pixels.length; i += 4) pixels[i] = 255;
 
-  // ADDED: Dynamic cell drawing dimensions
-  let cellDrawWidth = canvasWidth / SIM_COLS;
-  let cellDrawHeight = canvasHeight / SIM_ROWS;
-
+  let canvasWidth = 0;
+  let canvasHeight = 0;
   let isDrawingPaused = false; // Used by resize handler
   let resizeDebounceTimer;
   const DEBOUNCE_DELAY = 100; // ms delay for redrawing after resize spam stops
@@ -40,54 +35,58 @@
   // Reaction-Diffusion parameters
   const diffusionRateA = 0.8;
   const diffusionRateB = 0.4;
-  let baseFeedRate = 0.05;
-  let baseKillRate = 0.062;
+  const baseFeedRate = 0.05;
+  const killRate = 0.062;
   let feedRate = baseFeedRate;
-  let killRate = baseKillRate;
   let time = 0;
   const oscillationSpeed = 0.0005;
   const oscillationAmplitude = 0.003;
-  let perturbationInterval = 300; // frames
+  const perturbationInterval = 300; // frames
   let frameCounter = 0;
 
-  let grid = [];
-  let nextGrid = [];
+  // Grid state, indexed y * SIM_COLS + x (row-major, matching ImageData).
+  let A = new Float32Array(N);
+  let B = new Float32Array(N);
+  let nextA = new Float32Array(N);
+  let nextB = new Float32Array(N);
 
-  function initializeGrid() {
-    // Update canvas and cell drawing dimensions
+  // Wrap-around neighbour offsets, precomputed so the inner loop has no modulo.
+  const left = new Int32Array(SIM_COLS);
+  const right = new Int32Array(SIM_COLS);
+  const up = new Int32Array(SIM_ROWS);
+  const down = new Int32Array(SIM_ROWS);
+  for (let x = 0; x < SIM_COLS; x++) {
+    left[x] = (x - 1 + SIM_COLS) % SIM_COLS;
+    right[x] = (x + 1) % SIM_COLS;
+  }
+  for (let y = 0; y < SIM_ROWS; y++) {
+    up[y] = ((y - 1 + SIM_ROWS) % SIM_ROWS) * SIM_COLS;
+    down[y] = ((y + 1) % SIM_ROWS) * SIM_COLS;
+  }
+
+  function sizeCanvas() {
     const newWidth = window.innerWidth;
     const newHeight = window.innerHeight;
+    // Only reset canvas dimensions if they actually changed
+    // (mobile browsers fire resize on scroll for the address bar)
     if (canvas.width !== newWidth || canvas.height !== newHeight) {
       canvas.width = newWidth;
       canvas.height = newHeight;
-      offscreen.width = newWidth;
-      offscreen.height = newHeight;
     }
     canvasWidth = newWidth;
     canvasHeight = newHeight;
-    cellDrawWidth = canvasWidth / SIM_COLS;
-    cellDrawHeight = canvasHeight / SIM_ROWS;
+    ctx.imageSmoothingEnabled = false;
+  }
 
-    // Initialize grid with fixed SIM_COLS and SIM_ROWS
-    grid = new Array(SIM_COLS);
-    nextGrid = new Array(SIM_COLS);
-    for (let i = 0; i < SIM_COLS; i++) {
-      grid[i] = new Array(SIM_ROWS);
-      nextGrid[i] = new Array(SIM_ROWS);
-      for (let j = 0; j < SIM_ROWS; j++) {
-        grid[i][j] = { a: 1, b: 0 };
-        nextGrid[i][j] = { a: 1, b: 0 };
-      }
-    }
+  function initializeGrid() {
+    sizeCanvas();
+    A.fill(1);
+    B.fill(0);
+    nextA.fill(1);
+    nextB.fill(0);
 
     const numInitialSeeds = Math.floor(Math.random() * 3) + 2;
     const initialSeedSize = 10;
-    // Updated log
-    console.log(
-      `RD Script: Grid ${SIM_COLS}x${SIM_ROWS} initialized. Canvas: ${canvasWidth}x${canvasHeight}. Cell Draw: ${cellDrawWidth.toFixed(
-        2
-      )}x${cellDrawHeight.toFixed(2)}`
-    );
     for (let s = 0; s < numInitialSeeds; s++) {
       const seedX =
         Math.floor(Math.random() * Math.max(1, SIM_COLS - initialSeedSize * 2)) +
@@ -100,11 +99,13 @@
   }
 
   function seedGrid(centerX, centerY, seedSize, bValue) {
-    for (let i = Math.max(0, centerX - seedSize); i < Math.min(SIM_COLS, centerX + seedSize); i++) {
-      for (let j = Math.max(0, centerY - seedSize); j < Math.min(SIM_ROWS, centerY + seedSize); j++) {
-        if (grid[i] && grid[i][j]) {
-          grid[i][j].b = bValue + Math.random() * 0.1;
-        }
+    const x0 = Math.max(0, centerX - seedSize);
+    const x1 = Math.min(SIM_COLS, centerX + seedSize);
+    const y0 = Math.max(0, centerY - seedSize);
+    const y1 = Math.min(SIM_ROWS, centerY + seedSize);
+    for (let x = x0; x < x1; x++) {
+      for (let y = y0; y < y1; y++) {
+        B[y * SIM_COLS + x] = bValue + Math.random() * 0.1;
       }
     }
   }
@@ -119,77 +120,66 @@
     }
   }
 
-  function updateParameters() {
+  function updateGrid() {
     time += oscillationSpeed;
     feedRate = baseFeedRate + Math.sin(time) * oscillationAmplitude;
-  }
-
-  function updateGrid() {
-    updateParameters();
-    for (let x = 0; x < SIM_COLS; x++) {
-      for (let y = 0; y < SIM_ROWS; y++) {
-        if (!grid[x] || !nextGrid[x] || !grid[x][y]) continue;
-        const a = grid[x][y].a;
-        const b = grid[x][y].b;
-        let laplacianA = 0;
-        let laplacianB = 0;
-        for (let i = -1; i <= 1; i++) {
-          for (let j = -1; j <= 1; j++) {
-            if (i === 0 && j === 0) continue;
-            const col = (x + i + SIM_COLS) % SIM_COLS;
-            const row = (y + j + SIM_ROWS) % SIM_ROWS;
-            if (!grid[col] || !grid[col][row]) continue;
-            let weight = Math.abs(i) + Math.abs(j) === 1 ? 0.2 : 0.05;
-            laplacianA += grid[col][row].a * weight;
-            laplacianB += grid[col][row].b * weight;
-          }
-        }
-        laplacianA -= a;
-        laplacianB -= b;
+    const f = feedRate;
+    const kf = killRate + feedRate;
+    for (let y = 0; y < SIM_ROWS; y++) {
+      const row = y * SIM_COLS;
+      const rowUp = up[y];
+      const rowDown = down[y];
+      for (let x = 0; x < SIM_COLS; x++) {
+        const i = row + x;
+        const l = left[x];
+        const r = right[x];
+        const a = A[i];
+        const b = B[i];
+        // 3x3 Laplacian: 0.2 for edge neighbours, 0.05 for corners, -1 centre.
+        const lapA =
+          0.2 * (A[row + l] + A[row + r] + A[rowUp + x] + A[rowDown + x]) +
+          0.05 * (A[rowUp + l] + A[rowUp + r] + A[rowDown + l] + A[rowDown + r]) -
+          a;
+        const lapB =
+          0.2 * (B[row + l] + B[row + r] + B[rowUp + x] + B[rowDown + x]) +
+          0.05 * (B[rowUp + l] + B[rowUp + r] + B[rowDown + l] + B[rowDown + r]) -
+          b;
         const reaction = a * b * b;
-        let nextA = a + diffusionRateA * laplacianA - reaction + feedRate * (1 - a);
-        let nextB = b + diffusionRateB * laplacianB + reaction - (killRate + feedRate) * b;
-        nextGrid[x][y] = { a: Math.max(0, Math.min(1, nextA)), b: Math.max(0, Math.min(1, nextB)) };
+        const na = a + diffusionRateA * lapA - reaction + f * (1 - a);
+        const nb = b + diffusionRateB * lapB + reaction - kf * b;
+        nextA[i] = na < 0 ? 0 : na > 1 ? 1 : na;
+        nextB[i] = nb < 0 ? 0 : nb > 1 ? 1 : nb;
       }
     }
-    [grid, nextGrid] = [nextGrid, grid];
+    let t = A;
+    A = nextA;
+    nextA = t;
+    t = B;
+    B = nextB;
+    nextB = t;
   }
 
   function drawGrid() {
     if (isDrawingPaused) return;
-
     const isLight = document.documentElement.getAttribute("data-theme") === "light";
-
-    // Draw to offscreen buffer first to prevent partial-draw flicker
-    offCtx.fillStyle = isLight ? "#ffffff" : "black";
-    offCtx.fillRect(0, 0, canvasWidth, canvasHeight);
-
-    for (let x = 0; x < SIM_COLS; x++) {
-      for (let y = 0; y < SIM_ROWS; y++) {
-        const screenX = x * cellDrawWidth;
-        const screenY = y * cellDrawHeight;
-
-        if (!grid[x] || !grid[x][y]) continue;
-        const bVal = grid[x][y].b;
-        if (isLight) {
-          // White background, light grey diffusion cells
-          const base = 245;
-          const range = -55;
-          const v = Math.floor(base + bVal * range);
-          offCtx.fillStyle = `rgb(${v}, ${v}, ${v})`;
-        } else {
-          // Black background, muted cyan-grey diffusion cells
-          const r = Math.floor(20 + bVal * 35);
-          const g = Math.floor(20 + bVal * 70);
-          const b = Math.floor(20 + bVal * 70);
-          offCtx.fillStyle = `rgb(${r}, ${g}, ${b})`;
-        }
-        offCtx.fillRect(screenX, screenY, cellDrawWidth, cellDrawHeight);
+    for (let i = 0, p = 0; i < N; i++, p += 4) {
+      const bVal = B[i];
+      if (isLight) {
+        // White background, light grey diffusion cells
+        const v = Math.floor(245 - 55 * bVal);
+        pixels[p] = v;
+        pixels[p + 1] = v;
+        pixels[p + 2] = v;
+      } else {
+        // Black background, muted cyan-grey diffusion cells
+        pixels[p] = Math.floor(20 + bVal * 35);
+        const gb = Math.floor(20 + bVal * 70);
+        pixels[p + 1] = gb;
+        pixels[p + 2] = gb;
       }
     }
-
-    // Single blit to visible canvas — no partial draws visible
-    ctx.drawImage(offscreen, 0, 0);
+    cellsCtx.putImageData(image, 0, 0);
+    ctx.drawImage(cells, 0, 0, canvasWidth, canvasHeight);
   }
 
   let lastFrameTime = 0;
@@ -197,6 +187,7 @@
   let simulationStepsPerFrame = 2;
   let isAnimating = false;
   let animationFrameId = null;
+  let staticMode = false; // reduced motion, or a page with its own heavy WebGL views
 
   // Expose speed control for settings.js
   window.setPDEHighEntropy = function (enabled) {
@@ -208,7 +199,6 @@
       frameInterval = 50;
     }
   };
-  // Check on init
   if (localStorage.getItem("setting-high-entropy") === "true") {
     window.setPDEHighEntropy(true);
   }
@@ -233,17 +223,8 @@
 
   function startAnimation() {
     if (!isAnimating && (!motionQuery || !motionQuery.matches)) {
-      console.log("RD Script: Starting animation (dynamic cell drawing v10)");
       isDrawingPaused = false;
       animate(performance.now());
-    }
-  }
-
-  function stopAnimation() {
-    if (animationFrameId) {
-      cancelAnimationFrame(animationFrameId);
-      isAnimating = false;
-      console.log("RD Script: Animation stopped.");
     }
   }
 
@@ -251,54 +232,37 @@
     initializeGrid();
     for (let k = 0; k < 100; k++) updateGrid();
     drawGrid();
-    console.log("RD Script: Reduced motion preferred, static pattern shown.");
   }
 
   function handleResize() {
     isDrawingPaused = true;
-    const newWidth = window.innerWidth;
-    const newHeight = window.innerHeight;
-
-    // Only reset canvas dimensions if they actually changed
-    // (mobile browsers fire resize on scroll for address bar)
-    if (canvas.width !== newWidth || canvas.height !== newHeight) {
-      canvas.width = newWidth;
-      canvas.height = newHeight;
-      offscreen.width = newWidth;
-      offscreen.height = newHeight;
-    }
-    canvasWidth = newWidth;
-    canvasHeight = newHeight;
-    cellDrawWidth = canvasWidth / SIM_COLS;
-    cellDrawHeight = canvasHeight / SIM_ROWS;
-
+    sizeCanvas();
     clearTimeout(resizeDebounceTimer);
     resizeDebounceTimer = setTimeout(() => {
-      // Updated log
-      console.log(
-        `RD Script: Resize processed. Canvas: ${canvasWidth}x${canvasHeight}. Cell Draw: ${cellDrawWidth.toFixed(2)}x${cellDrawHeight.toFixed(2)}.`
-      );
       isDrawingPaused = false;
       if (isAnimating) {
-        // If it was running and paused by resize
         drawGrid(); // Redraw immediately
-      } else if (motionQuery && !motionQuery.matches && !isAnimating) {
-        // If animation was not running but should be (e.g., it was paused by isDrawingPaused earlier and not animating before)
+      } else if (staticMode) {
+        drawGrid(); // Keep the same still frame at the new size
+      } else {
         startAnimation();
-      } else if (motionQuery && motionQuery.matches) {
-        // If reduced motion is on and it wasn't animating.
-        drawStaticPattern();
       }
     }, DEBOUNCE_DELAY);
   }
 
   window.addEventListener("resize", handleResize);
 
-  initializeGrid(); // Initialize the fixed-size simulation grid and initial dynamic cell sizes
+  initializeGrid();
   const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-  if (!motionQuery || !motionQuery.matches) {
-    startAnimation();
-  } else {
+  // Pages with their own WebGL views (knowledge graph, KiCanvas, 3D models) get a still frame:
+  // redrawing a full-screen canvas 20x a second alongside them is what made phones crawl.
+  const heavyPage = document.querySelector("#site-graph, kicanvas-embed, model-viewer");
+  staticMode = (motionQuery && motionQuery.matches) || !!heavyPage;
+  if (staticMode) {
     drawStaticPattern();
+    // The still frame isn't redrawn by the animation loop, so follow light/dark switches here.
+    new MutationObserver(drawGrid).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  } else {
+    startAnimation();
   }
 })();
