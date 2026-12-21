@@ -36,6 +36,9 @@
     TYPES,
     hidden: new Set(),
     hiddenKinds: new Set(),
+    // Phones and small screens get a light 3D mode: no auto-rotate or particles by default,
+    // and frames are only drawn while something moves (see site-graph-3d.js).
+    lite: window.matchMedia("(pointer: coarse), (max-width: 768px)").matches,
     options: { rotate: true, particles: true, labels: true },
     pinned: null,
     layouts: {}, // id -> { label, info, view, order, hint, palette }
@@ -134,6 +137,8 @@
       core.refresh();
     })
   );
+  if (core.lite) Object.assign(core.options, { rotate: false, particles: false });
+  root.querySelectorAll("[data-sg-opt]").forEach((cb) => (cb.checked = !!core.options[cb.dataset.sgOpt]));
   root.querySelectorAll("[data-sg-opt]").forEach((cb) =>
     cb.addEventListener("change", () => {
       core.options[cb.dataset.sgOpt] = cb.checked;

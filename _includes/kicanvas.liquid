@@ -3,12 +3,11 @@
 
 <div class="kicanvas-wrapper">
   {%- if kc_src contains '://' -%}
-    <kicanvas-embed src="{{ kc_src }}" controls="{{ kc_controls }}"></kicanvas-embed>
+    <kicanvas-embed data-kc-src="{{ kc_src }}" controls="{{ kc_controls }}"></kicanvas-embed>
   {%- else -%}
-    <kicanvas-embed src="{{ kc_src | relative_url }}" controls="{{ kc_controls }}"></kicanvas-embed>
+    <kicanvas-embed data-kc-src="{{ kc_src | relative_url }}" controls="{{ kc_controls }}"></kicanvas-embed>
   {%- endif -%}
 </div>
-<script type="module" src="{{ '/assets/js/kicanvas.js' | relative_url }}"></script>
 <script type="module">
   // Once loaded, fit boards to their outline (Edge.Cuts) and schematics to their content rather than the paper;
   // KiCanvas mis-measures some multi-line text, which would otherwise shrink the board to a speck.
@@ -65,5 +64,28 @@
     }, 250);
     setTimeout(() => clearInterval(poll), 20000);
   };
-  document.querySelectorAll('kicanvas-embed').forEach(tune);
+  // Lazy loading: KiCanvas (and the board/schematic file) only load once a viewer is near the
+  // screen, so they don't hold up the rest of the page. One observer per page, however many viewers.
+  if (!window.__kicanvasLazy) {
+    window.__kicanvasLazy = true;
+    // KiCanvas reads `src` only when an element is first set up, so swap in a fresh element
+    // carrying it rather than setting the attribute on one that may already be upgraded.
+    const activate = (placeholder) => {
+      const embed = document.createElement('kicanvas-embed');
+      embed.setAttribute('src', placeholder.dataset.kcSrc);
+      embed.setAttribute('controls', placeholder.getAttribute('controls') || 'full');
+      placeholder.replaceWith(embed);
+      import("{{ '/assets/js/kicanvas.js' | relative_url }}").then(() => tune(embed));
+    };
+    const io = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          io.unobserve(e.target);
+          activate(e.target);
+        }),
+      { rootMargin: '600px 0px' }
+    );
+    document.querySelectorAll('kicanvas-embed[data-kc-src]').forEach((el) => io.observe(el));
+  }
 </script>

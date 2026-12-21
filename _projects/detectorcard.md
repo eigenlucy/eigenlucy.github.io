@@ -33,7 +33,7 @@ A business card (88.9 × 50.8 mm) that detects beta particles. Four BPW34S PIN d
 
 Every footprint is rendered, including DNP parts. Drag to orbit, scroll to zoom.
 
-<model-viewer src="{{ '/assets/kicad/detectorcard/detector-card.glb' | relative_url }}" alt="3D model of the Detector Card PCB" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="12deg" camera-orbit="30deg 60deg auto" shadow-intensity="0.5" exposure="1.1" environment-image="neutral" style="width: 100%; height: 480px; background: #20242a; border-radius: .5rem;"></model-viewer>
+<model-viewer loading="lazy" src="{{ '/assets/kicad/detectorcard/detector-card.glb' | relative_url }}" alt="3D model of the Detector Card PCB" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="12deg" camera-orbit="30deg 60deg auto" shadow-intensity="0.5" exposure="1.1" environment-image="neutral" style="width: 100%; height: 480px; background: #20242a; border-radius: .5rem;"></model-viewer>
 <script>
   self.ModelViewerElement = self.ModelViewerElement || {};
   self.ModelViewerElement.meshoptDecoderLocation = "https://cdn.jsdelivr.net/npm/meshoptimizer@0.22.0/meshopt_decoder.js";
