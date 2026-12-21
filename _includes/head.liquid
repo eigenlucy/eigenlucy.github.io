@@ -54,21 +54,15 @@
 {% endif %}
 
 <!-- Fonts & Icons -->
-<link defer rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url | bust_file_cache }}">
+<!-- Icon font styles aren't needed for first paint: load without blocking -->
 <link
-  defer
   rel="stylesheet"
-  type="text/css"
-  href="{{ site.third_party_libraries.google_fonts.url.fonts }}"
+  href="{{ '/assets/css/academicons.min.css' | relative_url | bust_file_cache }}"
+  media="print"
+  onload="this.media='all'"
 >
-
-<!-- Site-specific Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link
-  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
-  rel="stylesheet"
->
+<noscript><link rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url | bust_file_cache }}"></noscript>
+<!-- Google Fonts: one request in default.liquid (IBM Plex Serif, Jacquard 12, Jacquard 24) -->
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link

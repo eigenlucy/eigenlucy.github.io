@@ -1,4 +1,16 @@
+{% comment %}
+  MathJax (~130 KB) only loads on pages that use it: front matter `math: true`, or the rendered
+  page contains TeX delimiters ($$ … $$, \( … \), \[ … \]). The old ES6 polyfill is dropped.
+{% endcomment %}
+{% assign needs_math = false %}
 {% if site.enable_math %}
+  {% if page.math %}
+    {% assign needs_math = true %}
+  {% elsif content contains '$$' or content contains '\(' or content contains '\[' %}
+    {% assign needs_math = true %}
+  {% endif %}
+{% endif %}
+{% if needs_math %}
   <!-- MathJax -->
   <script type="text/javascript">
     window.MathJax = {
@@ -13,5 +25,4 @@
     id="MathJax-script"
     src="{{ site.third_party_libraries.mathjax.url.js }}"
   ></script>
-  <script defer src="{{ site.third_party_libraries.polyfill.url.js }}"></script>
 {% endif %}

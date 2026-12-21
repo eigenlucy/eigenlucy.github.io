@@ -17,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24&display=swap"
       rel="stylesheet"
     >
     {% include head.liquid %}
@@ -94,6 +94,6 @@
     {% include scripts/search.liquid %}
 
     <!-- Tag filter script -->
-    <script src="{{ '/assets/js/filter.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/filter.js' | relative_url }}"></script>
   </body>
 </html>
