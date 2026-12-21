@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24+Charted&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Jacquard+12&family=Jacquard+24&display=swap"
       rel="stylesheet"
     >
     <script>
@@ -88,21 +88,15 @@
 
 
 <!-- Fonts & Icons -->
-<link defer rel="stylesheet" href="/assets/css/academicons.min.css?f0b7046b84e425c55f3463ac249818f5">
+<!-- Icon font styles aren't needed for first paint: load without blocking -->
 <link
-  defer
   rel="stylesheet"
-  type="text/css"
-  href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+  href="/assets/css/academicons.min.css?f0b7046b84e425c55f3463ac249818f5"
+  media="print"
+  onload="this.media='all'"
 >
-
-<!-- Site-specific Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link
-  href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=Jacquard+24&family=Jacquard+24+Charted&display=swap"
-  rel="stylesheet"
->
+<noscript><link rel="stylesheet" href="/assets/css/academicons.min.css?f0b7046b84e425c55f3463ac249818f5"></noscript>
+<!-- Google Fonts: one request in default.liquid (IBM Plex Serif, Jacquard 12, Jacquard 24) -->
 
 <!-- Code Syntax Highlighting (Dark Theme Only) -->
 <link
@@ -479,15 +473,17 @@
     <!-- JavaScripts -->
     <!-- jQuery -->
 <script
+  defer
   src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"
   integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
   crossorigin="anonymous"
 ></script>
 
     <!-- Bootsrap & MDB scripts -->
-<script src="/assets/js/bootstrap.bundle.min.js"></script>
+<script defer src="/assets/js/bootstrap.bundle.min.js"></script>
 <!-- <script src="/assets/js/mdb.min.js"></script> -->
 <script
+  defer
   src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js"
   integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA="
   crossorigin="anonymous"
@@ -543,7 +539,7 @@
 
 
 <!-- Load Common JS -->
-<script src="/assets/js/no_defer.js?53d1cf2543c306b3e8fa079d639f8afb"></script>
+<script defer src="/assets/js/no_defer.js?53d1cf2543c306b3e8fa079d639f8afb"></script>
 <script defer src="/assets/js/common.js?00ee4d10404a1403131bbf9f843eaa5e"></script>
 <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
 
@@ -556,21 +552,8 @@
 
 
     
-  <!-- MathJax -->
-  <script type="text/javascript">
-    window.MathJax = {
-      tex: {
-        tags: 'ams',
-      },
-    };
-  </script>
-  <script
-    defer
-    type="text/javascript"
-    id="MathJax-script"
-    src="https://cdn.jsdelivr.net/npm/mathjax@3.2.0/es5/tex-mml-chtml.js"
-  ></script>
-  <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+
+
 
 
     
@@ -586,15 +569,13 @@
 
     <!-- jekyll_tabs (jQuery already loaded by scripts/jquery.liquid) -->
 
-    <script src="/assets/js/vanilla-back-to-top.min.js?f40d453793ff4f64e238e420181a1d17"></script>
-<script>
-  
-</script>
+    <script defer src="/assets/js/vanilla-back-to-top.min.js?f40d453793ff4f64e238e420181a1d17"></script>
+
 
     
 
 
     <!-- Tag filter script -->
-    <script src="/assets/js/filter.js"></script>
+    <script defer src="/assets/js/filter.js"></script>
   </body>
 </html>
